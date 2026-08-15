@@ -1,0 +1,31 @@
+[project]
+name = "topic-analysis"
+version = "0.1.0"
+description = "Unsupervised topic analysis for social-media data — built from scratch, plus a BERTopic comparison"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "datasets>=3.0",
+    "sentence-transformers>=3.0",
+    "bertopic>=0.16",
+    "umap-learn>=0.5.6",
+    "hdbscan>=0.8.38",
+    "scikit-learn>=1.5",
+    "plotly>=5.24",
+    "pandas>=2.2",
+    "pyarrow>=17.0",
+    "ollama>=0.4",
+    "tqdm>=4.66",
+    "numpy>=1.26,<2.0",
+]
+
+[dependency-groups]
+dev = [
+    "jupyterlab>=4.2",
+    "ipykernel>=6.29",
+    "ipywidgets>=8.1",
+    "nbformat>=5.10",
+]
+
+[tool.uv]
+# torch on macOS arm64 ships with MPS support in the default wheels — no extra index needed.

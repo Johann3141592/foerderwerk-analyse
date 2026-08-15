@@ -1,0 +1,81 @@
+# Unsupervised Topic Analysis (from scratch)
+
+Two notebooks on the same dataset:
+
+| notebook | what it is |
+|----------|------------|
+| `topic_analysis.ipynb` | the pipeline built **by hand**, step by step — the main one |
+| `topic_analysis_bertopic.ipynb` | the same job in ~5 cells via **BERTopic**, for comparison |
+
+## The hand-built pipeline
+
+`topic_analysis.ipynb` builds a topic-modeling pipeline for social-media data
+**by hand** — no BERTopic — so every step is explicit and controllable:
+
+```
+load & clean  →  embeddings  →  UMAP  →  HDBSCAN  →  c-TF-IDF + LLM labeling  →  viz  →  evaluation
+```
+
+- **Embeddings:** `all-MiniLM-L6-v2` via `sentence-transformers`, MPS-accelerated on Apple Silicon.
+- **Clustering:** UMAP (5D for clustering, 2D for viz) + HDBSCAN.
+- **Labeling:** class-based TF-IDF (c-TF-IDF) for keywords, then a local **Ollama** LLM
+  (`gemma3:12b`) turns keywords + representative tweets into a human label via structured JSON output.
+- **Caching:** expensive steps (embeddings, UMAP) are written to `artifacts/` so a kernel
+  restart doesn't recompute them.
+
+## Setup
+
+Requires [`uv`](https://docs.astral.sh/uv/) and a running [Ollama](https://ollama.com).
+
+```bash
+# 1. Install dependencies (creates .venv with Python 3.12)
+uv sync
+
+# 2. Pull the LLM used for topic labeling
+ollama pull gemma3:12b
+
+# 3. Launch Jupyter
+uv run jupyter lab topic_analysis.ipynb
+```
+
+Then **Run All**. Thanks to `artifacts/` caching, only the first run pays the full
+embedding + UMAP cost; subsequent runs after a kernel restart are fast.
+
+## The BERTopic comparison
+
+`topic_analysis_bertopic.ipynb` runs the identical dataset through BERTopic, which packages
+exactly the same steps (embeddings → UMAP → HDBSCAN → c-TF-IDF) behind one `fit_transform`.
+It exists to show the trade-off — and for its four built-in Plotly views, which would each be
+an afternoon of hand-written charting:
+
+```python
+model.visualize_documents()   # every tweet as a point, colored by topic
+model.visualize_barchart()    # top c-TF-IDF terms per topic
+model.visualize_hierarchy()   # dendrogram over topic embeddings
+model.visualize_heatmap()     # topic-to-topic similarity matrix
+```
+
+No Ollama needed — BERTopic names topics from their keywords instead of via an LLM.
+
+```bash
+uv run jupyter lab topic_analysis_bertopic.ipynb
+```
+
+## Notes
+
+- **Hardware:** tuned for a Mac M1 (32 GB). `sentence-transformers` uses the MPS backend
+  automatically when available; falls back to CPU otherwise.
+- **Model swap:** the Ollama model is a variable (`OLLAMA_MODEL`) at the top of the notebook.
+- **Clearing the cache:** delete `artifacts/` to force a full recompute.
+
+## Layout
+
+```
+pyproject.toml                   # uv-managed project + deps
+topic_analysis.ipynb             # the hand-built pipeline (sectioned by Markdown headers)
+topic_analysis_bertopic.ipynb    # the same job via BERTopic + its four visualizations
+artifacts/                       # cached embeddings (*.npy) and intermediate frames (*.parquet)
+```
+
+Both notebooks share `artifacts/raw.parquet`; their embedding caches are separate files
+(different models), so neither invalidates the other.
