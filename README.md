@@ -70,6 +70,23 @@ Two things behave differently there than on a local machine:
 - **Cold caches.** The `.npy`/`.parquet` caches are gitignored, so a fresh clone recomputes
   embeddings and UMAP on CPU. Budget roughly 10–20 minutes for the first *Run All* per notebook.
 
+### Troubleshooting: `LookupError: ContextVar 'shell_parent'`
+
+If a cell dies mid-download with a `LookupError` on `shell_parent` or `parent_header`, that is
+not a download failure — it is the progress bar crashing. `huggingface_hub`'s Xet transfer
+reports progress from a background thread; `tqdm`'s widget bars try to send a comm message from
+there, and ipykernel's context variables are only bound on the main thread.
+
+Both notebooks now set these at the top of the setup cell, before any HF import:
+
+```python
+os.environ.setdefault("HF_HUB_DISABLE_PROGRESS_BARS", "1")
+os.environ.setdefault("HF_HUB_DISABLE_XET", "1")
+```
+
+If you hit the same crash from another library's bars, `TQDM_DISABLE=1` in the kernel
+environment turns off all of them.
+
 > ⚠️ `cluster_labels.json` maps **cluster ids** to labels, with nothing tying it to the run that
 > produced them. UMAP and HDBSCAN are only deterministic for a fixed platform and library set, so
 > after a cold recompute on different hardware the ids may not line up and labels can silently
