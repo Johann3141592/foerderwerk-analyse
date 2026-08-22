@@ -49,8 +49,18 @@ For hubs that clone this repo and install with plain pip (no `uv`), use `require
 pip install -r requirements.txt
 ```
 
-It targets **Python 3.12** — see the comments in the file for the numpy/torch caveats
-(notably: on Linux, plain `pip install torch` pulls the ~2.5 GB CUDA build).
+It targets **Python 3.12** and pins **CPU-only torch**, which is what keeps the image
+buildable. A plain `torch` requirement resolves to the CUDA build on Linux and drags in
+~2 GB of `nvidia-*` runtime packages that a GPU-less hub never uses:
+
+| | packages | download |
+|---|---:|---:|
+| plain `torch` | 104 | ~2975 MB |
+| `torch==2.13.0+cpu` | 85 | **~444 MB** |
+
+The `+cpu` tag is load-bearing — a bare `torch` alongside `--extra-index-url` lets pip take
+the CUDA wheel from PyPI anyway. See the comments in `requirements.txt` for the details and
+for the numpy/Python-version caveat.
 
 Two things behave differently there than on a local machine:
 

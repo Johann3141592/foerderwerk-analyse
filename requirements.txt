@@ -8,14 +8,35 @@
 # (slow, and it fails without a compiler toolchain). If your hub only offers
 # 3.13, drop the upper bound to `numpy>=1.26` — bertopic, numba and hdbscan all
 # support numpy 2.x these days, it just isn't the combination verified here.
+
+# --- CPU-only torch — the single biggest lever on image size ------------------
+# On Linux, a plain `torch` requirement resolves to the CUDA build. Measured on
+# this dependency set for linux-x86_64 / cp312:
 #
-# Resolution was checked for linux-x86_64 / cp312 with `uv pip compile`:
-# 104 packages, no conflicts.
+#   plain `torch`      104 packages, ~2975 MB download
+#                      (torch 527 MB, triton 198 MB, 15x nvidia-* 1992 MB)
+#   `torch==+cpu`       85 packages,  ~444 MB download  (torch 192 MB)
 #
-# torch: on Linux, plain pip pulls the large CUDA build (~2.5 GB). If the hub
-# image already ships torch, delete that line below. For a CPU-only install:
-#   pip install torch --index-url https://download.pytorch.org/whl/cpu
-#   pip install -r requirements.txt
+# None of the CUDA runtime is used on a hub without a GPU, and those 2.5 GB are
+# what make the image build slow and the registry push fragile.
+#
+# The `+cpu` local-version tag is the part that actually does the work. A bare
+# `torch` next to --extra-index-url is NOT enough: pip sees the same version
+# number on PyPI and on the PyTorch index and is free to take the CUDA wheel
+# from PyPI. The `+cpu` build is published only on the PyTorch index, so pinning
+# it makes the choice unambiguous.
+#
+# The marker keeps the file usable on macOS too, where the PyPI wheel is already
+# CPU/MPS and no `+cpu` variant is published.
+#
+# Note for uv users: `uv pip install -r requirements.txt` fails here by design.
+# The PyTorch index also mirrors a stale `requests`, and uv refuses to look past
+# the first index that carries a package (dependency-confusion guard). Add
+# `--index-strategy unsafe-best-match` to get pip's behaviour. Plain pip, which
+# is what a hub uses, needs no flag.
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.13.0+cpu ; sys_platform == "linux"
+torch==2.13.0 ; sys_platform != "linux"
 
 # --- core numerics -----------------------------------------------------------
 numpy>=1.26,<2.0
@@ -24,7 +45,6 @@ pyarrow>=17.0
 scikit-learn>=1.5
 
 # --- embeddings + data loading -----------------------------------------------
-torch>=2.2
 sentence-transformers>=3.0
 datasets>=3.0
 
@@ -33,10 +53,12 @@ umap-learn>=0.5.6
 hdbscan>=0.8.38
 bertopic>=0.16
 
-# --- plotting + notebook UI --------------------------------------------------
+# --- plotting ----------------------------------------------------------------
 plotly>=5.24
-ipywidgets>=8.1
-tqdm>=4.66
 
 # --- Ollama calls in topic_analysis.ipynb §5 (plain HTTP, no client lib) ------
 requests>=2.32
+
+# --- notebook UI: only needed if the hub image lacks them (most ship both) ----
+ipywidgets>=8.1
+tqdm>=4.66
