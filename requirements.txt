@@ -1,0 +1,42 @@
+# Dependencies for both notebooks — plain-pip mirror of pyproject.toml, for
+# JupyterHub environments that pull this repo and cannot use uv.
+#
+#   pip install -r requirements.txt
+#
+# Targets Python 3.12. The numpy<2 cap is what forces that: numpy 1.26.4 ships
+# no cp313 wheel, so on a 3.13 kernel pip falls back to building it from source
+# (slow, and it fails without a compiler toolchain). If your hub only offers
+# 3.13, drop the upper bound to `numpy>=1.26` — bertopic, numba and hdbscan all
+# support numpy 2.x these days, it just isn't the combination verified here.
+#
+# Resolution was checked for linux-x86_64 / cp312 with `uv pip compile`:
+# 104 packages, no conflicts.
+#
+# torch: on Linux, plain pip pulls the large CUDA build (~2.5 GB). If the hub
+# image already ships torch, delete that line below. For a CPU-only install:
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu
+#   pip install -r requirements.txt
+
+# --- core numerics -----------------------------------------------------------
+numpy>=1.26,<2.0
+pandas>=2.2
+pyarrow>=17.0
+scikit-learn>=1.5
+
+# --- embeddings + data loading -----------------------------------------------
+torch>=2.2
+sentence-transformers>=3.0
+datasets>=3.0
+
+# --- clustering / topic modeling ---------------------------------------------
+umap-learn>=0.5.6
+hdbscan>=0.8.38
+bertopic>=0.16
+
+# --- plotting + notebook UI --------------------------------------------------
+plotly>=5.24
+ipywidgets>=8.1
+tqdm>=4.66
+
+# --- Ollama calls in topic_analysis.ipynb §5 (plain HTTP, no client lib) ------
+requests>=2.32

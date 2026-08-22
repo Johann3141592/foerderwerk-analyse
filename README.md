@@ -41,6 +41,32 @@ uv run jupyter lab topic_analysis.ipynb
 Then **Run All**. Thanks to `artifacts/` caching, only the first run pays the full
 embedding + UMAP cost; subsequent runs after a kernel restart are fast.
 
+## Running on a JupyterHub
+
+For hubs that clone this repo and install with plain pip (no `uv`), use `requirements.txt`:
+
+```bash
+pip install -r requirements.txt
+```
+
+It targets **Python 3.12** — see the comments in the file for the numpy/torch caveats
+(notably: on Linux, plain `pip install torch` pulls the ~2.5 GB CUDA build).
+
+Two things behave differently there than on a local machine:
+
+- **No Ollama.** `topic_analysis.ipynb` §5 falls back to the committed
+  `artifacts/cluster_labels.json` and never calls the LLM, so it runs fine.
+  `topic_analysis_bertopic.ipynb` needs no LLM at all — prefer it on a hub.
+- **Cold caches.** The `.npy`/`.parquet` caches are gitignored, so a fresh clone recomputes
+  embeddings and UMAP on CPU. Budget roughly 10–20 minutes for the first *Run All* per notebook.
+
+> ⚠️ `cluster_labels.json` maps **cluster ids** to labels, with nothing tying it to the run that
+> produced them. UMAP and HDBSCAN are only deterministic for a fixed platform and library set, so
+> after a cold recompute on different hardware the ids may not line up and labels can silently
+> attach to the wrong clusters. If §5's labels look implausible, delete the file and either
+> relabel with Ollama or read the c-TF-IDF terms directly. The BERTopic notebook is immune —
+> it derives its names from the keywords of the run in front of you.
+
 ## The BERTopic comparison
 
 `topic_analysis_bertopic.ipynb` runs the identical dataset through BERTopic, which packages
