@@ -62,13 +62,20 @@ The `+cpu` tag is load-bearing — a bare `torch` alongside `--extra-index-url` 
 the CUDA wheel from PyPI anyway. See the comments in `requirements.txt` for the details and
 for the numpy/Python-version caveat.
 
-Two things behave differently there than on a local machine:
+Three things behave differently there than on a local machine:
 
 - **No Ollama.** `topic_analysis.ipynb` §5 falls back to the committed
   `artifacts/cluster_labels.json` and never calls the LLM, so it runs fine.
   `topic_analysis_bertopic.ipynb` needs no LLM at all — prefer it on a hub.
-- **Cold caches.** The `.npy`/`.parquet` caches are gitignored, so a fresh clone recomputes
-  embeddings and UMAP on CPU. Budget roughly 10–20 minutes for the first *Run All* per notebook.
+- **Precomputed embeddings.** `topic_analysis_bertopic.ipynb` ships with its embeddings,
+  its 2-D projection and the corpus itself (~19 MB in `artifacts/`), so a hub run does no
+  encoding and no dataset download. Only the UMAP inside BERTopic still fits, which takes
+  seconds. The hand-built notebook's caches are *not* committed — run that one locally.
+- **Thread oversubscription.** torch and OpenBLAS size their thread pools from the host's
+  core count, not the container's cgroup quota, so dozens of threads end up fighting over a
+  fraction of a core. Measured effect: ~3 documents/second on a hub against ~96 on a single
+  laptop core. Both notebooks now detect the real limit and cap the pools — the setup cell
+  prints `usable cores: N`, which is worth a glance if anything still runs slowly.
 
 ### Troubleshooting: `LookupError: ContextVar 'shell_parent'`
 
