@@ -1,0 +1,926 @@
+﻿Source,Target,Type,Weight,n_cooccur,jaccard
+topic|Schule & Bildung,topic|Zivilgesellschaft & Protest,Undirected,0.1486,37,0.3936
+topic|Arbeit & Arbeitsmarkt,topic|Zivilgesellschaft & Protest,Undirected,0.1446,36,0.3
+topic|Schule & Bildung,topic|Weiterbildung,Undirected,0.1446,36,0.5455
+topic|Weiterbildung,topic|Zivilgesellschaft & Protest,Undirected,0.1245,31,0.4079
+topic|Arbeit & Arbeitsmarkt,topic|Demokratie & Wahlen,Undirected,0.1084,27,0.1915
+topic|Arbeit & Arbeitsmarkt,topic|Medien & Journalismus,Undirected,0.1004,25,0.2273
+topic|Demokratie & Wahlen,topic|Schule & Bildung,Undirected,0.1004,25,0.2119
+topic|Arbeit & Arbeitsmarkt,topic|Schule & Bildung,Undirected,0.0924,23,0.1797
+topic|Föderalismus & Kommunen,topic|Zivilgesellschaft & Protest,Undirected,0.0884,22,0.2472
+topic|Geschichte & Erinnerung,topic|Kultur & Kunst,Undirected,0.0884,22,0.3235
+topic|Demokratie & Wahlen,topic|Zivilgesellschaft & Protest,Undirected,0.0884,22,0.1746
+topic|Demokratie & Wahlen,topic|Hochschule & Wissenschaft,Undirected,0.0843,21,0.1909
+topic|Demokratie & Wahlen,topic|Kultur & Kunst,Undirected,0.0803,20,0.1869
+topic|Arbeit & Arbeitsmarkt,topic|Hochschule & Wissenschaft,Undirected,0.0803,20,0.1681
+topic|Demokratie & Wahlen,topic|Medien & Journalismus,Undirected,0.0763,19,0.1759
+topic|Arbeit & Arbeitsmarkt,topic|Weiterbildung,Undirected,0.0723,18,0.1651
+topic|Demokratie & Wahlen,topic|Europa & EU,Undirected,0.0683,17,0.1753
+topic|Arbeit & Arbeitsmarkt,topic|Föderalismus & Kommunen,Undirected,0.0683,17,0.1491
+topic|Arbeit & Arbeitsmarkt,topic|Ethik & Werte,Undirected,0.0643,16,0.1649
+topic|Arbeit & Arbeitsmarkt,topic|Migration & Flucht,Undirected,0.0643,16,0.1468
+topic|Demokratie & Wahlen,topic|Weiterbildung,Undirected,0.0643,16,0.1553
+topic|Arbeit & Arbeitsmarkt,topic|Wirtschaftspolitik,Undirected,0.0643,16,0.1553
+topic|Medien & Journalismus,topic|Schule & Bildung,Undirected,0.0643,16,0.1702
+topic|Arbeit & Arbeitsmarkt,topic|Literatur,Undirected,0.0602,15,0.1456
+topic|Medien & Journalismus,topic|Zivilgesellschaft & Protest,Undirected,0.0602,15,0.15
+topic|Föderalismus & Kommunen,topic|Schule & Bildung,Undirected,0.0602,15,0.1648
+topic|Demokratie & Wahlen,topic|Föderalismus & Kommunen,Undirected,0.0602,15,0.1389
+topic|Demokratie & Wahlen,topic|Wirtschaftspolitik,Undirected,0.0562,14,0.1443
+topic|Ethik & Werte,topic|Zivilgesellschaft & Protest,Undirected,0.0562,14,0.1772
+topic|Arbeit & Arbeitsmarkt,topic|Geschichte & Erinnerung,Undirected,0.0562,14,0.1197
+topic|Hochschule & Wissenschaft,topic|Zivilgesellschaft & Protest,Undirected,0.0562,14,0.1333
+topic|Föderalismus & Kommunen,topic|Weiterbildung,Undirected,0.0562,14,0.2059
+topic|Arbeit & Arbeitsmarkt,topic|Europa & EU,Undirected,0.0522,13,0.1193
+topic|Arbeit & Arbeitsmarkt,topic|Kultur & Kunst,Undirected,0.0522,13,0.1066
+topic|Literatur,topic|Medien & Journalismus,Undirected,0.0522,13,0.2031
+topic|Ethik & Werte,topic|Schule & Bildung,Undirected,0.0522,13,0.1733
+topic|Geschichte & Erinnerung,topic|Migration & Flucht,Undirected,0.0522,13,0.194
+topic|Gender & Feminismus,topic|Zivilgesellschaft & Protest,Undirected,0.0522,13,0.1781
+topic|Geschichte & Erinnerung,topic|Literatur,Undirected,0.0522,13,0.2167
+topic|Demokratie & Wahlen,topic|Rechtsextremismus,Undirected,0.0522,13,0.1512
+topic|Medien & Journalismus,topic|Weiterbildung,Undirected,0.0522,13,0.1781
+topic|Föderalismus & Kommunen,topic|Migration & Flucht,Undirected,0.0522,13,0.194
+topic|Demokratie & Wahlen,topic|Philosophie,Undirected,0.0482,12,0.1395
+topic|Arbeit & Arbeitsmarkt,topic|Industrie & Mittelstand,Undirected,0.0482,12,0.1263
+topic|Hochschule & Wissenschaft,topic|Wirtschaftspolitik,Undirected,0.0482,12,0.1714
+topic|Demokratie & Wahlen,topic|Ethik & Werte,Undirected,0.0442,11,0.117
+topic|Kultur & Kunst,topic|Literatur,Undirected,0.0442,11,0.1667
+topic|Hochschule & Wissenschaft,topic|Kultur & Kunst,Undirected,0.0442,11,0.1264
+topic|Europa & EU,topic|Wirtschaftspolitik,Undirected,0.0442,11,0.2037
+topic|Demokratie & Wahlen,topic|Geschichte & Erinnerung,Undirected,0.0442,11,0.0982
+topic|Geschichte & Erinnerung,topic|Schule & Bildung,Undirected,0.0442,11,0.1158
+topic|Hochschule & Wissenschaft,topic|Rechtsextremismus,Undirected,0.0442,11,0.1864
+topic|Arbeit & Arbeitsmarkt,topic|Gewerkschaft & Mitbestimmung,Undirected,0.0442,11,0.117
+topic|Europa & EU,topic|Medien & Journalismus,Undirected,0.0402,10,0.1408
+topic|Europa & EU,topic|Hochschule & Wissenschaft,Undirected,0.0402,10,0.1333
+topic|Europa & EU,topic|Migration & Flucht,Undirected,0.0402,10,0.1639
+topic|Hochschule & Wissenschaft,topic|Migration & Flucht,Undirected,0.0402,10,0.1282
+topic|Arbeit & Arbeitsmarkt,topic|Gender & Feminismus,Undirected,0.0402,10,0.1042
+topic|Hochschule & Wissenschaft,topic|Schule & Bildung,Undirected,0.0402,10,0.0962
+topic|Geschichte & Erinnerung,topic|Zivilgesellschaft & Protest,Undirected,0.0402,10,0.099
+topic|Kultur & Kunst,topic|Zivilgesellschaft & Protest,Undirected,0.0402,10,0.0952
+topic|Kultur & Kunst,topic|Rechtsextremismus,Undirected,0.0402,10,0.1786
+topic|Föderalismus & Kommunen,topic|Medien & Journalismus,Undirected,0.0402,10,0.125
+topic|Ethik & Werte,topic|Medien & Journalismus,Undirected,0.0361,9,0.1429
+topic|Gesundheit & Pflege,topic|Zivilgesellschaft & Protest,Undirected,0.0361,9,0.1098
+topic|Kultur & Kunst,topic|Philosophie,Undirected,0.0361,9,0.1607
+topic|Arbeit & Arbeitsmarkt,topic|Familie & Kinder,Undirected,0.0361,9,0.0857
+topic|Medien & Journalismus,topic|Migration & Flucht,Undirected,0.0361,9,0.12
+topic|Demokratie & Wahlen,topic|Verfassung & Rechtsstaat,Undirected,0.0361,9,0.1059
+topic|Kultur & Kunst,topic|Migration & Flucht,Undirected,0.0361,9,0.12
+topic|Kultur & Kunst,topic|Schule & Bildung,Undirected,0.0361,9,0.0891
+topic|Industrie & Mittelstand,topic|Zivilgesellschaft & Protest,Undirected,0.0361,9,0.1154
+topic|Literatur,topic|Zivilgesellschaft & Protest,Undirected,0.0361,9,0.1011
+topic|Arbeit & Arbeitsmarkt,topic|Rechtsextremismus,Undirected,0.0361,9,0.0918
+topic|Hochschule & Wissenschaft,topic|Medien & Journalismus,Undirected,0.0361,9,0.1011
+topic|Demokratie & Wahlen,topic|Klimakrise,Undirected,0.0361,9,0.1
+topic|Hochschule & Wissenschaft,topic|Literatur,Undirected,0.0361,9,0.125
+topic|Klimakrise,topic|Wirtschaftspolitik,Undirected,0.0361,9,0.2195
+topic|Medien & Journalismus,topic|Social Media,Undirected,0.0361,9,0.1837
+topic|Arbeit & Arbeitsmarkt,topic|USA & Transatlantik,Undirected,0.0321,8,0.0833
+topic|Demokratie & Wahlen,topic|Literatur,Undirected,0.0321,8,0.0784
+topic|Demokratie & Wahlen,topic|USA & Transatlantik,Undirected,0.0321,8,0.0909
+topic|Europa & EU,topic|USA & Transatlantik,Undirected,0.0321,8,0.1905
+topic|Kultur & Kunst,topic|Medien & Journalismus,Undirected,0.0321,8,0.093
+topic|Künstliche Intelligenz,topic|Medien & Journalismus,Undirected,0.0321,8,0.1538
+topic|DDR & Ostdeutschland,topic|Literatur,Undirected,0.0321,8,0.1951
+topic|Arbeit & Arbeitsmarkt,topic|Gesundheit & Pflege,Undirected,0.0321,8,0.0777
+topic|Hochschule & Wissenschaft,topic|Philosophie,Undirected,0.0321,8,0.1311
+topic|Arbeit & Arbeitsmarkt,topic|DDR & Ostdeutschland,Undirected,0.0321,8,0.0808
+topic|Geschichte & Erinnerung,topic|Medien & Journalismus,Undirected,0.0321,8,0.0976
+topic|Schule & Bildung,topic|Verfassung & Rechtsstaat,Undirected,0.0321,8,0.1159
+topic|Demokratie & Wahlen,topic|Migration & Flucht,Undirected,0.0321,8,0.0734
+topic|Familie & Kinder,topic|Kultur & Kunst,Undirected,0.0321,8,0.1231
+topic|Demokratie & Wahlen,topic|Gewerkschaft & Mitbestimmung,Undirected,0.0321,8,0.0899
+topic|Film & Kino,topic|Literatur,Undirected,0.0321,8,0.2
+topic|Hochschule & Wissenschaft,topic|Populismus & Autokratie,Undirected,0.0321,8,0.1455
+topic|Europa & EU,topic|Zivilgesellschaft & Protest,Undirected,0.0321,8,0.0851
+topic|Demokratie & Wahlen,topic|Populismus & Autokratie,Undirected,0.0321,8,0.0952
+topic|Demokratie & Wahlen,topic|Gesundheit & Pflege,Undirected,0.0321,8,0.0842
+topic|Arbeit & Arbeitsmarkt,topic|Künstliche Intelligenz,Undirected,0.0281,7,0.0745
+topic|Familie & Kinder,topic|Hochschule & Wissenschaft,Undirected,0.0281,7,0.1
+topic|Familie & Kinder,topic|Migration & Flucht,Undirected,0.0281,7,0.125
+topic|DDR & Ostdeutschland,topic|Geschichte & Erinnerung,Undirected,0.0281,7,0.1273
+topic|Gender & Feminismus,topic|Hochschule & Wissenschaft,Undirected,0.0281,7,0.1129
+topic|Ethik & Werte,topic|Migration & Flucht,Undirected,0.0281,7,0.1273
+topic|Geschichte & Erinnerung,topic|Verfassung & Rechtsstaat,Undirected,0.0281,7,0.14
+topic|DDR & Ostdeutschland,topic|Kultur & Kunst,Undirected,0.0281,7,0.1186
+topic|Wirtschaftspolitik,topic|Zivilgesellschaft & Protest,Undirected,0.0281,7,0.0761
+topic|Demokratie & Wahlen,topic|Familie & Kinder,Undirected,0.0281,7,0.0707
+topic|Arbeit & Arbeitsmarkt,topic|Philosophie,Undirected,0.0281,7,0.0707
+topic|Kultur & Kunst,topic|Wohnen & Stadt,Undirected,0.0281,7,0.1321
+topic|Föderalismus & Kommunen,topic|Wohnen & Stadt,Undirected,0.0281,7,0.1429
+topic|Föderalismus & Kommunen,topic|Hochschule & Wissenschaft,Undirected,0.0281,7,0.0805
+topic|Föderalismus & Kommunen,topic|Klimakrise,Undirected,0.0281,7,0.1273
+topic|Armut & Ungleichheit,topic|Demokratie & Wahlen,Undirected,0.0281,7,0.0814
+topic|Hochschule & Wissenschaft,topic|USA & Transatlantik,Undirected,0.0281,7,0.1167
+topic|Philosophie,topic|Rechtsextremismus,Undirected,0.0281,7,0.2333
+topic|Föderalismus & Kommunen,topic|Wirtschaftspolitik,Undirected,0.0281,7,0.1045
+topic|Film & Kino,topic|Kultur & Kunst,Undirected,0.0281,7,0.1207
+topic|Migration & Flucht,topic|Wirtschaftspolitik,Undirected,0.0281,7,0.1148
+topic|Künstliche Intelligenz,topic|Schule & Bildung,Undirected,0.0281,7,0.1014
+topic|Künstliche Intelligenz,topic|Zivilgesellschaft & Protest,Undirected,0.0281,7,0.0946
+topic|Film & Kino,topic|Geschichte & Erinnerung,Undirected,0.0281,7,0.1296
+topic|Demokratie & Wahlen,topic|Künstliche Intelligenz,Undirected,0.0241,6,0.069
+topic|Ethik & Werte,topic|Kultur & Kunst,Undirected,0.0241,6,0.0909
+topic|Ethik & Werte,topic|Künstliche Intelligenz,Undirected,0.0241,6,0.1875
+topic|Föderalismus & Kommunen,topic|Gesundheit & Pflege,Undirected,0.0241,6,0.1
+topic|Ethik & Werte,topic|Hochschule & Wissenschaft,Undirected,0.0241,6,0.0857
+topic|Arbeit & Arbeitsmarkt,topic|Film & Kino,Undirected,0.0241,6,0.06
+topic|Industrie & Mittelstand,topic|Schule & Bildung,Undirected,0.0241,6,0.0789
+topic|Armut & Ungleichheit,topic|Familie & Kinder,Undirected,0.0241,6,0.1818
+topic|Armut & Ungleichheit,topic|Kultur & Kunst,Undirected,0.0241,6,0.1111
+topic|Armut & Ungleichheit,topic|Wohnen & Stadt,Undirected,0.0241,6,0.3
+topic|Familie & Kinder,topic|Wohnen & Stadt,Undirected,0.0241,6,0.1818
+topic|Geschichte & Erinnerung,topic|Hochschule & Wissenschaft,Undirected,0.0241,6,0.0682
+topic|Familie & Kinder,topic|Föderalismus & Kommunen,Undirected,0.0241,6,0.0952
+topic|Familie & Kinder,topic|Zivilgesellschaft & Protest,Undirected,0.0241,6,0.0682
+topic|Ethik & Werte,topic|Weiterbildung,Undirected,0.0241,6,0.1034
+topic|Europa & EU,topic|Klimakrise,Undirected,0.0241,6,0.1277
+topic|Medien & Journalismus,topic|Rechtsextremismus,Undirected,0.0241,6,0.1
+topic|Gender & Feminismus,topic|Wirtschaftspolitik,Undirected,0.0241,6,0.1395
+topic|Medien & Journalismus,topic|Wirtschaftspolitik,Undirected,0.0241,6,0.0833
+topic|Umwelt & Natur,topic|Wirtschaftspolitik,Undirected,0.0241,6,0.1622
+topic|Arbeit & Arbeitsmarkt,topic|Klimakrise,Undirected,0.0241,6,0.0594
+topic|Europa & EU,topic|Gewerkschaft & Mitbestimmung,Undirected,0.0241,6,0.1333
+topic|Arbeit & Arbeitsmarkt,topic|Populismus & Autokratie,Undirected,0.0241,6,0.0638
+topic|Frieden & Abrüstung,topic|Hochschule & Wissenschaft,Undirected,0.0241,6,0.1132
+topic|Migration & Flucht,topic|Zivilgesellschaft & Protest,Undirected,0.0241,6,0.0606
+topic|Gesundheit & Pflege,topic|Hochschule & Wissenschaft,Undirected,0.0241,6,0.0882
+topic|Ethik & Werte,topic|Europa & EU,Undirected,0.0201,5,0.0926
+topic|Medien & Journalismus,topic|USA & Transatlantik,Undirected,0.0201,5,0.0862
+topic|Europa & EU,topic|Familie & Kinder,Undirected,0.0201,5,0.0909
+topic|Hochschule & Wissenschaft,topic|NATO & Sicherheitspolitik,Undirected,0.0201,5,0.0943
+topic|Russland,topic|Ukraine-Krieg,Undirected,0.0201,5,0.625
+topic|Frieden & Abrüstung,topic|Wirtschaftspolitik,Undirected,0.0201,5,0.1471
+topic|DDR & Ostdeutschland,topic|Familie & Kinder,Undirected,0.0201,5,0.125
+topic|Europa & EU,topic|Geschichte & Erinnerung,Undirected,0.0201,5,0.0694
+topic|Familie & Kinder,topic|Geschichte & Erinnerung,Undirected,0.0201,5,0.0781
+topic|Ethik & Werte,topic|Geschichte & Erinnerung,Undirected,0.0201,5,0.0794
+topic|Kultur & Kunst,topic|Verfassung & Rechtsstaat,Undirected,0.0201,5,0.0893
+topic|Migration & Flucht,topic|Schule & Bildung,Undirected,0.0201,5,0.0526
+topic|Migration & Flucht,topic|Verfassung & Rechtsstaat,Undirected,0.0201,5,0.1087
+topic|Geschichte & Erinnerung,topic|Industrie & Mittelstand,Undirected,0.0201,5,0.0877
+topic|Geschichte & Erinnerung,topic|Musik,Undirected,0.0201,5,0.1064
+topic|Gender & Feminismus,topic|Geschichte & Erinnerung,Undirected,0.0201,5,0.0893
+topic|Gender & Feminismus,topic|Kultur & Kunst,Undirected,0.0201,5,0.0833
+topic|Industrie & Mittelstand,topic|Medien & Journalismus,Undirected,0.0201,5,0.082
+topic|Armut & Ungleichheit,topic|Gesundheit & Pflege,Undirected,0.0201,5,0.1613
+topic|Gesundheit & Pflege,topic|Kultur & Kunst,Undirected,0.0201,5,0.0769
+topic|DDR & Ostdeutschland,topic|Hochschule & Wissenschaft,Undirected,0.0201,5,0.0769
+topic|Geschichte & Erinnerung,topic|Populismus & Autokratie,Undirected,0.0201,5,0.1
+topic|Hochschule & Wissenschaft,topic|Klimakrise,Undirected,0.0201,5,0.0769
+topic|Hochschule & Wissenschaft,topic|Weiterbildung,Undirected,0.0201,5,0.0588
+topic|Klimakrise,topic|Zivilgesellschaft & Protest,Undirected,0.0201,5,0.061
+topic|Europa & EU,topic|Rechtsextremismus,Undirected,0.0201,5,0.1042
+topic|Film & Kino,topic|Zivilgesellschaft & Protest,Undirected,0.0201,5,0.0617
+topic|Klimakrise,topic|Medien & Journalismus,Undirected,0.0201,5,0.082
+topic|Demokratie & Wahlen,topic|Links & Kapitalismuskritik,Undirected,0.0201,5,0.0625
+topic|Geschichte & Erinnerung,topic|Gewerkschaft & Mitbestimmung,Undirected,0.0201,5,0.0909
+topic|Gewerkschaft & Mitbestimmung,topic|Zivilgesellschaft & Protest,Undirected,0.0201,5,0.0625
+topic|Populismus & Autokratie,topic|Zivilgesellschaft & Protest,Undirected,0.0201,5,0.0667
+topic|Familie & Kinder,topic|Wirtschaftspolitik,Undirected,0.0201,5,0.0962
+topic|Rechtsextremismus,topic|USA & Transatlantik,Undirected,0.0201,5,0.1667
+topic|Demokratie & Wahlen,topic|Gender & Feminismus,Undirected,0.0201,5,0.0538
+topic|Gender & Feminismus,topic|Literatur,Undirected,0.0201,5,0.1163
+topic|Philosophie,topic|Wirtschaftspolitik,Undirected,0.0201,5,0.1136
+topic|Klimakrise,topic|Umwelt & Natur,Undirected,0.0201,5,0.1923
+topic|Nachhaltigkeit,topic|Wirtschaftspolitik,Undirected,0.0201,5,0.1515
+topic|Künstliche Intelligenz,topic|Weiterbildung,Undirected,0.0201,5,0.1064
+topic|Demokratie & Wahlen,topic|Umwelt & Natur,Undirected,0.0201,5,0.0575
+topic|Arbeit & Arbeitsmarkt,topic|Rassismus & Antisemitismus,Undirected,0.0201,5,0.0549
+topic|Demokratie & Wahlen,topic|Social Media,Undirected,0.0201,5,0.0581
+topic|Föderalismus & Kommunen,topic|Gewerkschaft & Mitbestimmung,Undirected,0.0201,5,0.0909
+topic|Arbeit & Arbeitsmarkt,topic|Nachhaltigkeit,Undirected,0.0201,5,0.0556
+topic|Populismus & Autokratie,topic|Wirtschaftspolitik,Undirected,0.0201,5,0.1316
+topic|Föderalismus & Kommunen,topic|Verkehr & Mobilität,Undirected,0.0201,5,0.1136
+topic|Daten & Datenschutz,topic|Zivilgesellschaft & Protest,Undirected,0.0201,5,0.0725
+topic|Ethik & Werte,topic|USA & Transatlantik,Undirected,0.0161,4,0.1081
+topic|Europa & EU,topic|Künstliche Intelligenz,Undirected,0.0161,4,0.093
+topic|Europa & EU,topic|Russland,Undirected,0.0161,4,0.1143
+topic|Europa & EU,topic|Ukraine-Krieg,Undirected,0.0161,4,0.1053
+topic|Hochschule & Wissenschaft,topic|Ukraine-Krieg,Undirected,0.0161,4,0.0727
+topic|Demokratie & Wahlen,topic|Frieden & Abrüstung,Undirected,0.0161,4,0.0476
+topic|Ethik & Werte,topic|Wirtschaftspolitik,Undirected,0.0161,4,0.0769
+topic|Frieden & Abrüstung,topic|USA & Transatlantik,Undirected,0.0161,4,0.2
+topic|USA & Transatlantik,topic|Wirtschaftspolitik,Undirected,0.0161,4,0.093
+topic|Arbeit & Arbeitsmarkt,topic|Bildungschancen & Aufstieg,Undirected,0.0161,4,0.0444
+topic|Ethik & Werte,topic|Gender & Feminismus,Undirected,0.0161,4,0.1026
+topic|Gewerkschaft & Mitbestimmung,topic|Schule & Bildung,Undirected,0.0161,4,0.0526
+topic|Gewerkschaft & Mitbestimmung,topic|Weiterbildung,Undirected,0.0161,4,0.0769
+topic|Philosophie,topic|Schule & Bildung,Undirected,0.0161,4,0.0519
+topic|Geschichte & Erinnerung,topic|Wirtschaftspolitik,Undirected,0.0161,4,0.0571
+topic|Industrie & Mittelstand,topic|Kultur & Kunst,Undirected,0.0161,4,0.0645
+topic|Industrie & Mittelstand,topic|Wirtschaftspolitik,Undirected,0.0161,4,0.087
+topic|Literatur,topic|Wirtschaftspolitik,Undirected,0.0161,4,0.0702
+topic|DDR & Ostdeutschland,topic|Film & Kino,Undirected,0.0161,4,0.1212
+topic|Familie & Kinder,topic|Religion & Glaube,Undirected,0.0161,4,0.1176
+topic|Medien & Journalismus,topic|Philosophie,Undirected,0.0161,4,0.0656
+topic|Familie & Kinder,topic|Gesundheit & Pflege,Undirected,0.0161,4,0.0889
+topic|Gesundheit & Pflege,topic|Wohnen & Stadt,Undirected,0.0161,4,0.125
+topic|Familie & Kinder,topic|Schule & Bildung,Undirected,0.0161,4,0.0471
+topic|Ethik & Werte,topic|Föderalismus & Kommunen,Undirected,0.0161,4,0.0625
+topic|Klimakrise,topic|Weiterbildung,Undirected,0.0161,4,0.0741
+topic|Rechtsextremismus,topic|Zivilgesellschaft & Protest,Undirected,0.0161,4,0.0482
+topic|Demokratie & Wahlen,topic|Industrie & Mittelstand,Undirected,0.0161,4,0.0421
+topic|Europa & EU,topic|Industrie & Mittelstand,Undirected,0.0161,4,0.0816
+topic|Europa & EU,topic|Schule & Bildung,Undirected,0.0161,4,0.043
+topic|Europa & EU,topic|Weiterbildung,Undirected,0.0161,4,0.058
+topic|Industrie & Mittelstand,topic|Weiterbildung,Undirected,0.0161,4,0.0741
+topic|Demokratie & Wahlen,topic|Justiz & Strafrecht,Undirected,0.0161,4,0.0471
+topic|Geschichte & Erinnerung,topic|Links & Kapitalismuskritik,Undirected,0.0161,4,0.0909
+topic|Kultur & Kunst,topic|Links & Kapitalismuskritik,Undirected,0.0161,4,0.0833
+topic|Europa & EU,topic|Populismus & Autokratie,Undirected,0.0161,4,0.0952
+topic|Bildungschancen & Aufstieg,topic|USA & Transatlantik,Undirected,0.0161,4,0.2222
+topic|Justiz & Strafrecht,topic|USA & Transatlantik,Undirected,0.0161,4,0.1905
+topic|Familie & Kinder,topic|Literatur,Undirected,0.0161,4,0.0769
+topic|Arbeit & Arbeitsmarkt,topic|Religion & Glaube,Undirected,0.0161,4,0.0417
+topic|Arbeit & Arbeitsmarkt,topic|Daten & Datenschutz,Undirected,0.0161,4,0.0444
+topic|Arbeit & Arbeitsmarkt,topic|Verkehr & Mobilität,Undirected,0.0161,4,0.0444
+topic|Migration & Flucht,topic|Verkehr & Mobilität,Undirected,0.0161,4,0.1026
+topic|Verkehr & Mobilität,topic|Wirtschaftspolitik,Undirected,0.0161,4,0.1212
+topic|Arbeit & Arbeitsmarkt,topic|Social Media,Undirected,0.0161,4,0.0421
+topic|Künstliche Intelligenz,topic|Social Media,Undirected,0.0161,4,0.2
+topic|Schule & Bildung,topic|Social Media,Undirected,0.0161,4,0.0571
+topic|Social Media,topic|Zivilgesellschaft & Protest,Undirected,0.0161,4,0.0533
+topic|Klimakrise,topic|Migration & Flucht,Undirected,0.0161,4,0.0769
+topic|Gewerkschaft & Mitbestimmung,topic|Wirtschaftspolitik,Undirected,0.0161,4,0.0909
+topic|Demokratie & Wahlen,topic|Rassismus & Antisemitismus,Undirected,0.0161,4,0.0476
+topic|Rassismus & Antisemitismus,topic|Rechtsextremismus,Undirected,0.0161,4,0.1739
+topic|Föderalismus & Kommunen,topic|Social Media,Undirected,0.0161,4,0.08
+topic|Geschichte & Erinnerung,topic|Weiterbildung,Undirected,0.0161,4,0.0513
+topic|Schule & Bildung,topic|Umwelt & Natur,Undirected,0.0161,4,0.0563
+topic|Umwelt & Natur,topic|Weiterbildung,Undirected,0.0161,4,0.0851
+topic|Finanzen & Kapitalismus,topic|Wirtschaftspolitik,Undirected,0.0161,4,0.1212
+topic|Arbeit & Arbeitsmarkt,topic|Armut & Ungleichheit,Undirected,0.0161,4,0.0412
+topic|Film & Kino,topic|Gender & Feminismus,Undirected,0.0161,4,0.125
+topic|Arbeit & Arbeitsmarkt,topic|Frieden & Abrüstung,Undirected,0.0161,4,0.0435
+topic|Gender & Feminismus,topic|Populismus & Autokratie,Undirected,0.0161,4,0.1538
+topic|Gesundheit & Pflege,topic|Klimakrise,Undirected,0.0161,4,0.1053
+topic|Frieden & Abrüstung,topic|Zivilgesellschaft & Protest,Undirected,0.0161,4,0.0556
+topic|Familie & Kinder,topic|Industrie & Mittelstand,Undirected,0.0161,4,0.0976
+topic|Daten & Datenschutz,topic|Schule & Bildung,Undirected,0.0161,4,0.0615
+topic|Arbeit & Arbeitsmarkt,topic|Leistung & Meritokratie,Undirected,0.0161,4,0.044
+topic|China,topic|USA & Transatlantik,Undirected,0.012,3,0.1875
+topic|Ethik & Werte,topic|Literatur,Undirected,0.012,3,0.0577
+topic|Europa & EU,topic|Kultur & Kunst,Undirected,0.012,3,0.0385
+topic|Europa & EU,topic|Literatur,Undirected,0.012,3,0.0492
+topic|Kultur & Kunst,topic|USA & Transatlantik,Undirected,0.012,3,0.05
+topic|Europa & EU,topic|NATO & Sicherheitspolitik,Undirected,0.012,3,0.0789
+topic|Militär & Bundeswehr,topic|Ukraine-Krieg,Undirected,0.012,3,0.25
+topic|DDR & Ostdeutschland,topic|Schule & Bildung,Undirected,0.012,3,0.038
+topic|Literatur,topic|Schule & Bildung,Undirected,0.012,3,0.0333
+topic|Demokratie & Wahlen,topic|Nahost,Undirected,0.012,3,0.0353
+topic|Ethik & Werte,topic|Frieden & Abrüstung,Undirected,0.012,3,0.1
+topic|Ethik & Werte,topic|Nahost,Undirected,0.012,3,0.1
+topic|Europa & EU,topic|Frieden & Abrüstung,Undirected,0.012,3,0.0769
+topic|Europa & EU,topic|Nahost,Undirected,0.012,3,0.0769
+topic|DDR & Ostdeutschland,topic|Medien & Journalismus,Undirected,0.012,3,0.0476
+topic|Familie & Kinder,topic|Medien & Journalismus,Undirected,0.012,3,0.0429
+topic|Arbeit & Arbeitsmarkt,topic|Verfassung & Rechtsstaat,Undirected,0.012,3,0.0303
+topic|Bildungschancen & Aufstieg,topic|Hochschule & Wissenschaft,Undirected,0.012,3,0.0556
+topic|Ethik & Werte,topic|Verfassung & Rechtsstaat,Undirected,0.012,3,0.0833
+topic|Gender & Feminismus,topic|Schule & Bildung,Undirected,0.012,3,0.0385
+topic|Hochschule & Wissenschaft,topic|Verfassung & Rechtsstaat,Undirected,0.012,3,0.0484
+topic|DDR & Ostdeutschland,topic|Musik,Undirected,0.012,3,0.12
+topic|DDR & Ostdeutschland,topic|Wirtschaftspolitik,Undirected,0.012,3,0.0638
+topic|Industrie & Mittelstand,topic|Literatur,Undirected,0.012,3,0.0652
+topic|Kultur & Kunst,topic|Musik,Undirected,0.012,3,0.0566
+topic|Kultur & Kunst,topic|Wirtschaftspolitik,Undirected,0.012,3,0.04
+topic|Literatur,topic|Musik,Undirected,0.012,3,0.0833
+topic|Film & Kino,topic|Industrie & Mittelstand,Undirected,0.012,3,0.0882
+topic|Demokratie & Wahlen,topic|Religion & Glaube,Undirected,0.012,3,0.0337
+topic|Kultur & Kunst,topic|Religion & Glaube,Undirected,0.012,3,0.0536
+topic|Ethik & Werte,topic|Philosophie,Undirected,0.012,3,0.075
+topic|Industrie & Mittelstand,topic|Philosophie,Undirected,0.012,3,0.0882
+topic|Gesundheit & Pflege,topic|Religion & Glaube,Undirected,0.012,3,0.0938
+topic|Migration & Flucht,topic|Populismus & Autokratie,Undirected,0.012,3,0.0652
+topic|Gesundheit & Pflege,topic|Schule & Bildung,Undirected,0.012,3,0.0361
+topic|Wohnen & Stadt,topic|Zivilgesellschaft & Protest,Undirected,0.012,3,0.0385
+topic|Klimakrise,topic|Schule & Bildung,Undirected,0.012,3,0.038
+topic|Demokratie & Wahlen,topic|Film & Kino,Undirected,0.012,3,0.0316
+topic|Film & Kino,topic|Medien & Journalismus,Undirected,0.012,3,0.0484
+topic|Klimakrise,topic|Rechtsextremismus,Undirected,0.012,3,0.0857
+topic|Literatur,topic|Nahost,Undirected,0.012,3,0.0857
+topic|Literatur,topic|Rechtsextremismus,Undirected,0.012,3,0.0652
+topic|Medien & Journalismus,topic|Nahost,Undirected,0.012,3,0.0577
+topic|Demokratie & Wahlen,topic|Wohnen & Stadt,Undirected,0.012,3,0.0333
+topic|Geschichte & Erinnerung,topic|Justiz & Strafrecht,Undirected,0.012,3,0.0612
+topic|Justiz & Strafrecht,topic|Kultur & Kunst,Undirected,0.012,3,0.0566
+topic|Demokratie & Wahlen,topic|Musik,Undirected,0.012,3,0.0349
+topic|Kultur & Kunst,topic|Populismus & Autokratie,Undirected,0.012,3,0.0536
+topic|Hochschule & Wissenschaft,topic|Leistung & Meritokratie,Undirected,0.012,3,0.0545
+topic|Leistung & Meritokratie,topic|Schule & Bildung,Undirected,0.012,3,0.0448
+topic|Schule & Bildung,topic|Wirtschaftspolitik,Undirected,0.012,3,0.033
+topic|Europa & EU,topic|Philosophie,Undirected,0.012,3,0.0612
+topic|Philosophie,topic|Populismus & Autokratie,Undirected,0.012,3,0.1111
+topic|Philosophie,topic|USA & Transatlantik,Undirected,0.012,3,0.0968
+topic|Populismus & Autokratie,topic|USA & Transatlantik,Undirected,0.012,3,0.12
+topic|Bildungschancen & Aufstieg,topic|Rechtsextremismus,Undirected,0.012,3,0.1364
+topic|Europa & EU,topic|Gender & Feminismus,Undirected,0.012,3,0.0612
+topic|Energiewende,topic|Klimakrise,Undirected,0.012,3,0.1579
+topic|Föderalismus & Kommunen,topic|Umwelt & Natur,Undirected,0.012,3,0.0577
+topic|Nachhaltigkeit,topic|Umwelt & Natur,Undirected,0.012,3,0.1875
+topic|Daten & Datenschutz,topic|Demokratie & Wahlen,Undirected,0.012,3,0.0361
+topic|Film & Kino,topic|Hochschule & Wissenschaft,Undirected,0.012,3,0.0455
+topic|Social Media,topic|Weiterbildung,Undirected,0.012,3,0.0638
+topic|Migration & Flucht,topic|Nahost,Undirected,0.012,3,0.0714
+topic|Hochschule & Wissenschaft,topic|Rassismus & Antisemitismus,Undirected,0.012,3,0.0536
+topic|Kultur & Kunst,topic|Rassismus & Antisemitismus,Undirected,0.012,3,0.0577
+topic|Philosophie,topic|Rassismus & Antisemitismus,Undirected,0.012,3,0.1304
+topic|Migration & Flucht,topic|Wohnen & Stadt,Undirected,0.012,3,0.0638
+topic|Gesundheit & Pflege,topic|Literatur,Undirected,0.012,3,0.06
+topic|Gesundheit & Pflege,topic|Rechtsextremismus,Undirected,0.012,3,0.0769
+topic|Demokratie & Wahlen,topic|NATO & Sicherheitspolitik,Undirected,0.012,3,0.0357
+topic|Europa & EU,topic|Föderalismus & Kommunen,Undirected,0.012,3,0.0405
+topic|Gewerkschaft & Mitbestimmung,topic|Medien & Journalismus,Undirected,0.012,3,0.0492
+topic|Finanzen & Kapitalismus,topic|Inflation & Preise,Undirected,0.012,3,0.375
+topic|Föderalismus & Kommunen,topic|Literatur,Undirected,0.012,3,0.0429
+topic|Frieden & Abrüstung,topic|NATO & Sicherheitspolitik,Undirected,0.012,3,0.25
+topic|Geschichte & Erinnerung,topic|Nahost,Undirected,0.012,3,0.0625
+topic|Geschichte & Erinnerung,topic|USA & Transatlantik,Undirected,0.012,3,0.0536
+topic|Arbeit & Arbeitsmarkt,topic|Finanzen & Kapitalismus,Undirected,0.012,3,0.033
+topic|Arbeit & Arbeitsmarkt,topic|Justiz & Strafrecht,Undirected,0.012,3,0.0319
+topic|Familie & Kinder,topic|Justiz & Strafrecht,Undirected,0.012,3,0.0938
+topic|Familie & Kinder,topic|USA & Transatlantik,Undirected,0.012,3,0.0769
+topic|Film & Kino,topic|Gesundheit & Pflege,Undirected,0.012,3,0.0789
+topic|Gewerkschaft & Mitbestimmung,topic|USA & Transatlantik,Undirected,0.012,3,0.1
+topic|Arbeit & Arbeitsmarkt,topic|NATO & Sicherheitspolitik,Undirected,0.012,3,0.0326
+topic|Föderalismus & Kommunen,topic|Gender & Feminismus,Undirected,0.012,3,0.0517
+topic|Gender & Feminismus,topic|NATO & Sicherheitspolitik,Undirected,0.012,3,0.1364
+topic|NATO & Sicherheitspolitik,topic|Populismus & Autokratie,Undirected,0.012,3,0.1875
+topic|NATO & Sicherheitspolitik,topic|Wirtschaftspolitik,Undirected,0.012,3,0.0857
+topic|NATO & Sicherheitspolitik,topic|Zivilgesellschaft & Protest,Undirected,0.012,3,0.0417
+topic|Gesundheit & Pflege,topic|Wirtschaftspolitik,Undirected,0.012,3,0.0588
+topic|Verfassung & Rechtsstaat,topic|Wirtschaftspolitik,Undirected,0.012,3,0.0714
+topic|Arbeit & Arbeitsmarkt,topic|Menschenrechte,Undirected,0.012,3,0.0341
+topic|Gender & Feminismus,topic|Gesundheit & Pflege,Undirected,0.012,3,0.0789
+topic|Arbeit & Arbeitsmarkt,topic|Umwelt & Natur,Undirected,0.012,3,0.0309
+topic|Gender & Feminismus,topic|Umwelt & Natur,Undirected,0.012,3,0.1111
+topic|Arbeit & Arbeitsmarkt,topic|Globaler Süden,Undirected,0.012,3,0.0337
+topic|Frieden & Abrüstung,topic|Gender & Feminismus,Undirected,0.012,3,0.1304
+topic|Frieden & Abrüstung,topic|Globaler Süden,Undirected,0.012,3,0.3333
+topic|Frieden & Abrüstung,topic|Populismus & Autokratie,Undirected,0.012,3,0.1765
+topic|Gender & Feminismus,topic|Globaler Süden,Undirected,0.012,3,0.1579
+topic|Globaler Süden,topic|Hochschule & Wissenschaft,Undirected,0.012,3,0.0577
+topic|Globaler Süden,topic|Populismus & Autokratie,Undirected,0.012,3,0.2308
+topic|Globaler Süden,topic|Wirtschaftspolitik,Undirected,0.012,3,0.0938
+topic|Globaler Süden,topic|Zivilgesellschaft & Protest,Undirected,0.012,3,0.0435
+topic|Hochschule & Wissenschaft,topic|Nachhaltigkeit,Undirected,0.012,3,0.0545
+topic|Umwelt & Natur,topic|Zivilgesellschaft & Protest,Undirected,0.012,3,0.039
+topic|Rechtsextremismus,topic|Schule & Bildung,Undirected,0.012,3,0.038
+topic|Gesundheit & Pflege,topic|Medien & Journalismus,Undirected,0.012,3,0.0448
+topic|Daten & Datenschutz,topic|Künstliche Intelligenz,Undirected,0.012,3,0.1875
+topic|Föderalismus & Kommunen,topic|Verfassung & Rechtsstaat,Undirected,0.012,3,0.0556
+topic|Demokratie & Wahlen,topic|Digitalisierung,Undirected,0.012,3,0.037
+topic|Digitalisierung,topic|Europa & EU,Undirected,0.012,3,0.0857
+topic|Industrie & Mittelstand,topic|Wohnen & Stadt,Undirected,0.012,3,0.1034
+topic|Leistung & Meritokratie,topic|Medien & Journalismus,Undirected,0.012,3,0.0588
+topic|Daten & Datenschutz,topic|Weiterbildung,Undirected,0.012,3,0.0714
+topic|Klimakrise,topic|Verkehr & Mobilität,Undirected,0.012,3,0.1364
+topic|Digitalisierung,topic|Gesundheit & Pflege,Undirected,0.012,3,0.125
+topic|China,topic|Demokratie & Wahlen,Undirected,0.008,2,0.0247
+topic|China,topic|Europa & EU,Undirected,0.008,2,0.0571
+topic|China,topic|Künstliche Intelligenz,Undirected,0.008,2,0.1429
+topic|China,topic|Medien & Journalismus,Undirected,0.008,2,0.0417
+topic|Künstliche Intelligenz,topic|Literatur,Undirected,0.008,2,0.0488
+topic|Künstliche Intelligenz,topic|USA & Transatlantik,Undirected,0.008,2,0.0741
+topic|Literatur,topic|USA & Transatlantik,Undirected,0.008,2,0.0455
+topic|Europa & EU,topic|Militär & Bundeswehr,Undirected,0.008,2,0.0513
+topic|Hochschule & Wissenschaft,topic|Militär & Bundeswehr,Undirected,0.008,2,0.0357
+topic|Migration & Flucht,topic|NATO & Sicherheitspolitik,Undirected,0.008,2,0.0476
+topic|Migration & Flucht,topic|Russland,Undirected,0.008,2,0.05
+topic|Migration & Flucht,topic|Ukraine-Krieg,Undirected,0.008,2,0.0465
+topic|Militär & Bundeswehr,topic|NATO & Sicherheitspolitik,Undirected,0.008,2,0.1667
+topic|Militär & Bundeswehr,topic|Russland,Undirected,0.008,2,0.2
+topic|NATO & Sicherheitspolitik,topic|Ukraine-Krieg,Undirected,0.008,2,0.1538
+topic|Frieden & Abrüstung,topic|Nahost,Undirected,0.008,2,0.1429
+topic|Frieden & Abrüstung,topic|Ukraine-Krieg,Undirected,0.008,2,0.1429
+topic|Nahost,topic|USA & Transatlantik,Undirected,0.008,2,0.0909
+topic|Nahost,topic|Ukraine-Krieg,Undirected,0.008,2,0.1429
+topic|USA & Transatlantik,topic|Ukraine-Krieg,Undirected,0.008,2,0.0909
+topic|Gesundheit & Pflege,topic|USA & Transatlantik,Undirected,0.008,2,0.0541
+topic|Militär & Bundeswehr,topic|USA & Transatlantik,Undirected,0.008,2,0.0952
+topic|DDR & Ostdeutschland,topic|Migration & Flucht,Undirected,0.008,2,0.037
+topic|Arbeit & Arbeitsmarkt,topic|Queer & LGBTQ,Undirected,0.008,2,0.0227
+topic|Bildungschancen & Aufstieg,topic|Ethik & Werte,Undirected,0.008,2,0.069
+topic|Gender & Feminismus,topic|Queer & LGBTQ,Undirected,0.008,2,0.1111
+topic|Queer & LGBTQ,topic|Zivilgesellschaft & Protest,Undirected,0.008,2,0.0294
+topic|Verfassung & Rechtsstaat,topic|Zivilgesellschaft & Protest,Undirected,0.008,2,0.025
+topic|Familie & Kinder,topic|Verfassung & Rechtsstaat,Undirected,0.008,2,0.0526
+topic|Arbeit & Arbeitsmarkt,topic|Musik,Undirected,0.008,2,0.0211
+topic|DDR & Ostdeutschland,topic|Industrie & Mittelstand,Undirected,0.008,2,0.0556
+topic|DDR & Ostdeutschland,topic|Zivilgesellschaft & Protest,Undirected,0.008,2,0.0235
+topic|Musik,topic|Wirtschaftspolitik,Undirected,0.008,2,0.0526
+topic|Musik,topic|Zivilgesellschaft & Protest,Undirected,0.008,2,0.0267
+topic|Ethik & Werte,topic|Industrie & Mittelstand,Undirected,0.008,2,0.0476
+topic|Gender & Feminismus,topic|Industrie & Mittelstand,Undirected,0.008,2,0.0571
+topic|Gender & Feminismus,topic|Medien & Journalismus,Undirected,0.008,2,0.0317
+topic|Gender & Feminismus,topic|Philosophie,Undirected,0.008,2,0.0588
+topic|Philosophie,topic|Zivilgesellschaft & Protest,Undirected,0.008,2,0.0238
+topic|Armut & Ungleichheit,topic|Religion & Glaube,Undirected,0.008,2,0.087
+topic|Religion & Glaube,topic|Wohnen & Stadt,Undirected,0.008,2,0.087
+topic|DDR & Ostdeutschland,topic|Populismus & Autokratie,Undirected,0.008,2,0.069
+topic|Armut & Ungleichheit,topic|Föderalismus & Kommunen,Undirected,0.008,2,0.037
+topic|Armut & Ungleichheit,topic|Schule & Bildung,Undirected,0.008,2,0.027
+topic|Armut & Ungleichheit,topic|Zivilgesellschaft & Protest,Undirected,0.008,2,0.0253
+topic|Familie & Kinder,topic|Weiterbildung,Undirected,0.008,2,0.0317
+topic|Föderalismus & Kommunen,topic|Kultur & Kunst,Undirected,0.008,2,0.0227
+topic|Gesundheit & Pflege,topic|Weiterbildung,Undirected,0.008,2,0.0333
+topic|Schule & Bildung,topic|Wohnen & Stadt,Undirected,0.008,2,0.027
+topic|Weiterbildung,topic|Wohnen & Stadt,Undirected,0.008,2,0.04
+topic|Ethik & Werte,topic|Klimakrise,Undirected,0.008,2,0.0476
+topic|Film & Kino,topic|Klimakrise,Undirected,0.008,2,0.0571
+topic|Film & Kino,topic|Nahost,Undirected,0.008,2,0.0833
+topic|Film & Kino,topic|Rechtsextremismus,Undirected,0.008,2,0.0571
+topic|Klimakrise,topic|Nahost,Undirected,0.008,2,0.08
+topic|Geschichte & Erinnerung,topic|Inflation & Preise,Undirected,0.008,2,0.0435
+topic|Inflation & Preise,topic|Kultur & Kunst,Undirected,0.008,2,0.04
+topic|Inflation & Preise,topic|Migration & Flucht,Undirected,0.008,2,0.05
+topic|Armut & Ungleichheit,topic|Geschichte & Erinnerung,Undirected,0.008,2,0.037
+topic|Armut & Ungleichheit,topic|Justiz & Strafrecht,Undirected,0.008,2,0.1
+topic|Armut & Ungleichheit,topic|Links & Kapitalismuskritik,Undirected,0.008,2,0.125
+topic|Geschichte & Erinnerung,topic|Wohnen & Stadt,Undirected,0.008,2,0.037
+topic|Justiz & Strafrecht,topic|Links & Kapitalismuskritik,Undirected,0.008,2,0.1667
+topic|Justiz & Strafrecht,topic|Wohnen & Stadt,Undirected,0.008,2,0.1
+topic|Links & Kapitalismuskritik,topic|Wohnen & Stadt,Undirected,0.008,2,0.125
+topic|Demokratie & Wahlen,topic|Militär & Bundeswehr,Undirected,0.008,2,0.0235
+topic|Geschichte & Erinnerung,topic|Militär & Bundeswehr,Undirected,0.008,2,0.0417
+topic|Gewerkschaft & Mitbestimmung,topic|Kultur & Kunst,Undirected,0.008,2,0.0323
+topic|Gewerkschaft & Mitbestimmung,topic|Populismus & Autokratie,Undirected,0.008,2,0.0741
+topic|Hochschule & Wissenschaft,topic|Inflation & Preise,Undirected,0.008,2,0.037
+topic|Armut & Ungleichheit,topic|Hochschule & Wissenschaft,Undirected,0.008,2,0.0323
+topic|Armut & Ungleichheit,topic|Wirtschaftspolitik,Undirected,0.008,2,0.0476
+topic|Familie & Kinder,topic|Leistung & Meritokratie,Undirected,0.008,2,0.0645
+topic|Leistung & Meritokratie,topic|Wirtschaftspolitik,Undirected,0.008,2,0.0556
+topic|Populismus & Autokratie,topic|Rechtsextremismus,Undirected,0.008,2,0.069
+topic|Bildungschancen & Aufstieg,topic|Justiz & Strafrecht,Undirected,0.008,2,0.1538
+topic|Bildungschancen & Aufstieg,topic|Medien & Journalismus,Undirected,0.008,2,0.0392
+topic|Justiz & Strafrecht,topic|Rechtsextremismus,Undirected,0.008,2,0.0769
+topic|Familie & Kinder,topic|Gender & Feminismus,Undirected,0.008,2,0.0476
+topic|Philosophie,topic|Religion & Glaube,Undirected,0.008,2,0.0714
+topic|Religion & Glaube,topic|Wirtschaftspolitik,Undirected,0.008,2,0.0488
+topic|Föderalismus & Kommunen,topic|Nachhaltigkeit,Undirected,0.008,2,0.0417
+topic|Klimakrise,topic|Nachhaltigkeit,Undirected,0.008,2,0.0833
+topic|Klimakrise,topic|Philosophie,Undirected,0.008,2,0.0571
+topic|Daten & Datenschutz,topic|Klimakrise,Undirected,0.008,2,0.087
+topic|Daten & Datenschutz,topic|Medien & Journalismus,Undirected,0.008,2,0.0392
+topic|Daten & Datenschutz,topic|Wirtschaftspolitik,Undirected,0.008,2,0.0571
+topic|Rechtsextremismus,topic|Wirtschaftspolitik,Undirected,0.008,2,0.0417
+topic|Europa & EU,topic|Verkehr & Mobilität,Undirected,0.008,2,0.0526
+topic|Hochschule & Wissenschaft,topic|Social Media,Undirected,0.008,2,0.0333
+topic|Hochschule & Wissenschaft,topic|Wohnen & Stadt,Undirected,0.008,2,0.0323
+topic|DDR & Ostdeutschland,topic|Gesundheit & Pflege,Undirected,0.008,2,0.05
+topic|Europa & EU,topic|Umwelt & Natur,Undirected,0.008,2,0.0455
+topic|Föderalismus & Kommunen,topic|Geschichte & Erinnerung,Undirected,0.008,2,0.0238
+topic|Föderalismus & Kommunen,topic|NATO & Sicherheitspolitik,Undirected,0.008,2,0.0417
+topic|Geschichte & Erinnerung,topic|NATO & Sicherheitspolitik,Undirected,0.008,2,0.0417
+topic|Gewerkschaft & Mitbestimmung,topic|NATO & Sicherheitspolitik,Undirected,0.008,2,0.0909
+topic|Medien & Journalismus,topic|NATO & Sicherheitspolitik,Undirected,0.008,2,0.0385
+topic|Medien & Journalismus,topic|Umwelt & Natur,Undirected,0.008,2,0.0351
+topic|NATO & Sicherheitspolitik,topic|Umwelt & Natur,Undirected,0.008,2,0.1176
+topic|Finanzen & Kapitalismus,topic|Hochschule & Wissenschaft,Undirected,0.008,2,0.0364
+topic|Medien & Journalismus,topic|Musik,Undirected,0.008,2,0.037
+topic|Frieden & Abrüstung,topic|Geschichte & Erinnerung,Undirected,0.008,2,0.0408
+topic|NATO & Sicherheitspolitik,topic|USA & Transatlantik,Undirected,0.008,2,0.0952
+topic|Armut & Ungleichheit,topic|Gewerkschaft & Mitbestimmung,Undirected,0.008,2,0.0714
+topic|Literatur,topic|Ukraine-Krieg,Undirected,0.008,2,0.0556
+topic|Ethik & Werte,topic|Justiz & Strafrecht,Undirected,0.008,2,0.0625
+topic|Justiz & Strafrecht,topic|Zivilgesellschaft & Protest,Undirected,0.008,2,0.0267
+topic|USA & Transatlantik,topic|Zivilgesellschaft & Protest,Undirected,0.008,2,0.0244
+topic|Familie & Kinder,topic|Gewerkschaft & Mitbestimmung,Undirected,0.008,2,0.0488
+topic|Föderalismus & Kommunen,topic|Religion & Glaube,Undirected,0.008,2,0.0377
+topic|Gesundheit & Pflege,topic|Gewerkschaft & Mitbestimmung,Undirected,0.008,2,0.0526
+topic|Gewerkschaft & Mitbestimmung,topic|Religion & Glaube,Undirected,0.008,2,0.0741
+topic|Geschichte & Erinnerung,topic|Gesundheit & Pflege,Undirected,0.008,2,0.0312
+topic|Populismus & Autokratie,topic|Verfassung & Rechtsstaat,Undirected,0.008,2,0.0833
+topic|Geschichte & Erinnerung,topic|Rassismus & Antisemitismus,Undirected,0.008,2,0.0408
+topic|Bildungschancen & Aufstieg,topic|Europa & EU,Undirected,0.008,2,0.0526
+topic|Bildungschancen & Aufstieg,topic|Gewerkschaft & Mitbestimmung,Undirected,0.008,2,0.0952
+topic|Frieden & Abrüstung,topic|Gewerkschaft & Mitbestimmung,Undirected,0.008,2,0.087
+topic|Frieden & Abrüstung,topic|Migration & Flucht,Undirected,0.008,2,0.0465
+topic|Gewerkschaft & Mitbestimmung,topic|Hochschule & Wissenschaft,Undirected,0.008,2,0.0303
+topic|Gewerkschaft & Mitbestimmung,topic|Migration & Flucht,Undirected,0.008,2,0.0385
+topic|Gewerkschaft & Mitbestimmung,topic|Rechtsextremismus,Undirected,0.008,2,0.0588
+topic|Arbeit & Arbeitsmarkt,topic|Sozialpolitik & Rente,Undirected,0.008,2,0.0225
+topic|Armut & Ungleichheit,topic|Nachhaltigkeit,Undirected,0.008,2,0.1111
+topic|Armut & Ungleichheit,topic|Sozialpolitik & Rente,Undirected,0.008,2,0.1429
+topic|Demokratie & Wahlen,topic|Nachhaltigkeit,Undirected,0.008,2,0.0235
+topic|Demokratie & Wahlen,topic|Sozialpolitik & Rente,Undirected,0.008,2,0.0247
+topic|Nachhaltigkeit,topic|Sozialpolitik & Rente,Undirected,0.008,2,0.25
+topic|Populismus & Autokratie,topic|Religion & Glaube,Undirected,0.008,2,0.0909
+topic|Religion & Glaube,topic|Zivilgesellschaft & Protest,Undirected,0.008,2,0.0256
+topic|Gesundheit & Pflege,topic|Umwelt & Natur,Undirected,0.008,2,0.0606
+topic|Gesundheit & Pflege,topic|Verfassung & Rechtsstaat,Undirected,0.008,2,0.0571
+topic|Literatur,topic|Social Media,Undirected,0.008,2,0.0513
+topic|Hochschule & Wissenschaft,topic|Religion & Glaube,Undirected,0.008,2,0.0328
+topic|Medien & Journalismus,topic|Rassismus & Antisemitismus,Undirected,0.008,2,0.0377
+topic|Rassismus & Antisemitismus,topic|Schule & Bildung,Undirected,0.008,2,0.029
+topic|Demokratie & Wahlen,topic|Verkehr & Mobilität,Undirected,0.008,2,0.0238
+topic|Gender & Feminismus,topic|Migration & Flucht,Undirected,0.008,2,0.0377
+topic|Gesundheit & Pflege,topic|Migration & Flucht,Undirected,0.008,2,0.0345
+topic|Gesundheit & Pflege,topic|Verkehr & Mobilität,Undirected,0.008,2,0.0741
+topic|Verkehr & Mobilität,topic|Zivilgesellschaft & Protest,Undirected,0.008,2,0.0278
+topic|Finanzen & Kapitalismus,topic|Gender & Feminismus,Undirected,0.008,2,0.0909
+topic|Finanzen & Kapitalismus,topic|Umwelt & Natur,Undirected,0.008,2,0.125
+topic|Weiterbildung,topic|Wirtschaftspolitik,Undirected,0.008,2,0.0294
+topic|Finanzen & Kapitalismus,topic|USA & Transatlantik,Undirected,0.008,2,0.1
+topic|Frieden & Abrüstung,topic|Gesundheit & Pflege,Undirected,0.008,2,0.069
+topic|Gesundheit & Pflege,topic|Globaler Süden,Undirected,0.008,2,0.08
+topic|Gesundheit & Pflege,topic|NATO & Sicherheitspolitik,Undirected,0.008,2,0.0714
+topic|Gesundheit & Pflege,topic|Populismus & Autokratie,Undirected,0.008,2,0.0606
+topic|Globaler Süden,topic|NATO & Sicherheitspolitik,Undirected,0.008,2,0.2222
+topic|Industrie & Mittelstand,topic|Migration & Flucht,Undirected,0.008,2,0.037
+topic|Bildungschancen & Aufstieg,topic|Geschichte & Erinnerung,Undirected,0.008,2,0.0426
+topic|DDR & Ostdeutschland,topic|Religion & Glaube,Undirected,0.008,2,0.069
+topic|Geschichte & Erinnerung,topic|Religion & Glaube,Undirected,0.008,2,0.0377
+topic|Verfassung & Rechtsstaat,topic|Weiterbildung,Undirected,0.008,2,0.0392
+topic|Demokratie & Wahlen,topic|Menschenrechte,Undirected,0.008,2,0.0247
+topic|Ethik & Werte,topic|Populismus & Autokratie,Undirected,0.008,2,0.0571
+topic|Menschenrechte,topic|Wirtschaftspolitik,Undirected,0.008,2,0.0625
+topic|Daten & Datenschutz,topic|Ethik & Werte,Undirected,0.008,2,0.069
+topic|Daten & Datenschutz,topic|Europa & EU,Undirected,0.008,2,0.0526
+topic|Daten & Datenschutz,topic|Industrie & Mittelstand,Undirected,0.008,2,0.087
+topic|Leistung & Meritokratie,topic|Zivilgesellschaft & Protest,Undirected,0.008,2,0.0274
+topic|Hochschule & Wissenschaft,topic|Psychische Gesundheit,Undirected,0.008,2,0.0392
+topic|Psychische Gesundheit,topic|Zivilgesellschaft & Protest,Undirected,0.008,2,0.0294
+topic|Arbeit & Arbeitsmarkt,topic|Nahost,Undirected,0.008,2,0.0213
+topic|Kultur & Kunst,topic|Nahost,Undirected,0.008,2,0.0377
+topic|Literatur,topic|Migration & Flucht,Undirected,0.008,2,0.0308
+topic|Digitalisierung,topic|Künstliche Intelligenz,Undirected,0.008,2,0.1333
+topic|Europa & EU,topic|Social Media,Undirected,0.008,2,0.0465
+topic|Arbeit & Arbeitsmarkt,topic|Wohnen & Stadt,Undirected,0.008,2,0.0202
+topic|Föderalismus & Kommunen,topic|Industrie & Mittelstand,Undirected,0.008,2,0.0333
+topic|Leistung & Meritokratie,topic|USA & Transatlantik,Undirected,0.008,2,0.0952
+topic|Leistung & Meritokratie,topic|Weiterbildung,Undirected,0.008,2,0.0455
+topic|Klimakrise,topic|Wohnen & Stadt,Undirected,0.008,2,0.0667
+topic|Wirtschaftspolitik,topic|Wohnen & Stadt,Undirected,0.008,2,0.0476
+topic|Daten & Datenschutz,topic|Umwelt & Natur,Undirected,0.008,2,0.125
+topic|Daten & Datenschutz,topic|Föderalismus & Kommunen,Undirected,0.008,2,0.0426
+topic|Industrie & Mittelstand,topic|Klimakrise,Undirected,0.008,2,0.0556
+topic|Armut & Ungleichheit,topic|Industrie & Mittelstand,Undirected,0.008,2,0.0667
+topic|Demokratie & Wahlen,topic|Energiewende,Undirected,0.008,2,0.0247
+topic|Digitalisierung,topic|Energiewende,Undirected,0.008,2,0.4
+topic|Digitalisierung,topic|Klimakrise,Undirected,0.008,2,0.0952
+topic|Energiewende,topic|Europa & EU,Undirected,0.008,2,0.0571
+topic|Energiewende,topic|Gesundheit & Pflege,Undirected,0.008,2,0.0833
+topic|Europa & EU,topic|Gesundheit & Pflege,Undirected,0.008,2,0.0364
+topic|Arbeit & Arbeitsmarkt,topic|China,Undirected,0.004,1,0.0111
+topic|China,topic|Ethik & Werte,Undirected,0.004,1,0.037
+topic|China,topic|Kultur & Kunst,Undirected,0.004,1,0.0204
+topic|China,topic|Literatur,Undirected,0.004,1,0.0312
+topic|Kultur & Kunst,topic|Künstliche Intelligenz,Undirected,0.004,1,0.0169
+topic|Familie & Kinder,topic|Militär & Bundeswehr,Undirected,0.004,1,0.0312
+topic|Familie & Kinder,topic|NATO & Sicherheitspolitik,Undirected,0.004,1,0.0312
+topic|Familie & Kinder,topic|Russland,Undirected,0.004,1,0.0333
+topic|Familie & Kinder,topic|Ukraine-Krieg,Undirected,0.004,1,0.0303
+topic|Hochschule & Wissenschaft,topic|Russland,Undirected,0.004,1,0.0182
+topic|Migration & Flucht,topic|Militär & Bundeswehr,Undirected,0.004,1,0.0233
+topic|NATO & Sicherheitspolitik,topic|Russland,Undirected,0.004,1,0.0909
+topic|Demokratie & Wahlen,topic|Russland,Undirected,0.004,1,0.0119
+topic|Demokratie & Wahlen,topic|Ukraine-Krieg,Undirected,0.004,1,0.0115
+topic|Ethik & Werte,topic|Russland,Undirected,0.004,1,0.0345
+topic|Ethik & Werte,topic|Ukraine-Krieg,Undirected,0.004,1,0.0312
+topic|Frieden & Abrüstung,topic|Russland,Undirected,0.004,1,0.0833
+topic|Nahost,topic|Russland,Undirected,0.004,1,0.0833
+topic|Nahost,topic|Wirtschaftspolitik,Undirected,0.004,1,0.0263
+topic|Russland,topic|USA & Transatlantik,Undirected,0.004,1,0.05
+topic|Russland,topic|Wirtschaftspolitik,Undirected,0.004,1,0.0286
+topic|Ukraine-Krieg,topic|Wirtschaftspolitik,Undirected,0.004,1,0.0263
+topic|Gesundheit & Pflege,topic|Militär & Bundeswehr,Undirected,0.004,1,0.0345
+topic|Gesundheit & Pflege,topic|Rassismus & Antisemitismus,Undirected,0.004,1,0.0333
+topic|Militär & Bundeswehr,topic|Rassismus & Antisemitismus,Undirected,0.004,1,0.0714
+topic|Rassismus & Antisemitismus,topic|USA & Transatlantik,Undirected,0.004,1,0.0435
+topic|DDR & Ostdeutschland,topic|Europa & EU,Undirected,0.004,1,0.0192
+topic|Bildungschancen & Aufstieg,topic|Gender & Feminismus,Undirected,0.004,1,0.0435
+topic|Bildungschancen & Aufstieg,topic|Queer & LGBTQ,Undirected,0.004,1,0.1429
+topic|Bildungschancen & Aufstieg,topic|Schule & Bildung,Undirected,0.004,1,0.0147
+topic|Bildungschancen & Aufstieg,topic|Verfassung & Rechtsstaat,Undirected,0.004,1,0.0526
+topic|Bildungschancen & Aufstieg,topic|Zivilgesellschaft & Protest,Undirected,0.004,1,0.0137
+topic|Ethik & Werte,topic|Queer & LGBTQ,Undirected,0.004,1,0.0385
+topic|Gender & Feminismus,topic|Verfassung & Rechtsstaat,Undirected,0.004,1,0.0323
+topic|Hochschule & Wissenschaft,topic|Queer & LGBTQ,Undirected,0.004,1,0.0192
+topic|Queer & LGBTQ,topic|Schule & Bildung,Undirected,0.004,1,0.0156
+topic|Queer & LGBTQ,topic|Verfassung & Rechtsstaat,Undirected,0.004,1,0.0667
+topic|Gewerkschaft & Mitbestimmung,topic|Philosophie,Undirected,0.004,1,0.0294
+topic|Philosophie,topic|Weiterbildung,Undirected,0.004,1,0.0179
+topic|Industrie & Mittelstand,topic|Musik,Undirected,0.004,1,0.037
+topic|Arbeit & Arbeitsmarkt,topic|Militär & Bundeswehr,Undirected,0.004,1,0.0106
+topic|DDR & Ostdeutschland,topic|Militär & Bundeswehr,Undirected,0.004,1,0.04
+topic|Film & Kino,topic|Militär & Bundeswehr,Undirected,0.004,1,0.0417
+topic|Industrie & Mittelstand,topic|Militär & Bundeswehr,Undirected,0.004,1,0.04
+topic|Literatur,topic|Militär & Bundeswehr,Undirected,0.004,1,0.0278
+topic|Geschichte & Erinnerung,topic|Philosophie,Undirected,0.004,1,0.0167
+topic|Armut & Ungleichheit,topic|Weiterbildung,Undirected,0.004,1,0.0196
+topic|Kultur & Kunst,topic|Weiterbildung,Undirected,0.004,1,0.0118
+topic|Europa & EU,topic|Film & Kino,Undirected,0.004,1,0.0196
+topic|Klimakrise,topic|Literatur,Undirected,0.004,1,0.0208
+topic|Nahost,topic|Rechtsextremismus,Undirected,0.004,1,0.0385
+topic|Nahost,topic|Zivilgesellschaft & Protest,Undirected,0.004,1,0.0133
+topic|Arbeit & Arbeitsmarkt,topic|Cyber & Überwachung,Undirected,0.004,1,0.0114
+topic|Cyber & Überwachung,topic|DDR & Ostdeutschland,Undirected,0.004,1,0.0526
+topic|Cyber & Überwachung,topic|Hochschule & Wissenschaft,Undirected,0.004,1,0.0196
+topic|Gewerkschaft & Mitbestimmung,topic|Links & Kapitalismuskritik,Undirected,0.004,1,0.0476
+topic|Gewerkschaft & Mitbestimmung,topic|Militär & Bundeswehr,Undirected,0.004,1,0.0435
+topic|Gewerkschaft & Mitbestimmung,topic|Musik,Undirected,0.004,1,0.04
+topic|Kultur & Kunst,topic|Militär & Bundeswehr,Undirected,0.004,1,0.0189
+topic|Links & Kapitalismuskritik,topic|Militär & Bundeswehr,Undirected,0.004,1,0.0909
+topic|Links & Kapitalismuskritik,topic|Musik,Undirected,0.004,1,0.0769
+topic|Links & Kapitalismuskritik,topic|Populismus & Autokratie,Undirected,0.004,1,0.0625
+topic|Links & Kapitalismuskritik,topic|Zivilgesellschaft & Protest,Undirected,0.004,1,0.0139
+topic|Militär & Bundeswehr,topic|Musik,Undirected,0.004,1,0.0667
+topic|Militär & Bundeswehr,topic|Populismus & Autokratie,Undirected,0.004,1,0.0556
+topic|Militär & Bundeswehr,topic|Zivilgesellschaft & Protest,Undirected,0.004,1,0.0135
+topic|Musik,topic|Populismus & Autokratie,Undirected,0.004,1,0.05
+topic|Armut & Ungleichheit,topic|Leistung & Meritokratie,Undirected,0.004,1,0.0526
+topic|Bildungschancen & Aufstieg,topic|Philosophie,Undirected,0.004,1,0.0435
+topic|Justiz & Strafrecht,topic|Medien & Journalismus,Undirected,0.004,1,0.0182
+topic|Justiz & Strafrecht,topic|Philosophie,Undirected,0.004,1,0.0385
+topic|Medien & Journalismus,topic|Religion & Glaube,Undirected,0.004,1,0.0172
+topic|Energiewende,topic|Föderalismus & Kommunen,Undirected,0.004,1,0.0222
+topic|Energiewende,topic|Nachhaltigkeit,Undirected,0.004,1,0.1111
+topic|Energiewende,topic|Philosophie,Undirected,0.004,1,0.05
+topic|Energiewende,topic|Umwelt & Natur,Undirected,0.004,1,0.0714
+topic|Energiewende,topic|Wirtschaftspolitik,Undirected,0.004,1,0.0303
+topic|Föderalismus & Kommunen,topic|Philosophie,Undirected,0.004,1,0.0167
+topic|Nachhaltigkeit,topic|Philosophie,Undirected,0.004,1,0.0417
+topic|Philosophie,topic|Umwelt & Natur,Undirected,0.004,1,0.0345
+topic|Industrie & Mittelstand,topic|Religion & Glaube,Undirected,0.004,1,0.0333
+topic|Daten & Datenschutz,topic|Film & Kino,Undirected,0.004,1,0.0435
+topic|Daten & Datenschutz,topic|Hochschule & Wissenschaft,Undirected,0.004,1,0.0179
+topic|Daten & Datenschutz,topic|Kultur & Kunst,Undirected,0.004,1,0.0192
+topic|Daten & Datenschutz,topic|Philosophie,Undirected,0.004,1,0.0435
+topic|Daten & Datenschutz,topic|Rechtsextremismus,Undirected,0.004,1,0.0417
+topic|Film & Kino,topic|Philosophie,Undirected,0.004,1,0.0286
+topic|Film & Kino,topic|Wirtschaftspolitik,Undirected,0.004,1,0.0208
+topic|Klimakrise,topic|Kultur & Kunst,Undirected,0.004,1,0.0154
+topic|Hochschule & Wissenschaft,topic|Künstliche Intelligenz,Undirected,0.004,1,0.0159
+topic|Atomenergie,topic|Demokratie & Wahlen,Undirected,0.004,1,0.0125
+topic|Atomenergie,topic|Klimakrise,Undirected,0.004,1,0.0526
+topic|Atomenergie,topic|Migration & Flucht,Undirected,0.004,1,0.027
+topic|Atomenergie,topic|Nahost,Undirected,0.004,1,0.125
+topic|Atomenergie,topic|Umwelt & Natur,Undirected,0.004,1,0.0833
+topic|Migration & Flucht,topic|Umwelt & Natur,Undirected,0.004,1,0.0208
+topic|Nahost,topic|Umwelt & Natur,Undirected,0.004,1,0.0526
+topic|Gewerkschaft & Mitbestimmung,topic|Industrie & Mittelstand,Undirected,0.004,1,0.0286
+topic|DDR & Ostdeutschland,topic|Rechtsextremismus,Undirected,0.004,1,0.027
+topic|Arbeit & Arbeitsmarkt,topic|Links & Kapitalismuskritik,Undirected,0.004,1,0.0109
+topic|Film & Kino,topic|Links & Kapitalismuskritik,Undirected,0.004,1,0.0455
+topic|Industrie & Mittelstand,topic|Links & Kapitalismuskritik,Undirected,0.004,1,0.0435
+topic|Geschichte & Erinnerung,topic|Umwelt & Natur,Undirected,0.004,1,0.0185
+topic|Gewerkschaft & Mitbestimmung,topic|Umwelt & Natur,Undirected,0.004,1,0.0357
+topic|NATO & Sicherheitspolitik,topic|Schule & Bildung,Undirected,0.004,1,0.0145
+topic|NATO & Sicherheitspolitik,topic|Weiterbildung,Undirected,0.004,1,0.0222
+topic|Europa & EU,topic|Sozialpolitik & Rente,Undirected,0.004,1,0.0278
+topic|Föderalismus & Kommunen,topic|Sozialpolitik & Rente,Undirected,0.004,1,0.0222
+topic|Hochschule & Wissenschaft,topic|Sozialpolitik & Rente,Undirected,0.004,1,0.0189
+topic|Klimakrise,topic|Sozialpolitik & Rente,Undirected,0.004,1,0.0476
+topic|Sozialpolitik & Rente,topic|Zivilgesellschaft & Protest,Undirected,0.004,1,0.0143
+topic|Finanzen & Kapitalismus,topic|Leistung & Meritokratie,Undirected,0.004,1,0.0833
+topic|Finanzen & Kapitalismus,topic|Schule & Bildung,Undirected,0.004,1,0.0147
+topic|Inflation & Preise,topic|Leistung & Meritokratie,Undirected,0.004,1,0.0909
+topic|Inflation & Preise,topic|Schule & Bildung,Undirected,0.004,1,0.0149
+topic|Inflation & Preise,topic|Wirtschaftspolitik,Undirected,0.004,1,0.0286
+topic|Föderalismus & Kommunen,topic|Musik,Undirected,0.004,1,0.0196
+topic|China,topic|Frieden & Abrüstung,Undirected,0.004,1,0.1
+topic|China,topic|Geschichte & Erinnerung,Undirected,0.004,1,0.0222
+topic|China,topic|Hochschule & Wissenschaft,Undirected,0.004,1,0.0189
+topic|China,topic|Militär & Bundeswehr,Undirected,0.004,1,0.1111
+topic|China,topic|NATO & Sicherheitspolitik,Undirected,0.004,1,0.1111
+topic|China,topic|Nahost,Undirected,0.004,1,0.1
+topic|China,topic|Ukraine-Krieg,Undirected,0.004,1,0.1
+topic|Frieden & Abrüstung,topic|Militär & Bundeswehr,Undirected,0.004,1,0.0714
+topic|Geschichte & Erinnerung,topic|Ukraine-Krieg,Undirected,0.004,1,0.02
+topic|Hochschule & Wissenschaft,topic|Nahost,Undirected,0.004,1,0.0172
+topic|Militär & Bundeswehr,topic|Nahost,Undirected,0.004,1,0.0714
+topic|NATO & Sicherheitspolitik,topic|Nahost,Undirected,0.004,1,0.0714
+topic|Arbeit & Arbeitsmarkt,topic|Inflation & Preise,Undirected,0.004,1,0.0109
+topic|Armut & Ungleichheit,topic|Finanzen & Kapitalismus,Undirected,0.004,1,0.0556
+topic|Armut & Ungleichheit,topic|Inflation & Preise,Undirected,0.004,1,0.0588
+topic|Finanzen & Kapitalismus,topic|Gewerkschaft & Mitbestimmung,Undirected,0.004,1,0.0455
+topic|Gewerkschaft & Mitbestimmung,topic|Inflation & Preise,Undirected,0.004,1,0.0476
+topic|Ethik & Werte,topic|Familie & Kinder,Undirected,0.004,1,0.02
+topic|Hochschule & Wissenschaft,topic|Musik,Undirected,0.004,1,0.0169
+topic|Musik,topic|Social Media,Undirected,0.004,1,0.0526
+topic|Justiz & Strafrecht,topic|Schule & Bildung,Undirected,0.004,1,0.0141
+topic|Justiz & Strafrecht,topic|Verfassung & Rechtsstaat,Undirected,0.004,1,0.0455
+topic|Schule & Bildung,topic|USA & Transatlantik,Undirected,0.004,1,0.0128
+topic|USA & Transatlantik,topic|Verfassung & Rechtsstaat,Undirected,0.004,1,0.0345
+topic|Gewerkschaft & Mitbestimmung,topic|Wohnen & Stadt,Undirected,0.004,1,0.0345
+topic|Film & Kino,topic|Schule & Bildung,Undirected,0.004,1,0.0125
+topic|Musik,topic|Umwelt & Natur,Undirected,0.004,1,0.05
+topic|Literatur,topic|Populismus & Autokratie,Undirected,0.004,1,0.0244
+topic|Literatur,topic|Verfassung & Rechtsstaat,Undirected,0.004,1,0.0233
+topic|Musik,topic|Rassismus & Antisemitismus,Undirected,0.004,1,0.0625
+topic|Bildungschancen & Aufstieg,topic|Demokratie & Wahlen,Undirected,0.004,1,0.0118
+topic|Bildungschancen & Aufstieg,topic|Frieden & Abrüstung,Undirected,0.004,1,0.0769
+topic|Bildungschancen & Aufstieg,topic|Klimakrise,Undirected,0.004,1,0.0417
+topic|Bildungschancen & Aufstieg,topic|Migration & Flucht,Undirected,0.004,1,0.0238
+topic|Bildungschancen & Aufstieg,topic|Wirtschaftspolitik,Undirected,0.004,1,0.0278
+topic|Ethik & Werte,topic|Gewerkschaft & Mitbestimmung,Undirected,0.004,1,0.0244
+topic|Ethik & Werte,topic|Rechtsextremismus,Undirected,0.004,1,0.0233
+topic|Frieden & Abrüstung,topic|Klimakrise,Undirected,0.004,1,0.0385
+topic|Frieden & Abrüstung,topic|Medien & Journalismus,Undirected,0.004,1,0.0185
+topic|Frieden & Abrüstung,topic|Rechtsextremismus,Undirected,0.004,1,0.0385
+topic|Gewerkschaft & Mitbestimmung,topic|Klimakrise,Undirected,0.004,1,0.0286
+topic|Klimakrise,topic|USA & Transatlantik,Undirected,0.004,1,0.0294
+topic|Migration & Flucht,topic|Rechtsextremismus,Undirected,0.004,1,0.0182
+topic|Migration & Flucht,topic|USA & Transatlantik,Undirected,0.004,1,0.0192
+topic|Demokratie & Wahlen,topic|Queer & LGBTQ,Undirected,0.004,1,0.0123
+topic|Föderalismus & Kommunen,topic|Populismus & Autokratie,Undirected,0.004,1,0.0185
+topic|Föderalismus & Kommunen,topic|Queer & LGBTQ,Undirected,0.004,1,0.0227
+topic|Gender & Feminismus,topic|Gewerkschaft & Mitbestimmung,Undirected,0.004,1,0.0294
+topic|Gender & Feminismus,topic|Religion & Glaube,Undirected,0.004,1,0.0345
+topic|Gewerkschaft & Mitbestimmung,topic|Queer & LGBTQ,Undirected,0.004,1,0.0556
+topic|NATO & Sicherheitspolitik,topic|Queer & LGBTQ,Undirected,0.004,1,0.125
+topic|NATO & Sicherheitspolitik,topic|Religion & Glaube,Undirected,0.004,1,0.0556
+topic|Populismus & Autokratie,topic|Queer & LGBTQ,Undirected,0.004,1,0.0769
+topic|Queer & LGBTQ,topic|Religion & Glaube,Undirected,0.004,1,0.0769
+topic|Queer & LGBTQ,topic|Wirtschaftspolitik,Undirected,0.004,1,0.0312
+topic|Klimakrise,topic|Verfassung & Rechtsstaat,Undirected,0.004,1,0.0312
+topic|Umwelt & Natur,topic|Verfassung & Rechtsstaat,Undirected,0.004,1,0.04
+topic|Föderalismus & Kommunen,topic|Künstliche Intelligenz,Undirected,0.004,1,0.0182
+topic|Arbeit & Arbeitsmarkt,topic|Russland,Undirected,0.004,1,0.0109
+topic|Arbeit & Arbeitsmarkt,topic|Ukraine-Krieg,Undirected,0.004,1,0.0105
+topic|Film & Kino,topic|Menschenrechte,Undirected,0.004,1,0.05
+topic|Film & Kino,topic|Migration & Flucht,Undirected,0.004,1,0.0185
+topic|Film & Kino,topic|Russland,Undirected,0.004,1,0.0455
+topic|Film & Kino,topic|Ukraine-Krieg,Undirected,0.004,1,0.04
+topic|Menschenrechte,topic|Migration & Flucht,Undirected,0.004,1,0.0256
+topic|Menschenrechte,topic|Russland,Undirected,0.004,1,0.1429
+topic|Menschenrechte,topic|Ukraine-Krieg,Undirected,0.004,1,0.1
+topic|DDR & Ostdeutschland,topic|Demokratie & Wahlen,Undirected,0.004,1,0.0102
+topic|Gender & Feminismus,topic|Verkehr & Mobilität,Undirected,0.004,1,0.0435
+topic|Hochschule & Wissenschaft,topic|Verkehr & Mobilität,Undirected,0.004,1,0.0179
+topic|Familie & Kinder,topic|Finanzen & Kapitalismus,Undirected,0.004,1,0.0323
+topic|Familie & Kinder,topic|Klimakrise,Undirected,0.004,1,0.0227
+topic|Familie & Kinder,topic|Umwelt & Natur,Undirected,0.004,1,0.027
+topic|Finanzen & Kapitalismus,topic|Klimakrise,Undirected,0.004,1,0.0417
+topic|Finanzen & Kapitalismus,topic|Weiterbildung,Undirected,0.004,1,0.0227
+topic|Gender & Feminismus,topic|Klimakrise,Undirected,0.004,1,0.0278
+topic|Gender & Feminismus,topic|Weiterbildung,Undirected,0.004,1,0.0179
+topic|Finanzen & Kapitalismus,topic|Frieden & Abrüstung,Undirected,0.004,1,0.0769
+topic|Finanzen & Kapitalismus,topic|Gesundheit & Pflege,Undirected,0.004,1,0.0357
+topic|Finanzen & Kapitalismus,topic|Globaler Süden,Undirected,0.004,1,0.1111
+topic|Finanzen & Kapitalismus,topic|NATO & Sicherheitspolitik,Undirected,0.004,1,0.0833
+topic|Finanzen & Kapitalismus,topic|Nachhaltigkeit,Undirected,0.004,1,0.0833
+topic|Finanzen & Kapitalismus,topic|Populismus & Autokratie,Undirected,0.004,1,0.0588
+topic|Finanzen & Kapitalismus,topic|Zivilgesellschaft & Protest,Undirected,0.004,1,0.0137
+topic|Frieden & Abrüstung,topic|Nachhaltigkeit,Undirected,0.004,1,0.0714
+topic|Frieden & Abrüstung,topic|Umwelt & Natur,Undirected,0.004,1,0.0526
+topic|Gender & Feminismus,topic|Nachhaltigkeit,Undirected,0.004,1,0.0417
+topic|Gender & Feminismus,topic|USA & Transatlantik,Undirected,0.004,1,0.0303
+topic|Gesundheit & Pflege,topic|Nachhaltigkeit,Undirected,0.004,1,0.0345
+topic|Globaler Süden,topic|Nachhaltigkeit,Undirected,0.004,1,0.1
+topic|Globaler Süden,topic|USA & Transatlantik,Undirected,0.004,1,0.0526
+topic|Globaler Süden,topic|Umwelt & Natur,Undirected,0.004,1,0.0667
+topic|Hochschule & Wissenschaft,topic|Umwelt & Natur,Undirected,0.004,1,0.0161
+topic|NATO & Sicherheitspolitik,topic|Nachhaltigkeit,Undirected,0.004,1,0.0769
+topic|Nachhaltigkeit,topic|Populismus & Autokratie,Undirected,0.004,1,0.0556
+topic|Nachhaltigkeit,topic|USA & Transatlantik,Undirected,0.004,1,0.0455
+topic|Nachhaltigkeit,topic|Zivilgesellschaft & Protest,Undirected,0.004,1,0.0135
+topic|Populismus & Autokratie,topic|Umwelt & Natur,Undirected,0.004,1,0.0435
+topic|USA & Transatlantik,topic|Umwelt & Natur,Undirected,0.004,1,0.037
+topic|Ethik & Werte,topic|Social Media,Undirected,0.004,1,0.0286
+topic|Migration & Flucht,topic|Social Media,Undirected,0.004,1,0.0213
+topic|Migration & Flucht,topic|Weiterbildung,Undirected,0.004,1,0.0133
+topic|Bildungschancen & Aufstieg,topic|Kultur & Kunst,Undirected,0.004,1,0.0192
+topic|Geschichte & Erinnerung,topic|Rechtsextremismus,Undirected,0.004,1,0.0164
+topic|DDR & Ostdeutschland,topic|Verfassung & Rechtsstaat,Undirected,0.004,1,0.0312
+topic|DDR & Ostdeutschland,topic|Weiterbildung,Undirected,0.004,1,0.0175
+topic|Populismus & Autokratie,topic|Schule & Bildung,Undirected,0.004,1,0.0135
+topic|Populismus & Autokratie,topic|Weiterbildung,Undirected,0.004,1,0.02
+topic|Religion & Glaube,topic|Schule & Bildung,Undirected,0.004,1,0.0135
+topic|Religion & Glaube,topic|Verfassung & Rechtsstaat,Undirected,0.004,1,0.04
+topic|Religion & Glaube,topic|Weiterbildung,Undirected,0.004,1,0.02
+topic|Armut & Ungleichheit,topic|Ethik & Werte,Undirected,0.004,1,0.027
+topic|Armut & Ungleichheit,topic|Frieden & Abrüstung,Undirected,0.004,1,0.05
+topic|Armut & Ungleichheit,topic|Gender & Feminismus,Undirected,0.004,1,0.0333
+topic|Armut & Ungleichheit,topic|Globaler Süden,Undirected,0.004,1,0.0625
+topic|Armut & Ungleichheit,topic|Menschenrechte,Undirected,0.004,1,0.0667
+topic|Armut & Ungleichheit,topic|Philosophie,Undirected,0.004,1,0.0333
+topic|Armut & Ungleichheit,topic|Populismus & Autokratie,Undirected,0.004,1,0.0417
+topic|Demokratie & Wahlen,topic|Globaler Süden,Undirected,0.004,1,0.012
+topic|Ethik & Werte,topic|Gesundheit & Pflege,Undirected,0.004,1,0.0213
+topic|Ethik & Werte,topic|Globaler Süden,Undirected,0.004,1,0.0357
+topic|Ethik & Werte,topic|Menschenrechte,Undirected,0.004,1,0.037
+topic|Frieden & Abrüstung,topic|Menschenrechte,Undirected,0.004,1,0.1
+topic|Frieden & Abrüstung,topic|Philosophie,Undirected,0.004,1,0.04
+topic|Gender & Feminismus,topic|Menschenrechte,Undirected,0.004,1,0.05
+topic|Gesundheit & Pflege,topic|Menschenrechte,Undirected,0.004,1,0.04
+topic|Gesundheit & Pflege,topic|Philosophie,Undirected,0.004,1,0.025
+topic|Globaler Süden,topic|Menschenrechte,Undirected,0.004,1,0.1667
+topic|Globaler Süden,topic|Philosophie,Undirected,0.004,1,0.0476
+topic|Hochschule & Wissenschaft,topic|Menschenrechte,Undirected,0.004,1,0.0189
+topic|Menschenrechte,topic|Philosophie,Undirected,0.004,1,0.05
+topic|Menschenrechte,topic|Populismus & Autokratie,Undirected,0.004,1,0.0714
+topic|Menschenrechte,topic|Zivilgesellschaft & Protest,Undirected,0.004,1,0.0143
+topic|Literatur,topic|NATO & Sicherheitspolitik,Undirected,0.004,1,0.0278
+topic|NATO & Sicherheitspolitik,topic|Rechtsextremismus,Undirected,0.004,1,0.04
+topic|Europa & EU,topic|Rassismus & Antisemitismus,Undirected,0.004,1,0.0244
+topic|Familie & Kinder,topic|Rassismus & Antisemitismus,Undirected,0.004,1,0.0303
+topic|Familie & Kinder,topic|Verkehr & Mobilität,Undirected,0.004,1,0.0323
+topic|Föderalismus & Kommunen,topic|Rassismus & Antisemitismus,Undirected,0.004,1,0.02
+topic|Geschichte & Erinnerung,topic|Verkehr & Mobilität,Undirected,0.004,1,0.0208
+topic|Gewerkschaft & Mitbestimmung,topic|Rassismus & Antisemitismus,Undirected,0.004,1,0.0417
+topic|Gewerkschaft & Mitbestimmung,topic|Verkehr & Mobilität,Undirected,0.004,1,0.0455
+topic|Migration & Flucht,topic|Rassismus & Antisemitismus,Undirected,0.004,1,0.0227
+topic|Rassismus & Antisemitismus,topic|Verkehr & Mobilität,Undirected,0.004,1,0.0769
+topic|Rassismus & Antisemitismus,topic|Wirtschaftspolitik,Undirected,0.004,1,0.0263
+topic|Daten & Datenschutz,topic|Gender & Feminismus,Undirected,0.004,1,0.0435
+topic|Daten & Datenschutz,topic|Justiz & Strafrecht,Undirected,0.004,1,0.0714
+topic|Europa & EU,topic|Justiz & Strafrecht,Undirected,0.004,1,0.0238
+topic|Gender & Feminismus,topic|Justiz & Strafrecht,Undirected,0.004,1,0.0385
+topic|Gender & Feminismus,topic|Künstliche Intelligenz,Undirected,0.004,1,0.0333
+topic|Industrie & Mittelstand,topic|Justiz & Strafrecht,Undirected,0.004,1,0.037
+topic|Industrie & Mittelstand,topic|Künstliche Intelligenz,Undirected,0.004,1,0.0323
+topic|Justiz & Strafrecht,topic|Künstliche Intelligenz,Undirected,0.004,1,0.0476
+topic|Frieden & Abrüstung,topic|Schule & Bildung,Undirected,0.004,1,0.0143
+topic|Europa & EU,topic|Verfassung & Rechtsstaat,Undirected,0.004,1,0.0213
+topic|Philosophie,topic|Verfassung & Rechtsstaat,Undirected,0.004,1,0.0323
+topic|Demokratie & Wahlen,topic|Psychische Gesundheit,Undirected,0.004,1,0.0123
+topic|Föderalismus & Kommunen,topic|Psychische Gesundheit,Undirected,0.004,1,0.0227
+topic|Föderalismus & Kommunen,topic|Rechtsextremismus,Undirected,0.004,1,0.0164
+topic|Gesundheit & Pflege,topic|Psychische Gesundheit,Undirected,0.004,1,0.0417
+topic|Psychische Gesundheit,topic|Rechtsextremismus,Undirected,0.004,1,0.05
+topic|Psychische Gesundheit,topic|Schule & Bildung,Undirected,0.004,1,0.0156
+topic|Psychische Gesundheit,topic|Verfassung & Rechtsstaat,Undirected,0.004,1,0.0667
+topic|Psychische Gesundheit,topic|Weiterbildung,Undirected,0.004,1,0.025
+topic|Rechtsextremismus,topic|Verfassung & Rechtsstaat,Undirected,0.004,1,0.0312
+topic|Rechtsextremismus,topic|Weiterbildung,Undirected,0.004,1,0.0175
+topic|Arbeit & Arbeitsmarkt,topic|Psychische Gesundheit,Undirected,0.004,1,0.0112
+topic|Familie & Kinder,topic|Psychische Gesundheit,Undirected,0.004,1,0.037
+topic|Hochschule & Wissenschaft,topic|Industrie & Mittelstand,Undirected,0.004,1,0.0145
+topic|Industrie & Mittelstand,topic|Psychische Gesundheit,Undirected,0.004,1,0.05
+topic|China,topic|Digitalisierung,Undirected,0.004,1,0.1667
+topic|China,topic|Finanzen & Kapitalismus,Undirected,0.004,1,0.125
+topic|China,topic|Social Media,Undirected,0.004,1,0.0769
+topic|China,topic|Wirtschaftspolitik,Undirected,0.004,1,0.0303
+topic|Demokratie & Wahlen,topic|Finanzen & Kapitalismus,Undirected,0.004,1,0.0118
+topic|Digitalisierung,topic|Finanzen & Kapitalismus,Undirected,0.004,1,0.1111
+topic|Digitalisierung,topic|Medien & Journalismus,Undirected,0.004,1,0.02
+topic|Digitalisierung,topic|Social Media,Undirected,0.004,1,0.0714
+topic|Digitalisierung,topic|USA & Transatlantik,Undirected,0.004,1,0.0526
+topic|Digitalisierung,topic|Wirtschaftspolitik,Undirected,0.004,1,0.0294
+topic|Europa & EU,topic|Finanzen & Kapitalismus,Undirected,0.004,1,0.0256
+topic|Finanzen & Kapitalismus,topic|Künstliche Intelligenz,Undirected,0.004,1,0.0556
+topic|Finanzen & Kapitalismus,topic|Medien & Journalismus,Undirected,0.004,1,0.0192
+topic|Finanzen & Kapitalismus,topic|Social Media,Undirected,0.004,1,0.0625
+topic|Künstliche Intelligenz,topic|Wirtschaftspolitik,Undirected,0.004,1,0.0233
+topic|Social Media,topic|USA & Transatlantik,Undirected,0.004,1,0.0385
+topic|Social Media,topic|Wirtschaftspolitik,Undirected,0.004,1,0.0244
+topic|Europa & EU,topic|Globaler Süden,Undirected,0.004,1,0.027
+topic|Globaler Süden,topic|Migration & Flucht,Undirected,0.004,1,0.025
+topic|Föderalismus & Kommunen,topic|Menschenrechte,Undirected,0.004,1,0.0222
+topic|Menschenrechte,topic|Verfassung & Rechtsstaat,Undirected,0.004,1,0.0625
+topic|Finanzen & Kapitalismus,topic|Föderalismus & Kommunen,Undirected,0.004,1,0.0208
+topic|Finanzen & Kapitalismus,topic|Literatur,Undirected,0.004,1,0.0286
+topic|Föderalismus & Kommunen,topic|Inflation & Preise,Undirected,0.004,1,0.0213
+topic|Inflation & Preise,topic|Literatur,Undirected,0.004,1,0.0294
+topic|Demokratie & Wahlen,topic|Leistung & Meritokratie,Undirected,0.004,1,0.0116
+topic|USA & Transatlantik,topic|Weiterbildung,Undirected,0.004,1,0.0185
+topic|Migration & Flucht,topic|Nachhaltigkeit,Undirected,0.004,1,0.0233
+topic|Nachhaltigkeit,topic|Wohnen & Stadt,Undirected,0.004,1,0.0526
+topic|Daten & Datenschutz,topic|Leistung & Meritokratie,Undirected,0.004,1,0.0833
+topic|Daten & Datenschutz,topic|Social Media,Undirected,0.004,1,0.0625
+topic|Europa & EU,topic|Leistung & Meritokratie,Undirected,0.004,1,0.025
+topic|Künstliche Intelligenz,topic|Leistung & Meritokratie,Undirected,0.004,1,0.0526
+topic|Künstliche Intelligenz,topic|Umwelt & Natur,Undirected,0.004,1,0.0417
+topic|Leistung & Meritokratie,topic|Social Media,Undirected,0.004,1,0.0588
+topic|Leistung & Meritokratie,topic|Umwelt & Natur,Undirected,0.004,1,0.0556
+topic|Social Media,topic|Umwelt & Natur,Undirected,0.004,1,0.0455
+topic|Bildungschancen & Aufstieg,topic|Familie & Kinder,Undirected,0.004,1,0.0323
+topic|Bildungschancen & Aufstieg,topic|Leistung & Meritokratie,Undirected,0.004,1,0.0833
+topic|Bildungschancen & Aufstieg,topic|Literatur,Undirected,0.004,1,0.0286
+topic|Geschichte & Erinnerung,topic|Leistung & Meritokratie,Undirected,0.004,1,0.0204
+topic|Justiz & Strafrecht,topic|Leistung & Meritokratie,Undirected,0.004,1,0.0667
+topic|Justiz & Strafrecht,topic|Literatur,Undirected,0.004,1,0.0263
+topic|Leistung & Meritokratie,topic|Literatur,Undirected,0.004,1,0.0278
+topic|Familie & Kinder,topic|Social Media,Undirected,0.004,1,0.0278
+topic|Föderalismus & Kommunen,topic|Leistung & Meritokratie,Undirected,0.004,1,0.0204
+topic|Gesundheit & Pflege,topic|Leistung & Meritokratie,Undirected,0.004,1,0.0345
+topic|Klimakrise,topic|Leistung & Meritokratie,Undirected,0.004,1,0.04
+topic|Leistung & Meritokratie,topic|Migration & Flucht,Undirected,0.004,1,0.0233
+topic|Leistung & Meritokratie,topic|Verkehr & Mobilität,Undirected,0.004,1,0.0833
+topic|Medien & Journalismus,topic|Verkehr & Mobilität,Undirected,0.004,1,0.0192
+topic|Daten & Datenschutz,topic|Verkehr & Mobilität,Undirected,0.004,1,0.0909
+topic|Daten & Datenschutz,topic|Wohnen & Stadt,Undirected,0.004,1,0.0556
+topic|Industrie & Mittelstand,topic|Umwelt & Natur,Undirected,0.004,1,0.0333
+topic|Industrie & Mittelstand,topic|Verkehr & Mobilität,Undirected,0.004,1,0.0417
+topic|Schule & Bildung,topic|Verkehr & Mobilität,Undirected,0.004,1,0.0147
+topic|Umwelt & Natur,topic|Verkehr & Mobilität,Undirected,0.004,1,0.0588
+topic|Umwelt & Natur,topic|Wohnen & Stadt,Undirected,0.004,1,0.0417
+topic|Verkehr & Mobilität,topic|Weiterbildung,Undirected,0.004,1,0.0227
+topic|Verkehr & Mobilität,topic|Wohnen & Stadt,Undirected,0.004,1,0.0556
+topic|Literatur,topic|Weiterbildung,Undirected,0.004,1,0.0147
+topic|Gesundheit & Pflege,topic|Industrie & Mittelstand,Undirected,0.004,1,0.0244
+topic|Armut & Ungleichheit,topic|Klimakrise,Undirected,0.004,1,0.0323
+topic|Föderalismus & Kommunen,topic|Globaler Süden,Undirected,0.004,1,0.0217
+topic|Globaler Süden,topic|Wohnen & Stadt,Undirected,0.004,1,0.0625
+topic|Migration & Flucht,topic|Religion & Glaube,Undirected,0.004,1,0.0208
+topic|Digitalisierung,topic|Film & Kino,Undirected,0.004,1,0.0476
+topic|Film & Kino,topic|Künstliche Intelligenz,Undirected,0.004,1,0.0333
+topic|Gesundheit & Pflege,topic|Künstliche Intelligenz,Undirected,0.004,1,0.0286
+topic|Europa & EU,topic|Musik,Undirected,0.004,1,0.0238
+topic|Musik,topic|Nahost,Undirected,0.004,1,0.0625

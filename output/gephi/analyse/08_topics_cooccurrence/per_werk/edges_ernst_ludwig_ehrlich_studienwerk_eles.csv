@@ -1,0 +1,25 @@
+﻿Source,Target,Type,Weight,n_cooccur,jaccard
+topic|Kultur & Kunst,topic|Rassismus & Antisemitismus,Undirected,0.75,6,1.0
+topic|Kultur & Kunst,topic|Zivilgesellschaft & Protest,Undirected,0.75,6,1.0
+topic|Rassismus & Antisemitismus,topic|Zivilgesellschaft & Protest,Undirected,0.75,6,1.0
+topic|Hochschule & Wissenschaft,topic|Kultur & Kunst,Undirected,0.625,5,0.8333
+topic|Hochschule & Wissenschaft,topic|Rassismus & Antisemitismus,Undirected,0.625,5,0.8333
+topic|Hochschule & Wissenschaft,topic|Zivilgesellschaft & Protest,Undirected,0.625,5,0.8333
+topic|Geschichte & Erinnerung,topic|Kultur & Kunst,Undirected,0.25,2,0.3333
+topic|Geschichte & Erinnerung,topic|Rassismus & Antisemitismus,Undirected,0.25,2,0.3333
+topic|Geschichte & Erinnerung,topic|Zivilgesellschaft & Protest,Undirected,0.25,2,0.3333
+topic|Familie & Kinder,topic|Literatur,Undirected,0.125,1,0.5
+topic|Familie & Kinder,topic|Nahost,Undirected,0.125,1,1.0
+topic|Familie & Kinder,topic|Russland,Undirected,0.125,1,1.0
+topic|Familie & Kinder,topic|USA & Transatlantik,Undirected,0.125,1,1.0
+topic|Literatur,topic|Nahost,Undirected,0.125,1,0.5
+topic|Literatur,topic|Russland,Undirected,0.125,1,0.5
+topic|Literatur,topic|USA & Transatlantik,Undirected,0.125,1,0.5
+topic|Nahost,topic|Russland,Undirected,0.125,1,1.0
+topic|Nahost,topic|USA & Transatlantik,Undirected,0.125,1,1.0
+topic|Russland,topic|USA & Transatlantik,Undirected,0.125,1,1.0
+topic|Geschichte & Erinnerung,topic|Hochschule & Wissenschaft,Undirected,0.125,1,0.1667
+topic|Hochschule & Wissenschaft,topic|Wirtschaftspolitik,Undirected,0.125,1,0.2
+topic|Kultur & Kunst,topic|Wirtschaftspolitik,Undirected,0.125,1,0.1667
+topic|Rassismus & Antisemitismus,topic|Wirtschaftspolitik,Undirected,0.125,1,0.1667
+topic|Wirtschaftspolitik,topic|Zivilgesellschaft & Protest,Undirected,0.125,1,0.1667

@@ -1,0 +1,189 @@
+﻿Source,Target,Type,Weight,n_cooccur,jaccard
+buzzword|Europa,buzzword|Krieg / Konflikt,Undirected,0.097,247,0.2791
+buzzword|Arbeit / Arbeitswelt,buzzword|Bildung / Universität,Undirected,0.0899,229,0.2009
+buzzword|Arbeit / Arbeitswelt,buzzword|Wirtschaft,Undirected,0.0896,228,0.1929
+buzzword|Arbeit / Arbeitswelt,buzzword|Krieg / Konflikt,Undirected,0.0754,192,0.1542
+buzzword|Krieg / Konflikt,buzzword|Wirtschaft,Undirected,0.0723,184,0.1834
+buzzword|Europa,buzzword|Wirtschaft,Undirected,0.0719,183,0.1985
+buzzword|Demokratie,buzzword|Krieg / Konflikt,Undirected,0.0715,182,0.185
+buzzword|Bildung / Universität,buzzword|Wirtschaft,Undirected,0.0632,161,0.1681
+buzzword|Arbeit / Arbeitswelt,buzzword|Demokratie,Undirected,0.0605,154,0.1247
+buzzword|Arbeit / Arbeitswelt,buzzword|Kultur / Kunst,Undirected,0.0585,149,0.1321
+buzzword|Demokratie,buzzword|Europa,Undirected,0.0585,149,0.1594
+buzzword|Demokratie,buzzword|Wirtschaft,Undirected,0.057,145,0.1459
+buzzword|Arbeit / Arbeitswelt,buzzword|Europa,Undirected,0.0566,144,0.1189
+buzzword|Bildung / Universität,buzzword|Krieg / Konflikt,Undirected,0.0562,143,0.1426
+buzzword|Bildung / Universität,buzzword|Demokratie,Undirected,0.055,140,0.1461
+buzzword|Bildung / Universität,buzzword|Europa,Undirected,0.0526,134,0.1441
+buzzword|Demokratie,buzzword|Recht / Justiz,Undirected,0.0487,124,0.184
+buzzword|Bildung / Universität,buzzword|Kultur / Kunst,Undirected,0.0487,124,0.1439
+buzzword|Europa,buzzword|Migration / Flucht,Undirected,0.0448,114,0.1624
+buzzword|Kultur / Kunst,buzzword|Wirtschaft,Undirected,0.0448,114,0.1249
+buzzword|Arbeit / Arbeitswelt,buzzword|Gender / Feminismus,Undirected,0.0432,110,0.1152
+buzzword|Arbeit / Arbeitswelt,buzzword|Recht / Justiz,Undirected,0.0428,109,0.1135
+buzzword|Krieg / Konflikt,buzzword|Migration / Flucht,Undirected,0.0424,108,0.1367
+buzzword|Krieg / Konflikt,buzzword|Kultur / Kunst,Undirected,0.0416,106,0.1118
+buzzword|Krieg / Konflikt,buzzword|Recht / Justiz,Undirected,0.0416,106,0.1432
+buzzword|Europa,buzzword|Kultur / Kunst,Undirected,0.0412,105,0.1211
+buzzword|Arbeit / Arbeitswelt,buzzword|Digitalisierung,Undirected,0.0397,101,0.1025
+buzzword|Arbeit / Arbeitswelt,buzzword|Migration / Flucht,Undirected,0.0397,101,0.099
+buzzword|Arbeit / Arbeitswelt,buzzword|Gesundheit / Medizin,Undirected,0.0381,97,0.1043
+buzzword|Recht / Justiz,buzzword|Wirtschaft,Undirected,0.0377,96,0.1328
+buzzword|Energie,buzzword|Wirtschaft,Undirected,0.0369,94,0.1405
+buzzword|Europa,buzzword|Recht / Justiz,Undirected,0.0342,87,0.1285
+buzzword|Digitalisierung,buzzword|Wirtschaft,Undirected,0.0342,87,0.1162
+buzzword|Demokratie,buzzword|Migration / Flucht,Undirected,0.0338,86,0.1126
+buzzword|Bildung / Universität,buzzword|Migration / Flucht,Undirected,0.0318,81,0.1081
+buzzword|Migration / Flucht,buzzword|Wirtschaft,Undirected,0.0283,72,0.0901
+buzzword|Klima,buzzword|Wirtschaft,Undirected,0.0283,72,0.1091
+buzzword|Demokratie,buzzword|Kultur / Kunst,Undirected,0.0279,71,0.0759
+buzzword|Bildung / Universität,buzzword|Digitalisierung,Undirected,0.0275,70,0.0966
+buzzword|Energie,buzzword|Krieg / Konflikt,Undirected,0.0271,69,0.0957
+buzzword|Gender / Feminismus,buzzword|Kultur / Kunst,Undirected,0.0267,68,0.1107
+buzzword|Bildung / Universität,buzzword|Recht / Justiz,Undirected,0.0263,67,0.0942
+buzzword|Kultur / Kunst,buzzword|Migration / Flucht,Undirected,0.0263,67,0.0999
+buzzword|Nachhaltigkeit / Umwelt,buzzword|Wirtschaft,Undirected,0.0259,66,0.1048
+buzzword|Arbeit / Arbeitswelt,buzzword|Energie,Undirected,0.0255,65,0.0686
+buzzword|Energie,buzzword|Europa,Undirected,0.0251,64,0.0994
+buzzword|Gender / Feminismus,buzzword|Wirtschaft,Undirected,0.024,61,0.0809
+buzzword|Krieg / Konflikt,buzzword|Verantwortung / Ethik,Undirected,0.0228,58,0.0815
+buzzword|China,buzzword|Wirtschaft,Undirected,0.0228,58,0.0924
+buzzword|Energie,buzzword|Klima,Undirected,0.022,56,0.2007
+buzzword|Bildung / Universität,buzzword|Energie,Undirected,0.0216,55,0.0825
+buzzword|Demokratie,buzzword|Digitalisierung,Undirected,0.0208,53,0.0696
+buzzword|Digitalisierung,buzzword|Europa,Undirected,0.0208,53,0.0728
+buzzword|Gesundheit / Medizin,buzzword|Wirtschaft,Undirected,0.0208,53,0.0732
+buzzword|Demokratie,buzzword|Verantwortung / Ethik,Undirected,0.0204,52,0.0776
+buzzword|Arbeit / Arbeitswelt,buzzword|Leistung / Meritokratie,Undirected,0.0204,52,0.0601
+buzzword|Arbeit / Arbeitswelt,buzzword|Verantwortung / Ethik,Undirected,0.02,51,0.0541
+buzzword|Demokratie,buzzword|Gender / Feminismus,Undirected,0.02,51,0.0686
+buzzword|Gesundheit / Medizin,buzzword|Krieg / Konflikt,Undirected,0.02,51,0.0677
+buzzword|China,buzzword|Europa,Undirected,0.0196,50,0.0861
+buzzword|Bildung / Universität,buzzword|Klima,Undirected,0.0192,49,0.0763
+buzzword|Bildung / Universität,buzzword|Gesundheit / Medizin,Undirected,0.0192,49,0.0713
+buzzword|Europa,buzzword|Klima,Undirected,0.0189,48,0.0763
+buzzword|Digitalisierung,buzzword|Kultur / Kunst,Undirected,0.0189,48,0.0733
+buzzword|Klima,buzzword|Krieg / Konflikt,Undirected,0.0185,47,0.066
+buzzword|Kultur / Kunst,buzzword|Religion / Glaube,Undirected,0.0185,47,0.0841
+buzzword|Bildung / Universität,buzzword|Religion / Glaube,Undirected,0.0181,46,0.0706
+buzzword|Verantwortung / Ethik,buzzword|Wirtschaft,Undirected,0.0181,46,0.066
+buzzword|China,buzzword|Krieg / Konflikt,Undirected,0.0177,45,0.0674
+buzzword|Digitalisierung,buzzword|Krieg / Konflikt,Undirected,0.0173,44,0.0537
+buzzword|Energie,buzzword|Nachhaltigkeit / Umwelt,Undirected,0.0173,44,0.1725
+buzzword|Leistung / Meritokratie,buzzword|Wirtschaft,Undirected,0.0169,43,0.0689
+buzzword|KI / Künstl. Intelligenz,buzzword|Kultur / Kunst,Undirected,0.0165,42,0.0905
+buzzword|China,buzzword|Demokratie,Undirected,0.0157,40,0.064
+buzzword|Gender / Feminismus,buzzword|Krieg / Konflikt,Undirected,0.0157,40,0.0499
+buzzword|Bildung / Universität,buzzword|Verantwortung / Ethik,Undirected,0.0153,39,0.0588
+buzzword|Gesundheit / Medizin,buzzword|Kultur / Kunst,Undirected,0.0153,39,0.0645
+buzzword|Arbeit / Arbeitswelt,buzzword|Klima,Undirected,0.0149,38,0.0403
+buzzword|Arbeit / Arbeitswelt,buzzword|Nachhaltigkeit / Umwelt,Undirected,0.0149,38,0.0419
+buzzword|Krieg / Konflikt,buzzword|Religion / Glaube,Undirected,0.0149,38,0.0522
+buzzword|Arbeit / Arbeitswelt,buzzword|Religion / Glaube,Undirected,0.0149,38,0.04
+buzzword|Demokratie,buzzword|Gesundheit / Medizin,Undirected,0.0149,38,0.0529
+buzzword|Europa,buzzword|Nachhaltigkeit / Umwelt,Undirected,0.0145,37,0.0613
+buzzword|Demokratie,buzzword|Religion / Glaube,Undirected,0.0141,36,0.0528
+buzzword|Migration / Flucht,buzzword|Recht / Justiz,Undirected,0.0141,36,0.0729
+buzzword|Kultur / Kunst,buzzword|Verantwortung / Ethik,Undirected,0.0141,36,0.0627
+buzzword|Europa,buzzword|Gesundheit / Medizin,Undirected,0.0137,35,0.0509
+buzzword|Europa,buzzword|Gender / Feminismus,Undirected,0.0137,35,0.0483
+buzzword|Bildung / Universität,buzzword|Nachhaltigkeit / Umwelt,Undirected,0.0134,34,0.0548
+buzzword|Kultur / Kunst,buzzword|Recht / Justiz,Undirected,0.013,33,0.0505
+buzzword|Demokratie,buzzword|Klima,Undirected,0.013,33,0.0487
+buzzword|Klima,buzzword|Nachhaltigkeit / Umwelt,Undirected,0.0126,32,0.1356
+buzzword|Bildung / Universität,buzzword|Leistung / Meritokratie,Undirected,0.0122,31,0.0521
+buzzword|Digitalisierung,buzzword|Energie,Undirected,0.0118,30,0.0733
+buzzword|Digitalisierung,buzzword|Gesundheit / Medizin,Undirected,0.0114,29,0.0684
+buzzword|Demokratie,buzzword|Energie,Undirected,0.0114,29,0.0407
+buzzword|Migration / Flucht,buzzword|Religion / Glaube,Undirected,0.011,28,0.0664
+buzzword|Bildung / Universität,buzzword|Gender / Feminismus,Undirected,0.011,28,0.0375
+buzzword|Gender / Feminismus,buzzword|Migration / Flucht,Undirected,0.011,28,0.0562
+buzzword|Gender / Feminismus,buzzword|Gesundheit / Medizin,Undirected,0.011,28,0.0693
+buzzword|Digitalisierung,buzzword|KI / Künstl. Intelligenz,Undirected,0.0106,27,0.0938
+buzzword|Krieg / Konflikt,buzzword|Nachhaltigkeit / Umwelt,Undirected,0.0106,27,0.0388
+buzzword|Gender / Feminismus,buzzword|Religion / Glaube,Undirected,0.0106,27,0.0736
+buzzword|Europa,buzzword|Verantwortung / Ethik,Undirected,0.0102,26,0.0393
+buzzword|Migration / Flucht,buzzword|Verantwortung / Ethik,Undirected,0.0102,26,0.0607
+buzzword|Digitalisierung,buzzword|Recht / Justiz,Undirected,0.0102,26,0.0554
+buzzword|Digitalisierung,buzzword|Klima,Undirected,0.0102,26,0.0681
+buzzword|Gender / Feminismus,buzzword|Recht / Justiz,Undirected,0.0102,26,0.058
+buzzword|Arbeit / Arbeitswelt,buzzword|China,Undirected,0.0098,25,0.0274
+buzzword|Religion / Glaube,buzzword|Wirtschaft,Undirected,0.0098,25,0.035
+buzzword|Arbeit / Arbeitswelt,buzzword|KI / Künstl. Intelligenz,Undirected,0.0098,25,0.0289
+buzzword|Digitalisierung,buzzword|Nachhaltigkeit / Umwelt,Undirected,0.0098,25,0.072
+buzzword|Recht / Justiz,buzzword|Verantwortung / Ethik,Undirected,0.0094,24,0.0635
+buzzword|Energie,buzzword|Kultur / Kunst,Undirected,0.0094,24,0.0396
+buzzword|Energie,buzzword|Migration / Flucht,Undirected,0.009,23,0.051
+buzzword|Bildung / Universität,buzzword|China,Undirected,0.0086,22,0.0353
+buzzword|Europa,buzzword|Religion / Glaube,Undirected,0.0086,22,0.0332
+buzzword|Gesundheit / Medizin,buzzword|Recht / Justiz,Undirected,0.0086,22,0.0531
+buzzword|Gender / Feminismus,buzzword|Verantwortung / Ethik,Undirected,0.0079,20,0.0529
+buzzword|KI / Künstl. Intelligenz,buzzword|Wirtschaft,Undirected,0.0079,20,0.0323
+buzzword|Klima,buzzword|Migration / Flucht,Undirected,0.0079,20,0.0473
+buzzword|China,buzzword|Kultur / Kunst,Undirected,0.0079,20,0.0375
+buzzword|Energie,buzzword|Recht / Justiz,Undirected,0.0079,20,0.0498
+buzzword|Energie,buzzword|Leistung / Meritokratie,Undirected,0.0079,20,0.08
+buzzword|China,buzzword|Migration / Flucht,Undirected,0.0079,20,0.0531
+buzzword|Recht / Justiz,buzzword|Religion / Glaube,Undirected,0.0079,20,0.0529
+buzzword|Kultur / Kunst,buzzword|Nachhaltigkeit / Umwelt,Undirected,0.0079,20,0.0368
+buzzword|Digitalisierung,buzzword|Verantwortung / Ethik,Undirected,0.0075,19,0.0475
+buzzword|China,buzzword|Digitalisierung,Undirected,0.0075,19,0.0554
+buzzword|Bildung / Universität,buzzword|KI / Künstl. Intelligenz,Undirected,0.0075,19,0.0328
+buzzword|Digitalisierung,buzzword|Leistung / Meritokratie,Undirected,0.0075,19,0.0586
+buzzword|Demokratie,buzzword|Nachhaltigkeit / Umwelt,Undirected,0.0075,19,0.029
+buzzword|Digitalisierung,buzzword|Gender / Feminismus,Undirected,0.0071,18,0.0381
+buzzword|Klima,buzzword|Kultur / Kunst,Undirected,0.0071,18,0.031
+buzzword|Gesundheit / Medizin,buzzword|Migration / Flucht,Undirected,0.0071,18,0.0383
+buzzword|Religion / Glaube,buzzword|Verantwortung / Ethik,Undirected,0.0067,17,0.0557
+buzzword|Klima,buzzword|Leistung / Meritokratie,Undirected,0.0063,16,0.0717
+buzzword|Gesundheit / Medizin,buzzword|Religion / Glaube,Undirected,0.0063,16,0.0471
+buzzword|Digitalisierung,buzzword|Migration / Flucht,Undirected,0.0059,15,0.0282
+buzzword|Klima,buzzword|Recht / Justiz,Undirected,0.0055,14,0.0371
+buzzword|Gesundheit / Medizin,buzzword|Leistung / Meritokratie,Undirected,0.0055,14,0.0519
+buzzword|Gesundheit / Medizin,buzzword|Verantwortung / Ethik,Undirected,0.0055,14,0.0405
+buzzword|China,buzzword|Energie,Undirected,0.0051,13,0.0471
+buzzword|Kultur / Kunst,buzzword|Leistung / Meritokratie,Undirected,0.0047,12,0.023
+buzzword|Energie,buzzword|Gender / Feminismus,Undirected,0.0047,12,0.0296
+buzzword|Europa,buzzword|KI / Künstl. Intelligenz,Undirected,0.0043,11,0.0192
+buzzword|China,buzzword|Gender / Feminismus,Undirected,0.0043,11,0.0333
+buzzword|Demokratie,buzzword|Leistung / Meritokratie,Undirected,0.0043,11,0.0173
+buzzword|Nachhaltigkeit / Umwelt,buzzword|Verantwortung / Ethik,Undirected,0.0043,11,0.041
+buzzword|China,buzzword|Recht / Justiz,Undirected,0.0043,11,0.0329
+buzzword|Migration / Flucht,buzzword|Nachhaltigkeit / Umwelt,Undirected,0.0043,11,0.0278
+buzzword|Krieg / Konflikt,buzzword|Leistung / Meritokratie,Undirected,0.0043,11,0.0161
+buzzword|Gesundheit / Medizin,buzzword|Nachhaltigkeit / Umwelt,Undirected,0.0043,11,0.0364
+buzzword|Nachhaltigkeit / Umwelt,buzzword|Recht / Justiz,Undirected,0.0043,11,0.032
+buzzword|Demokratie,buzzword|KI / Künstl. Intelligenz,Undirected,0.0039,10,0.0164
+buzzword|Gesundheit / Medizin,buzzword|KI / Künstl. Intelligenz,Undirected,0.0039,10,0.0407
+buzzword|China,buzzword|Verantwortung / Ethik,Undirected,0.0039,10,0.0386
+buzzword|Gender / Feminismus,buzzword|Nachhaltigkeit / Umwelt,Undirected,0.0039,10,0.0293
+buzzword|KI / Künstl. Intelligenz,buzzword|Verantwortung / Ethik,Undirected,0.0035,9,0.0423
+buzzword|Leistung / Meritokratie,buzzword|Nachhaltigkeit / Umwelt,Undirected,0.0035,9,0.0464
+buzzword|Gender / Feminismus,buzzword|Leistung / Meritokratie,Undirected,0.0035,9,0.0288
+buzzword|Energie,buzzword|Gesundheit / Medizin,Undirected,0.0035,9,0.0243
+buzzword|Klima,buzzword|Verantwortung / Ethik,Undirected,0.0035,9,0.0294
+buzzword|Europa,buzzword|Leistung / Meritokratie,Undirected,0.0031,8,0.0132
+buzzword|Gender / Feminismus,buzzword|Klima,Undirected,0.0031,8,0.0211
+buzzword|Gesundheit / Medizin,buzzword|Klima,Undirected,0.0031,8,0.0235
+buzzword|Energie,buzzword|Verantwortung / Ethik,Undirected,0.0031,8,0.0237
+buzzword|Leistung / Meritokratie,buzzword|Migration / Flucht,Undirected,0.0027,7,0.0189
+buzzword|Leistung / Meritokratie,buzzword|Verantwortung / Ethik,Undirected,0.0027,7,0.0288
+buzzword|Nachhaltigkeit / Umwelt,buzzword|Religion / Glaube,Undirected,0.0027,7,0.0261
+buzzword|China,buzzword|Klima,Undirected,0.0024,6,0.0238
+buzzword|KI / Künstl. Intelligenz,buzzword|Migration / Flucht,Undirected,0.0024,6,0.0174
+buzzword|Energie,buzzword|Religion / Glaube,Undirected,0.0024,6,0.0179
+buzzword|Digitalisierung,buzzword|Religion / Glaube,Undirected,0.0024,6,0.0147
+buzzword|China,buzzword|Religion / Glaube,Undirected,0.002,5,0.0192
+buzzword|China,buzzword|Gesundheit / Medizin,Undirected,0.002,5,0.0168
+buzzword|KI / Künstl. Intelligenz,buzzword|Leistung / Meritokratie,Undirected,0.0016,4,0.0282
+buzzword|China,buzzword|Leistung / Meritokratie,Undirected,0.0016,4,0.0212
+buzzword|China,buzzword|KI / Künstl. Intelligenz,Undirected,0.0016,4,0.0248
+buzzword|KI / Künstl. Intelligenz,buzzword|Klima,Undirected,0.0012,3,0.0144
+buzzword|KI / Künstl. Intelligenz,buzzword|Krieg / Konflikt,Undirected,0.0012,3,0.0045
+buzzword|KI / Künstl. Intelligenz,buzzword|Recht / Justiz,Undirected,0.0012,3,0.0102
+buzzword|KI / Künstl. Intelligenz,buzzword|Nachhaltigkeit / Umwelt,Undirected,0.0012,3,0.0174
+buzzword|Leistung / Meritokratie,buzzword|Recht / Justiz,Undirected,0.0008,2,0.0062
+buzzword|Gender / Feminismus,buzzword|KI / Künstl. Intelligenz,Undirected,0.0008,2,0.0068
+buzzword|Energie,buzzword|KI / Künstl. Intelligenz,Undirected,0.0008,2,0.0083
+buzzword|China,buzzword|Nachhaltigkeit / Umwelt,Undirected,0.0008,2,0.0091
+buzzword|KI / Künstl. Intelligenz,buzzword|Religion / Glaube,Undirected,0.0004,1,0.0046

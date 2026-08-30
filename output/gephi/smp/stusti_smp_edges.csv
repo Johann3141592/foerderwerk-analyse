@@ -1,0 +1,1465 @@
+﻿Source,Target,Type,Weight,edge_type,jahr
+ort|Zinnowitz auf Usedom,smp|26032500,Directed,1,findet_statt_in,2026
+ort|Heiligenkreuz im Wienerwald,smp|26031000,Directed,1,findet_statt_in,2026
+ort|Addis Abeba und Region Kaffa,smp|26037700,Directed,1,findet_statt_in,2026
+ort|Johanngeorgenstadt (Erzgebirge),smp|26032300,Directed,1,findet_statt_in,2026
+ort|Berlin,smp|26031400,Directed,1,findet_statt_in,2026
+ort|Venedig,smp|26037300,Directed,1,findet_statt_in,2026
+ort|Hildesheim (Niedersachsen),smp|26031300,Directed,1,findet_statt_in,2026
+ort|Den Haag,smp|26032000,Directed,1,findet_statt_in,2026
+ort|Bonn,smp|23030700,Directed,1,findet_statt_in,2026
+ort|Helsinki,smp|26037500,Directed,1,findet_statt_in,2026
+ort|Berlin,smp|26030500,Directed,1,findet_statt_in,2026
+ort|Heidelberg,smp|26032900,Directed,1,findet_statt_in,2026
+ort|Vilnius (LT-Vilniaus apskritis),smp|26037100,Directed,1,findet_statt_in,2026
+ort|Berlin,smp|26031200,Directed,1,findet_statt_in,2026
+ort|Online,smp|26033500,Directed,1,findet_statt_in,2026
+ort|München,smp|26032800,Directed,1,findet_statt_in,2026
+ort|Bonn,smp|26030800,Directed,1,findet_statt_in,2026
+ort|Online,smp|26033400,Directed,1,findet_statt_in,2026
+ort|Frankfurt am Main,smp|26031900,Directed,1,findet_statt_in,2026
+ort|Togo,smp|26036600,Directed,1,findet_statt_in,2026
+ort|Online,smp|26033300,Directed,1,findet_statt_in,2026
+ort|Hamburg,smp|26031100,Directed,1,findet_statt_in,2026
+ort|Neckarzimmern,smp|26030900,Directed,1,findet_statt_in,2026
+ort|Online,smp|26033200,Directed,1,findet_statt_in,2026
+ort|London,smp|26036400,Directed,1,findet_statt_in,2026
+ort|Leipzig,smp|26030400,Directed,1,findet_statt_in,2026
+ort|Berlin und Potsdam,smp|26032400,Directed,1,findet_statt_in,2026
+ort|Bad Staffelstein,smp|26030300,Directed,1,findet_statt_in,2026
+ort|Brüssel,smp|26030222,Directed,1,findet_statt_in,2026
+ort|Berlin,smp|26030600,Directed,1,findet_statt_in,2026
+ort|Tunis,smp|26036000,Directed,1,findet_statt_in,2026
+"ort|Belgrad, Timișoara, Bukarest",smp|26036300,Directed,1,findet_statt_in,2026
+ort|Online,smp|26031700,Directed,1,findet_statt_in,2026
+ort|Online,smp|26032200,Directed,1,findet_statt_in,2026
+ort|Neustrelitz,smp|26030100,Directed,1,findet_statt_in,2026
+ort|Online,smp|26031600,Directed,1,findet_statt_in,2026
+ort|Online,smp|26031500,Directed,1,findet_statt_in,2026
+ort|Genf,smp|26036200,Directed,1,findet_statt_in,2026
+ort|Stuttgart,smp|25037500,Directed,1,findet_statt_in,2025
+"ort|Luxor, Kairo",smp|25037000,Directed,1,findet_statt_in,2025
+ort|Online,smp|25032100,Directed,1,findet_statt_in,2025
+ort|Online,smp|25032300,Directed,1,findet_statt_in,2025
+ort|Palermo,smp|25037400,Directed,1,findet_statt_in,2025
+ort|Hamburg,smp|25031600,Directed,1,findet_statt_in,2025
+ort|Würzburg,smp|25031700,Directed,1,findet_statt_in,2025
+ort|Worms,smp|25036900,Directed,1,findet_statt_in,2025
+ort|Halle/Saale,smp|25030900,Directed,1,findet_statt_in,2025
+ort|Rostock,smp|25037200,Directed,1,findet_statt_in,2025
+"ort|Marrakesch, Casablanca, Rabat",smp|25036700,Directed,1,findet_statt_in,2025
+ort|Lauterbach/Thüringen,smp|25031400,Directed,1,findet_statt_in,2025
+ort|Braunschweig,smp|25031500,Directed,1,findet_statt_in,2025
+ort|New York,smp|25036000,Directed,1,findet_statt_in,2025
+"ort|Auschwitz, Oświęcim, Krakau",smp|25036400,Directed,1,findet_statt_in,2025
+ort|Online,smp|25031800,Directed,1,findet_statt_in,2025
+ort|Pullach,smp|25031000,Directed,1,findet_statt_in,2025
+ort|Online,smp|25031900,Directed,1,findet_statt_in,2025
+ort|Online,smp|25032000,Directed,1,findet_statt_in,2025
+ort|Heppenheim,smp|25030300,Directed,1,findet_statt_in,2025
+ort|Weimar,smp|25030700,Directed,1,findet_statt_in,2025
+ort|Pullach,smp|25030600,Directed,1,findet_statt_in,2025
+ort|Heidelberg,smp|25031300,Directed,1,findet_statt_in,2025
+ort|Koblenz,smp|25030800,Directed,1,findet_statt_in,2025
+ort|Wien,smp|25036500,Directed,1,findet_statt_in,2025
+ort|Berlin/Potsdam,smp|25030200,Directed,1,findet_statt_in,2025
+ort|Sarajevo / Banja Luka,smp|25036300,Directed,1,findet_statt_in,2025
+ort|Taipeh,smp|25036100,Directed,1,findet_statt_in,2025
+ort|Gambia,smp|25036200,Directed,1,findet_statt_in,2025
+ort|Brüssel,smp|25030400,Directed,1,findet_statt_in,2025
+ort|Online,smp|25031100,Directed,1,findet_statt_in,2025
+ort|Online,smp|24032900,Directed,1,findet_statt_in,2025
+ort|Online,smp|25032500,Directed,1,findet_statt_in,2025
+ort|Online,smp|25030100,Directed,1,findet_statt_in,2025
+ort|Online,smp|24033700,Directed,1,findet_statt_in,2024
+ort|Online,smp|24769318,Directed,1,findet_statt_in,2024
+ort|Online,smp|24032800,Directed,1,findet_statt_in,2024
+ort|Freiburg,smp|24038004,Directed,1,findet_statt_in,2024
+ort|Online,smp|24032700,Directed,1,findet_statt_in,2024
+ort|Rom,smp|24036800,Directed,1,findet_statt_in,2024
+ort|Mannheim,smp|24031100,Directed,1,findet_statt_in,2024
+ort|Online,smp|24032600,Directed,1,findet_statt_in,2024
+ort|Online,smp|24033500,Directed,1,findet_statt_in,2024
+ort|Online,smp|24033400,Directed,1,findet_statt_in,2024
+ort|Online,smp|24033000,Directed,1,findet_statt_in,2024
+ort|Jena,smp|24038006,Directed,1,findet_statt_in,2024
+ort|Würzburg,smp|24031900,Directed,1,findet_statt_in,2024
+ort|Zürich,smp|24031400,Directed,1,findet_statt_in,2024
+ort|Heiligenkreuz,smp|24032000,Directed,1,findet_statt_in,2024
+ort|Athen,smp|24036700,Directed,1,findet_statt_in,2024
+ort|Palermo,smp|24036600,Directed,1,findet_statt_in,2024
+ort|Basel,smp|24036300,Directed,1,findet_statt_in,2024
+ort|Pullach,smp|24038001,Directed,1,findet_statt_in,2024
+ort|Usedom,smp|24038005,Directed,1,findet_statt_in,2024
+ort|Online,smp|24032300,Directed,1,findet_statt_in,2024
+ort|Online,smp|24032400,Directed,1,findet_statt_in,2024
+ort|Online,smp|24031700,Directed,1,findet_statt_in,2024
+ort|Wittenberg,smp|24030500,Directed,1,findet_statt_in,2024
+ort|Berlin,smp|24030800,Directed,1,findet_statt_in,2024
+ort|Online,smp|24032200,Directed,1,findet_statt_in,2024
+ort|Windhoek,smp|24110400,Directed,1,findet_statt_in,2024
+ort|Herrsching am Ammersee,smp|24030300,Directed,1,findet_statt_in,2024
+ort|Online,smp|24032100,Directed,1,findet_statt_in,2024
+ort|Online,smp|24031800,Directed,1,findet_statt_in,2024
+ort|Aachen,smp|24038002,Directed,1,findet_statt_in,2024
+"ort|Ludwigshafen, Gießen, Bochum/Dortmund",smp|24110600,Directed,1,findet_statt_in,2024
+ort|Königstein im Taunus,smp|24038003,Directed,1,findet_statt_in,2024
+ort|Genf,smp|24036200,Directed,1,findet_statt_in,2024
+ort|Genf,smp|24110500,Directed,1,findet_statt_in,2024
+ort|Lauterbach bei Frankfurt/M.,smp|24030600,Directed,1,findet_statt_in,2024
+ort|Weimar,smp|24036500,Directed,1,findet_statt_in,2024
+ort|Braunlage,smp|24030400,Directed,1,findet_statt_in,2024
+ort|Frankfurt/Main,smp|24030100,Directed,1,findet_statt_in,2024
+ort|Online,smp|24031500,Directed,1,findet_statt_in,2024
+ort|Brüssel,smp|24030200,Directed,1,findet_statt_in,2024
+ort|Online,smp|24031200,Directed,1,findet_statt_in,2024
+ort|Online,smp|24030900,Directed,1,findet_statt_in,2024
+ort|Nairobi,smp|24036000,Directed,1,findet_statt_in,2024
+ort|Berlin,smp|24038000,Directed,1,findet_statt_in,2024
+ort|Online,smp|23032000,Directed,1,findet_statt_in,2023
+ort|Online,smp|23031502,Directed,1,findet_statt_in,2023
+ort|Dresden,smp|23110500,Directed,1,findet_statt_in,2023
+ort|Online,smp|23031501,Directed,1,findet_statt_in,2023
+ort|Online,smp|23031900,Directed,1,findet_statt_in,2023
+ort|Online,smp|23031500,Directed,1,findet_statt_in,2023
+ort|Online,smp|23031800,Directed,1,findet_statt_in,2023
+ort|Aachen,smp|23038100,Directed,1,findet_statt_in,2023
+ort|Online,smp|23031700,Directed,1,findet_statt_in,2023
+ort|Online,smp|23031600,Directed,1,findet_statt_in,2023
+ort|Berlin,smp|23030800,Directed,1,findet_statt_in,2023
+ort|Online,smp|23031301,Directed,1,findet_statt_in,2023
+ort|Würzburg,smp|23031100,Directed,1,findet_statt_in,2023
+ort|Online,smp|23039933,Directed,1,findet_statt_in,2023
+ort|Online,smp|23039932,Directed,1,findet_statt_in,2023
+ort|Freiburg,smp|23031000,Directed,1,findet_statt_in,2023
+ort|Online,smp|23039931,Directed,1,findet_statt_in,2023
+ort|Dresden/Freiberg,smp|23030673,Directed,1,findet_statt_in,2023
+ort|Berlin,smp|23030200,Directed,1,findet_statt_in,2023
+ort|Heidelberg,smp|23030500,Directed,1,findet_statt_in,2023
+ort|Althütte,smp|23038000,Directed,1,findet_statt_in,2023
+ort|Tifilis,smp|23110200,Directed,1,findet_statt_in,2023
+ort|Stuttgart,smp|23030300,Directed,1,findet_statt_in,2023
+ort|Online,smp|23030600,Directed,1,findet_statt_in,2023
+ort|Ulm,smp|23030400,Directed,1,findet_statt_in,2023
+ort|Online,smp|23030900,Directed,1,findet_statt_in,2023
+ort|Tel Aviv,smp|23110300,Directed,1,findet_statt_in,2023
+ort|Unbekannt,smp|23797979,Directed,1,findet_statt_in,2023
+ort|Brüssel,smp|23030100,Directed,1,findet_statt_in,2023
+ort|Frankfurt am Main,smp|22033700,Directed,1,findet_statt_in,2022
+ort|Berlin,smp|22110200,Directed,1,findet_statt_in,2022
+ort|Berlin,smp|22034300,Directed,1,findet_statt_in,2022
+ort|Kiel,smp|22038900,Directed,1,findet_statt_in,2022
+ort|Online,smp|22999816,Directed,1,findet_statt_in,2022
+ort|Oberelsbach,smp|22038600,Directed,1,findet_statt_in,2022
+ort|Heidelberg,smp|22034700,Directed,1,findet_statt_in,2022
+ort|Bamberg,smp|22033800,Directed,1,findet_statt_in,2022
+ort|Wittenberg,smp|22139100,Directed,1,findet_statt_in,2022
+ort|Halle (Saale),smp|22034200,Directed,1,findet_statt_in,2022
+ort|Frankfurt/M.,smp|22033300,Directed,1,findet_statt_in,2022
+ort|Weiskirchen,smp|22032700,Directed,1,findet_statt_in,2022
+ort|Bonn,smp|22033900,Directed,1,findet_statt_in,2022
+ort|Paris,smp|22030000,Directed,1,findet_statt_in,2022
+ort|Homburg (Saar),smp|22034000,Directed,1,findet_statt_in,2022
+ort|Online,smp|20030100,Directed,1,findet_statt_in,2022
+ort|Online,smp|22034500,Directed,1,findet_statt_in,2022
+ort|Bautzen,smp|22039000,Directed,1,findet_statt_in,2022
+ort|Aachen,smp|22032900,Directed,1,findet_statt_in,2022
+ort|Tübingen,smp|22032500,Directed,1,findet_statt_in,2022
+ort|Bayreuth,smp|22033600,Directed,1,findet_statt_in,2022
+ort|Online,smp|22034400,Directed,1,findet_statt_in,2022
+ort|Neumünster,smp|22038800,Directed,1,findet_statt_in,2022
+ort|Online,smp|22033500,Directed,1,findet_statt_in,2022
+ort|Frankfurt/M.,smp|22032400,Directed,1,findet_statt_in,2022
+ort|Berlin,smp|22038700,Directed,1,findet_statt_in,2022
+ort|Online,smp|22034100,Directed,1,findet_statt_in,2022
+ort|Aachen,smp|22032800,Directed,1,findet_statt_in,2022
+ort|Online,smp|22039996,Directed,1,findet_statt_in,2022
+ort|Jena,smp|22032600,Directed,1,findet_statt_in,2022
+ort|Pullach,smp|22030011,Directed,1,findet_statt_in,2022
+ort|Online,smp|21033100,Directed,1,findet_statt_in,2022
+ort|Online,smp|21030600,Directed,1,findet_statt_in,2021
+ort|Online,smp|21033000,Directed,1,findet_statt_in,2021
+ort|Online,smp|21032900,Directed,1,findet_statt_in,2021
+ort|Online,smp|21032500,Directed,1,findet_statt_in,2021
+ort|Online,smp|21032800,Directed,1,findet_statt_in,2021
+ort|Online,smp|21032700,Directed,1,findet_statt_in,2021
+ort|Online,smp|21038200,Directed,1,findet_statt_in,2021
+ort|Online,smp|21030100,Directed,1,findet_statt_in,2021
+ort|Online,smp|21032600,Directed,1,findet_statt_in,2021
+ort|Online,smp|21031900,Directed,1,findet_statt_in,2021
+ort|Online,smp|21038400,Directed,1,findet_statt_in,2021
+ort|Online,smp|21032200,Directed,1,findet_statt_in,2021
+ort|Westernhohe,smp|21038500,Directed,1,findet_statt_in,2021
+ort|Online,smp|21032000,Directed,1,findet_statt_in,2021
+ort|Online,smp|21030800,Directed,1,findet_statt_in,2021
+ort|Online,smp|21032100,Directed,1,findet_statt_in,2021
+ort|Online,smp|21031100,Directed,1,findet_statt_in,2021
+ort|Online,smp|21038300,Directed,1,findet_statt_in,2021
+ort|Online,smp|21030400,Directed,1,findet_statt_in,2021
+ort|Online,smp|21031800,Directed,1,findet_statt_in,2021
+ort|Online,smp|21031707,Directed,1,findet_statt_in,2021
+ort|Online,smp|21031600,Directed,1,findet_statt_in,2021
+ort|Online,smp|21030701,Directed,1,findet_statt_in,2021
+ort|Online,smp|21031500,Directed,1,findet_statt_in,2021
+ort|Online,smp|21031400,Directed,1,findet_statt_in,2021
+ort|Online,smp|21030700,Directed,1,findet_statt_in,2021
+ort|Online,smp|21031200,Directed,1,findet_statt_in,2021
+ort|Online,smp|20031500,Directed,1,findet_statt_in,2021
+ort|Online,smp|21030200,Directed,1,findet_statt_in,2021
+ort|Online,smp|21031300,Directed,1,findet_statt_in,2021
+ort|Online,smp|20032100,Directed,1,findet_statt_in,2021
+ort|Online,smp|21030900,Directed,1,findet_statt_in,2021
+ort|Online,smp|20031901,Directed,1,findet_statt_in,2020
+ort|Online,smp|20031400,Directed,1,findet_statt_in,2020
+ort|Online,smp|20031300,Directed,1,findet_statt_in,2020
+ort|Online,smp|20031900,Directed,1,findet_statt_in,2020
+ort|Online,smp|20031600,Directed,1,findet_statt_in,2020
+ort|Online,smp|20031800,Directed,1,findet_statt_in,2020
+ort|Online,smp|21031700,Directed,1,findet_statt_in,2020
+ort|Online,smp|20031200,Directed,1,findet_statt_in,2020
+ort|Online,smp|20031100,Directed,1,findet_statt_in,2020
+ort|Online,smp|20031000,Directed,1,findet_statt_in,2020
+ort|Online,smp|20039100,Directed,1,findet_statt_in,2020
+ort|Heiligenkreuz im Wienerwald,ort|Zinnowitz auf Usedom,Undirected,1,ko_occ_jahr,2026
+ort|Heiligenkreuz im Wienerwald,ort|Johanngeorgenstadt (Erzgebirge),Undirected,1,ko_occ_jahr,2026
+ort|Heiligenkreuz im Wienerwald,ort|Venedig,Undirected,1,ko_occ_jahr,2026
+ort|Heiligenkreuz im Wienerwald,ort|Hildesheim (Niedersachsen),Undirected,1,ko_occ_jahr,2026
+ort|Heiligenkreuz im Wienerwald,ort|Helsinki,Undirected,1,ko_occ_jahr,2026
+ort|Heiligenkreuz im Wienerwald,ort|Vilnius (LT-Vilniaus apskritis),Undirected,1,ko_occ_jahr,2026
+ort|Heiligenkreuz im Wienerwald,ort|Online,Undirected,1,ko_occ_jahr,2026
+ort|Heiligenkreuz im Wienerwald,ort|München,Undirected,1,ko_occ_jahr,2026
+ort|Heiligenkreuz im Wienerwald,ort|Togo,Undirected,1,ko_occ_jahr,2026
+ort|Heiligenkreuz im Wienerwald,ort|Neckarzimmern,Undirected,1,ko_occ_jahr,2026
+ort|Heiligenkreuz im Wienerwald,ort|London,Undirected,1,ko_occ_jahr,2026
+ort|Heiligenkreuz im Wienerwald,ort|Leipzig,Undirected,1,ko_occ_jahr,2026
+ort|Heiligenkreuz im Wienerwald,ort|Tunis,Undirected,1,ko_occ_jahr,2026
+ort|Heiligenkreuz im Wienerwald,ort|Neustrelitz,Undirected,1,ko_occ_jahr,2026
+ort|Addis Abeba und Region Kaffa,ort|Zinnowitz auf Usedom,Undirected,1,ko_occ_jahr,2026
+ort|Addis Abeba und Region Kaffa,ort|Heiligenkreuz im Wienerwald,Undirected,1,ko_occ_jahr,2026
+ort|Addis Abeba und Region Kaffa,ort|Johanngeorgenstadt (Erzgebirge),Undirected,1,ko_occ_jahr,2026
+ort|Addis Abeba und Region Kaffa,ort|Berlin,Undirected,1,ko_occ_jahr,2026
+ort|Addis Abeba und Region Kaffa,ort|Venedig,Undirected,1,ko_occ_jahr,2026
+ort|Addis Abeba und Region Kaffa,ort|Hildesheim (Niedersachsen),Undirected,1,ko_occ_jahr,2026
+ort|Addis Abeba und Region Kaffa,ort|Den Haag,Undirected,1,ko_occ_jahr,2026
+ort|Addis Abeba und Region Kaffa,ort|Bonn,Undirected,1,ko_occ_jahr,2026
+ort|Addis Abeba und Region Kaffa,ort|Helsinki,Undirected,1,ko_occ_jahr,2026
+ort|Addis Abeba und Region Kaffa,ort|Heidelberg,Undirected,1,ko_occ_jahr,2026
+ort|Addis Abeba und Region Kaffa,ort|Vilnius (LT-Vilniaus apskritis),Undirected,1,ko_occ_jahr,2026
+ort|Addis Abeba und Region Kaffa,ort|Online,Undirected,1,ko_occ_jahr,2026
+ort|Addis Abeba und Region Kaffa,ort|München,Undirected,1,ko_occ_jahr,2026
+ort|Addis Abeba und Region Kaffa,ort|Frankfurt am Main,Undirected,1,ko_occ_jahr,2026
+ort|Addis Abeba und Region Kaffa,ort|Togo,Undirected,1,ko_occ_jahr,2026
+ort|Addis Abeba und Region Kaffa,ort|Hamburg,Undirected,1,ko_occ_jahr,2026
+ort|Addis Abeba und Region Kaffa,ort|Neckarzimmern,Undirected,1,ko_occ_jahr,2026
+ort|Addis Abeba und Region Kaffa,ort|London,Undirected,1,ko_occ_jahr,2026
+ort|Addis Abeba und Region Kaffa,ort|Leipzig,Undirected,1,ko_occ_jahr,2026
+ort|Addis Abeba und Region Kaffa,ort|Berlin und Potsdam,Undirected,1,ko_occ_jahr,2026
+ort|Addis Abeba und Region Kaffa,ort|Bad Staffelstein,Undirected,1,ko_occ_jahr,2026
+ort|Addis Abeba und Region Kaffa,ort|Brüssel,Undirected,1,ko_occ_jahr,2026
+ort|Addis Abeba und Region Kaffa,ort|Tunis,Undirected,1,ko_occ_jahr,2026
+ort|Addis Abeba und Region Kaffa,"ort|Belgrad, Timișoara, Bukarest",Undirected,1,ko_occ_jahr,2026
+ort|Addis Abeba und Region Kaffa,ort|Neustrelitz,Undirected,1,ko_occ_jahr,2026
+ort|Addis Abeba und Region Kaffa,ort|Genf,Undirected,1,ko_occ_jahr,2026
+ort|Johanngeorgenstadt (Erzgebirge),ort|Zinnowitz auf Usedom,Undirected,1,ko_occ_jahr,2026
+ort|Johanngeorgenstadt (Erzgebirge),ort|Venedig,Undirected,1,ko_occ_jahr,2026
+ort|Johanngeorgenstadt (Erzgebirge),ort|Vilnius (LT-Vilniaus apskritis),Undirected,1,ko_occ_jahr,2026
+ort|Johanngeorgenstadt (Erzgebirge),ort|Online,Undirected,1,ko_occ_jahr,2026
+ort|Johanngeorgenstadt (Erzgebirge),ort|München,Undirected,1,ko_occ_jahr,2026
+ort|Johanngeorgenstadt (Erzgebirge),ort|Togo,Undirected,1,ko_occ_jahr,2026
+ort|Johanngeorgenstadt (Erzgebirge),ort|Neckarzimmern,Undirected,1,ko_occ_jahr,2026
+ort|Johanngeorgenstadt (Erzgebirge),ort|London,Undirected,1,ko_occ_jahr,2026
+ort|Johanngeorgenstadt (Erzgebirge),ort|Leipzig,Undirected,1,ko_occ_jahr,2026
+ort|Johanngeorgenstadt (Erzgebirge),ort|Tunis,Undirected,1,ko_occ_jahr,2026
+ort|Johanngeorgenstadt (Erzgebirge),ort|Neustrelitz,Undirected,1,ko_occ_jahr,2026
+ort|Berlin,ort|Zinnowitz auf Usedom,Undirected,1,ko_occ_jahr,2026
+ort|Berlin,ort|Heiligenkreuz im Wienerwald,Undirected,1,ko_occ_jahr,2026
+ort|Berlin,ort|Johanngeorgenstadt (Erzgebirge),Undirected,1,ko_occ_jahr,2026
+ort|Berlin,ort|Venedig,Undirected,1,ko_occ_jahr,2026
+ort|Berlin,ort|Hildesheim (Niedersachsen),Undirected,1,ko_occ_jahr,2026
+ort|Berlin,ort|Den Haag,Undirected,1,ko_occ_jahr,2026
+ort|Berlin,ort|Bonn,Undirected,2,ko_occ_jahr,"2022,2026"
+ort|Berlin,ort|Helsinki,Undirected,1,ko_occ_jahr,2026
+ort|Berlin,ort|Heidelberg,Undirected,3,ko_occ_jahr,"2022,2023,2026"
+ort|Berlin,ort|Vilnius (LT-Vilniaus apskritis),Undirected,1,ko_occ_jahr,2026
+ort|Berlin,ort|Online,Undirected,4,ko_occ_jahr,"2022,2023,2024,2026"
+ort|Berlin,ort|München,Undirected,1,ko_occ_jahr,2026
+ort|Berlin,ort|Frankfurt am Main,Undirected,2,ko_occ_jahr,"2022,2026"
+ort|Berlin,ort|Togo,Undirected,1,ko_occ_jahr,2026
+ort|Berlin,ort|Hamburg,Undirected,1,ko_occ_jahr,2026
+ort|Berlin,ort|Neckarzimmern,Undirected,1,ko_occ_jahr,2026
+ort|Berlin,ort|London,Undirected,1,ko_occ_jahr,2026
+ort|Berlin,ort|Leipzig,Undirected,1,ko_occ_jahr,2026
+ort|Berlin,ort|Berlin und Potsdam,Undirected,1,ko_occ_jahr,2026
+ort|Berlin,ort|Brüssel,Undirected,3,ko_occ_jahr,"2023,2024,2026"
+ort|Berlin,ort|Tunis,Undirected,1,ko_occ_jahr,2026
+ort|Berlin,ort|Neustrelitz,Undirected,1,ko_occ_jahr,2026
+ort|Berlin,ort|Genf,Undirected,2,ko_occ_jahr,"2024,2026"
+ort|Berlin,ort|Stuttgart,Undirected,1,ko_occ_jahr,2023
+ort|Berlin,ort|Palermo,Undirected,1,ko_occ_jahr,2024
+ort|Berlin,ort|Würzburg,Undirected,2,ko_occ_jahr,"2023,2024"
+ort|Berlin,ort|Pullach,Undirected,2,ko_occ_jahr,"2022,2024"
+ort|Berlin,ort|Weimar,Undirected,1,ko_occ_jahr,2024
+ort|Berlin,ort|Freiburg,Undirected,2,ko_occ_jahr,"2023,2024"
+ort|Berlin,ort|Rom,Undirected,1,ko_occ_jahr,2024
+ort|Berlin,ort|Mannheim,Undirected,1,ko_occ_jahr,2024
+ort|Berlin,ort|Jena,Undirected,2,ko_occ_jahr,"2022,2024"
+ort|Berlin,ort|Zürich,Undirected,1,ko_occ_jahr,2024
+ort|Berlin,ort|Heiligenkreuz,Undirected,1,ko_occ_jahr,2024
+ort|Berlin,ort|Usedom,Undirected,1,ko_occ_jahr,2024
+ort|Berlin,ort|Wittenberg,Undirected,2,ko_occ_jahr,"2022,2024"
+ort|Berlin,ort|Windhoek,Undirected,1,ko_occ_jahr,2024
+ort|Berlin,ort|Herrsching am Ammersee,Undirected,1,ko_occ_jahr,2024
+ort|Berlin,"ort|Ludwigshafen, Gießen, Bochum/Dortmund",Undirected,1,ko_occ_jahr,2024
+ort|Berlin,ort|Königstein im Taunus,Undirected,1,ko_occ_jahr,2024
+ort|Berlin,ort|Lauterbach bei Frankfurt/M.,Undirected,1,ko_occ_jahr,2024
+ort|Berlin,ort|Braunlage,Undirected,1,ko_occ_jahr,2024
+ort|Berlin,ort|Frankfurt/Main,Undirected,1,ko_occ_jahr,2024
+ort|Berlin,ort|Nairobi,Undirected,1,ko_occ_jahr,2024
+ort|Berlin,ort|Dresden,Undirected,1,ko_occ_jahr,2023
+ort|Berlin,ort|Dresden/Freiberg,Undirected,1,ko_occ_jahr,2023
+ort|Berlin,ort|Tifilis,Undirected,1,ko_occ_jahr,2023
+ort|Berlin,ort|Ulm,Undirected,1,ko_occ_jahr,2023
+ort|Berlin,ort|Tel Aviv,Undirected,1,ko_occ_jahr,2023
+ort|Berlin,ort|Unbekannt,Undirected,1,ko_occ_jahr,2023
+ort|Berlin,ort|Kiel,Undirected,1,ko_occ_jahr,2022
+ort|Berlin,ort|Oberelsbach,Undirected,1,ko_occ_jahr,2022
+ort|Berlin,ort|Halle (Saale),Undirected,1,ko_occ_jahr,2022
+ort|Berlin,ort|Frankfurt/M.,Undirected,1,ko_occ_jahr,2022
+ort|Berlin,ort|Weiskirchen,Undirected,1,ko_occ_jahr,2022
+ort|Berlin,ort|Paris,Undirected,1,ko_occ_jahr,2022
+ort|Berlin,ort|Homburg (Saar),Undirected,1,ko_occ_jahr,2022
+ort|Berlin,ort|Tübingen,Undirected,1,ko_occ_jahr,2022
+ort|Berlin,ort|Neumünster,Undirected,1,ko_occ_jahr,2022
+ort|Venedig,ort|Zinnowitz auf Usedom,Undirected,1,ko_occ_jahr,2026
+ort|Venedig,ort|Vilnius (LT-Vilniaus apskritis),Undirected,1,ko_occ_jahr,2026
+ort|Hildesheim (Niedersachsen),ort|Zinnowitz auf Usedom,Undirected,1,ko_occ_jahr,2026
+ort|Hildesheim (Niedersachsen),ort|Johanngeorgenstadt (Erzgebirge),Undirected,1,ko_occ_jahr,2026
+ort|Hildesheim (Niedersachsen),ort|Venedig,Undirected,1,ko_occ_jahr,2026
+ort|Hildesheim (Niedersachsen),ort|Vilnius (LT-Vilniaus apskritis),Undirected,1,ko_occ_jahr,2026
+ort|Hildesheim (Niedersachsen),ort|Online,Undirected,1,ko_occ_jahr,2026
+ort|Hildesheim (Niedersachsen),ort|München,Undirected,1,ko_occ_jahr,2026
+ort|Hildesheim (Niedersachsen),ort|Togo,Undirected,1,ko_occ_jahr,2026
+ort|Hildesheim (Niedersachsen),ort|Neckarzimmern,Undirected,1,ko_occ_jahr,2026
+ort|Hildesheim (Niedersachsen),ort|London,Undirected,1,ko_occ_jahr,2026
+ort|Hildesheim (Niedersachsen),ort|Leipzig,Undirected,1,ko_occ_jahr,2026
+ort|Hildesheim (Niedersachsen),ort|Tunis,Undirected,1,ko_occ_jahr,2026
+ort|Hildesheim (Niedersachsen),ort|Neustrelitz,Undirected,1,ko_occ_jahr,2026
+ort|Den Haag,ort|Zinnowitz auf Usedom,Undirected,1,ko_occ_jahr,2026
+ort|Den Haag,ort|Heiligenkreuz im Wienerwald,Undirected,1,ko_occ_jahr,2026
+ort|Den Haag,ort|Johanngeorgenstadt (Erzgebirge),Undirected,1,ko_occ_jahr,2026
+ort|Den Haag,ort|Venedig,Undirected,1,ko_occ_jahr,2026
+ort|Den Haag,ort|Hildesheim (Niedersachsen),Undirected,1,ko_occ_jahr,2026
+ort|Den Haag,ort|Helsinki,Undirected,1,ko_occ_jahr,2026
+ort|Den Haag,ort|Heidelberg,Undirected,1,ko_occ_jahr,2026
+ort|Den Haag,ort|Vilnius (LT-Vilniaus apskritis),Undirected,1,ko_occ_jahr,2026
+ort|Den Haag,ort|Online,Undirected,1,ko_occ_jahr,2026
+ort|Den Haag,ort|München,Undirected,1,ko_occ_jahr,2026
+ort|Den Haag,ort|Frankfurt am Main,Undirected,1,ko_occ_jahr,2026
+ort|Den Haag,ort|Togo,Undirected,1,ko_occ_jahr,2026
+ort|Den Haag,ort|Hamburg,Undirected,1,ko_occ_jahr,2026
+ort|Den Haag,ort|Neckarzimmern,Undirected,1,ko_occ_jahr,2026
+ort|Den Haag,ort|London,Undirected,1,ko_occ_jahr,2026
+ort|Den Haag,ort|Leipzig,Undirected,1,ko_occ_jahr,2026
+ort|Den Haag,ort|Tunis,Undirected,1,ko_occ_jahr,2026
+ort|Den Haag,ort|Neustrelitz,Undirected,1,ko_occ_jahr,2026
+ort|Den Haag,ort|Genf,Undirected,1,ko_occ_jahr,2026
+ort|Bonn,ort|Zinnowitz auf Usedom,Undirected,1,ko_occ_jahr,2026
+ort|Bonn,ort|Heiligenkreuz im Wienerwald,Undirected,1,ko_occ_jahr,2026
+ort|Bonn,ort|Johanngeorgenstadt (Erzgebirge),Undirected,1,ko_occ_jahr,2026
+ort|Bonn,ort|Venedig,Undirected,1,ko_occ_jahr,2026
+ort|Bonn,ort|Hildesheim (Niedersachsen),Undirected,1,ko_occ_jahr,2026
+ort|Bonn,ort|Den Haag,Undirected,1,ko_occ_jahr,2026
+ort|Bonn,ort|Helsinki,Undirected,1,ko_occ_jahr,2026
+ort|Bonn,ort|Heidelberg,Undirected,2,ko_occ_jahr,"2022,2026"
+ort|Bonn,ort|Vilnius (LT-Vilniaus apskritis),Undirected,1,ko_occ_jahr,2026
+ort|Bonn,ort|Online,Undirected,2,ko_occ_jahr,"2022,2026"
+ort|Bonn,ort|München,Undirected,1,ko_occ_jahr,2026
+ort|Bonn,ort|Frankfurt am Main,Undirected,2,ko_occ_jahr,"2022,2026"
+ort|Bonn,ort|Togo,Undirected,1,ko_occ_jahr,2026
+ort|Bonn,ort|Hamburg,Undirected,1,ko_occ_jahr,2026
+ort|Bonn,ort|Neckarzimmern,Undirected,1,ko_occ_jahr,2026
+ort|Bonn,ort|London,Undirected,1,ko_occ_jahr,2026
+ort|Bonn,ort|Leipzig,Undirected,1,ko_occ_jahr,2026
+ort|Bonn,ort|Brüssel,Undirected,1,ko_occ_jahr,2026
+ort|Bonn,ort|Tunis,Undirected,1,ko_occ_jahr,2026
+ort|Bonn,ort|Neustrelitz,Undirected,1,ko_occ_jahr,2026
+ort|Bonn,ort|Genf,Undirected,1,ko_occ_jahr,2026
+ort|Bonn,ort|Pullach,Undirected,1,ko_occ_jahr,2022
+ort|Bonn,ort|Jena,Undirected,1,ko_occ_jahr,2022
+ort|Bonn,ort|Wittenberg,Undirected,1,ko_occ_jahr,2022
+ort|Bonn,ort|Kiel,Undirected,1,ko_occ_jahr,2022
+ort|Bonn,ort|Oberelsbach,Undirected,1,ko_occ_jahr,2022
+ort|Bonn,ort|Halle (Saale),Undirected,1,ko_occ_jahr,2022
+ort|Bonn,ort|Frankfurt/M.,Undirected,1,ko_occ_jahr,2022
+ort|Bonn,ort|Weiskirchen,Undirected,1,ko_occ_jahr,2022
+ort|Bonn,ort|Paris,Undirected,1,ko_occ_jahr,2022
+ort|Bonn,ort|Homburg (Saar),Undirected,1,ko_occ_jahr,2022
+ort|Bonn,ort|Tübingen,Undirected,1,ko_occ_jahr,2022
+ort|Bonn,ort|Neumünster,Undirected,1,ko_occ_jahr,2022
+ort|Helsinki,ort|Zinnowitz auf Usedom,Undirected,1,ko_occ_jahr,2026
+ort|Helsinki,ort|Johanngeorgenstadt (Erzgebirge),Undirected,1,ko_occ_jahr,2026
+ort|Helsinki,ort|Venedig,Undirected,1,ko_occ_jahr,2026
+ort|Helsinki,ort|Hildesheim (Niedersachsen),Undirected,1,ko_occ_jahr,2026
+ort|Helsinki,ort|Vilnius (LT-Vilniaus apskritis),Undirected,1,ko_occ_jahr,2026
+ort|Helsinki,ort|Online,Undirected,1,ko_occ_jahr,2026
+ort|Helsinki,ort|München,Undirected,1,ko_occ_jahr,2026
+ort|Helsinki,ort|Togo,Undirected,1,ko_occ_jahr,2026
+ort|Helsinki,ort|Neckarzimmern,Undirected,1,ko_occ_jahr,2026
+ort|Helsinki,ort|London,Undirected,1,ko_occ_jahr,2026
+ort|Helsinki,ort|Leipzig,Undirected,1,ko_occ_jahr,2026
+ort|Helsinki,ort|Tunis,Undirected,1,ko_occ_jahr,2026
+ort|Helsinki,ort|Neustrelitz,Undirected,1,ko_occ_jahr,2026
+ort|Heidelberg,ort|Zinnowitz auf Usedom,Undirected,1,ko_occ_jahr,2026
+ort|Heidelberg,ort|Heiligenkreuz im Wienerwald,Undirected,1,ko_occ_jahr,2026
+ort|Heidelberg,ort|Johanngeorgenstadt (Erzgebirge),Undirected,1,ko_occ_jahr,2026
+ort|Heidelberg,ort|Venedig,Undirected,1,ko_occ_jahr,2026
+ort|Heidelberg,ort|Hildesheim (Niedersachsen),Undirected,1,ko_occ_jahr,2026
+ort|Heidelberg,ort|Helsinki,Undirected,1,ko_occ_jahr,2026
+ort|Heidelberg,ort|Vilnius (LT-Vilniaus apskritis),Undirected,1,ko_occ_jahr,2026
+ort|Heidelberg,ort|Online,Undirected,4,ko_occ_jahr,"2022,2023,2025,2026"
+ort|Heidelberg,ort|München,Undirected,1,ko_occ_jahr,2026
+ort|Heidelberg,ort|Togo,Undirected,1,ko_occ_jahr,2026
+ort|Heidelberg,ort|Neckarzimmern,Undirected,1,ko_occ_jahr,2026
+ort|Heidelberg,ort|London,Undirected,1,ko_occ_jahr,2026
+ort|Heidelberg,ort|Leipzig,Undirected,1,ko_occ_jahr,2026
+ort|Heidelberg,ort|Tunis,Undirected,1,ko_occ_jahr,2026
+ort|Heidelberg,ort|Neustrelitz,Undirected,1,ko_occ_jahr,2026
+ort|Heidelberg,ort|Stuttgart,Undirected,2,ko_occ_jahr,"2023,2025"
+ort|Heidelberg,"ort|Luxor, Kairo",Undirected,1,ko_occ_jahr,2025
+ort|Heidelberg,ort|Palermo,Undirected,1,ko_occ_jahr,2025
+ort|Heidelberg,ort|Würzburg,Undirected,2,ko_occ_jahr,"2023,2025"
+ort|Heidelberg,ort|Worms,Undirected,1,ko_occ_jahr,2025
+ort|Heidelberg,ort|Rostock,Undirected,1,ko_occ_jahr,2025
+ort|Heidelberg,"ort|Marrakesch, Casablanca, Rabat",Undirected,1,ko_occ_jahr,2025
+ort|Heidelberg,ort|Lauterbach/Thüringen,Undirected,1,ko_occ_jahr,2025
+ort|Heidelberg,ort|New York,Undirected,1,ko_occ_jahr,2025
+ort|Heidelberg,ort|Pullach,Undirected,2,ko_occ_jahr,"2022,2025"
+ort|Heidelberg,ort|Heppenheim,Undirected,1,ko_occ_jahr,2025
+ort|Heidelberg,ort|Weimar,Undirected,1,ko_occ_jahr,2025
+ort|Heidelberg,ort|Koblenz,Undirected,1,ko_occ_jahr,2025
+ort|Heidelberg,ort|Wien,Undirected,1,ko_occ_jahr,2025
+ort|Heidelberg,ort|Sarajevo / Banja Luka,Undirected,1,ko_occ_jahr,2025
+ort|Heidelberg,ort|Taipeh,Undirected,1,ko_occ_jahr,2025
+ort|Heidelberg,ort|Jena,Undirected,1,ko_occ_jahr,2022
+ort|Heidelberg,ort|Wittenberg,Undirected,1,ko_occ_jahr,2022
+ort|Heidelberg,ort|Tifilis,Undirected,1,ko_occ_jahr,2023
+ort|Heidelberg,ort|Ulm,Undirected,1,ko_occ_jahr,2023
+ort|Heidelberg,ort|Tel Aviv,Undirected,1,ko_occ_jahr,2023
+ort|Heidelberg,ort|Unbekannt,Undirected,1,ko_occ_jahr,2023
+ort|Heidelberg,ort|Kiel,Undirected,1,ko_occ_jahr,2022
+ort|Heidelberg,ort|Oberelsbach,Undirected,1,ko_occ_jahr,2022
+ort|Heidelberg,ort|Weiskirchen,Undirected,1,ko_occ_jahr,2022
+ort|Heidelberg,ort|Paris,Undirected,1,ko_occ_jahr,2022
+ort|Heidelberg,ort|Homburg (Saar),Undirected,1,ko_occ_jahr,2022
+ort|Heidelberg,ort|Tübingen,Undirected,1,ko_occ_jahr,2022
+ort|Heidelberg,ort|Neumünster,Undirected,1,ko_occ_jahr,2022
+ort|Vilnius (LT-Vilniaus apskritis),ort|Zinnowitz auf Usedom,Undirected,1,ko_occ_jahr,2026
+ort|Online,ort|Zinnowitz auf Usedom,Undirected,1,ko_occ_jahr,2026
+ort|Online,ort|Venedig,Undirected,1,ko_occ_jahr,2026
+ort|Online,ort|Vilnius (LT-Vilniaus apskritis),Undirected,1,ko_occ_jahr,2026
+ort|Online,ort|Togo,Undirected,1,ko_occ_jahr,2026
+ort|Online,ort|Tunis,Undirected,1,ko_occ_jahr,2026
+ort|Online,ort|Stuttgart,Undirected,2,ko_occ_jahr,"2023,2025"
+ort|Online,ort|Palermo,Undirected,2,ko_occ_jahr,"2024,2025"
+ort|Online,ort|Würzburg,Undirected,3,ko_occ_jahr,"2023,2024,2025"
+ort|Online,ort|Worms,Undirected,1,ko_occ_jahr,2025
+ort|Online,ort|Rostock,Undirected,1,ko_occ_jahr,2025
+ort|Online,ort|Pullach,Undirected,3,ko_occ_jahr,"2022,2024,2025"
+ort|Online,ort|Weimar,Undirected,2,ko_occ_jahr,"2024,2025"
+ort|Online,ort|Wien,Undirected,1,ko_occ_jahr,2025
+ort|Online,ort|Sarajevo / Banja Luka,Undirected,1,ko_occ_jahr,2025
+ort|Online,ort|Taipeh,Undirected,1,ko_occ_jahr,2025
+ort|Online,ort|Rom,Undirected,1,ko_occ_jahr,2024
+ort|Online,ort|Zürich,Undirected,1,ko_occ_jahr,2024
+ort|Online,ort|Usedom,Undirected,1,ko_occ_jahr,2024
+ort|Online,ort|Wittenberg,Undirected,2,ko_occ_jahr,"2022,2024"
+ort|Online,ort|Windhoek,Undirected,1,ko_occ_jahr,2024
+ort|Online,ort|Tifilis,Undirected,1,ko_occ_jahr,2023
+ort|Online,ort|Ulm,Undirected,1,ko_occ_jahr,2023
+ort|Online,ort|Tel Aviv,Undirected,1,ko_occ_jahr,2023
+ort|Online,ort|Unbekannt,Undirected,1,ko_occ_jahr,2023
+ort|Online,ort|Weiskirchen,Undirected,1,ko_occ_jahr,2022
+ort|Online,ort|Paris,Undirected,1,ko_occ_jahr,2022
+ort|Online,ort|Tübingen,Undirected,1,ko_occ_jahr,2022
+ort|Online,ort|Westernhohe,Undirected,1,ko_occ_jahr,2021
+ort|München,ort|Zinnowitz auf Usedom,Undirected,1,ko_occ_jahr,2026
+ort|München,ort|Venedig,Undirected,1,ko_occ_jahr,2026
+ort|München,ort|Vilnius (LT-Vilniaus apskritis),Undirected,1,ko_occ_jahr,2026
+ort|München,ort|Online,Undirected,1,ko_occ_jahr,2026
+ort|München,ort|Togo,Undirected,1,ko_occ_jahr,2026
+ort|München,ort|Neckarzimmern,Undirected,1,ko_occ_jahr,2026
+ort|München,ort|Tunis,Undirected,1,ko_occ_jahr,2026
+ort|München,ort|Neustrelitz,Undirected,1,ko_occ_jahr,2026
+ort|Frankfurt am Main,ort|Zinnowitz auf Usedom,Undirected,1,ko_occ_jahr,2026
+ort|Frankfurt am Main,ort|Heiligenkreuz im Wienerwald,Undirected,1,ko_occ_jahr,2026
+ort|Frankfurt am Main,ort|Johanngeorgenstadt (Erzgebirge),Undirected,1,ko_occ_jahr,2026
+ort|Frankfurt am Main,ort|Venedig,Undirected,1,ko_occ_jahr,2026
+ort|Frankfurt am Main,ort|Hildesheim (Niedersachsen),Undirected,1,ko_occ_jahr,2026
+ort|Frankfurt am Main,ort|Helsinki,Undirected,1,ko_occ_jahr,2026
+ort|Frankfurt am Main,ort|Heidelberg,Undirected,2,ko_occ_jahr,"2022,2026"
+ort|Frankfurt am Main,ort|Vilnius (LT-Vilniaus apskritis),Undirected,1,ko_occ_jahr,2026
+ort|Frankfurt am Main,ort|Online,Undirected,2,ko_occ_jahr,"2022,2026"
+ort|Frankfurt am Main,ort|München,Undirected,1,ko_occ_jahr,2026
+ort|Frankfurt am Main,ort|Togo,Undirected,1,ko_occ_jahr,2026
+ort|Frankfurt am Main,ort|Hamburg,Undirected,1,ko_occ_jahr,2026
+ort|Frankfurt am Main,ort|Neckarzimmern,Undirected,1,ko_occ_jahr,2026
+ort|Frankfurt am Main,ort|London,Undirected,1,ko_occ_jahr,2026
+ort|Frankfurt am Main,ort|Leipzig,Undirected,1,ko_occ_jahr,2026
+ort|Frankfurt am Main,ort|Tunis,Undirected,1,ko_occ_jahr,2026
+ort|Frankfurt am Main,ort|Neustrelitz,Undirected,1,ko_occ_jahr,2026
+ort|Frankfurt am Main,ort|Genf,Undirected,1,ko_occ_jahr,2026
+ort|Frankfurt am Main,ort|Pullach,Undirected,1,ko_occ_jahr,2022
+ort|Frankfurt am Main,ort|Jena,Undirected,1,ko_occ_jahr,2022
+ort|Frankfurt am Main,ort|Wittenberg,Undirected,1,ko_occ_jahr,2022
+ort|Frankfurt am Main,ort|Kiel,Undirected,1,ko_occ_jahr,2022
+ort|Frankfurt am Main,ort|Oberelsbach,Undirected,1,ko_occ_jahr,2022
+ort|Frankfurt am Main,ort|Halle (Saale),Undirected,1,ko_occ_jahr,2022
+ort|Frankfurt am Main,ort|Frankfurt/M.,Undirected,1,ko_occ_jahr,2022
+ort|Frankfurt am Main,ort|Weiskirchen,Undirected,1,ko_occ_jahr,2022
+ort|Frankfurt am Main,ort|Paris,Undirected,1,ko_occ_jahr,2022
+ort|Frankfurt am Main,ort|Homburg (Saar),Undirected,1,ko_occ_jahr,2022
+ort|Frankfurt am Main,ort|Tübingen,Undirected,1,ko_occ_jahr,2022
+ort|Frankfurt am Main,ort|Neumünster,Undirected,1,ko_occ_jahr,2022
+ort|Togo,ort|Zinnowitz auf Usedom,Undirected,1,ko_occ_jahr,2026
+ort|Togo,ort|Venedig,Undirected,1,ko_occ_jahr,2026
+ort|Togo,ort|Vilnius (LT-Vilniaus apskritis),Undirected,1,ko_occ_jahr,2026
+ort|Togo,ort|Tunis,Undirected,1,ko_occ_jahr,2026
+ort|Hamburg,ort|Zinnowitz auf Usedom,Undirected,1,ko_occ_jahr,2026
+ort|Hamburg,ort|Heiligenkreuz im Wienerwald,Undirected,1,ko_occ_jahr,2026
+ort|Hamburg,ort|Johanngeorgenstadt (Erzgebirge),Undirected,1,ko_occ_jahr,2026
+ort|Hamburg,ort|Venedig,Undirected,1,ko_occ_jahr,2026
+ort|Hamburg,ort|Hildesheim (Niedersachsen),Undirected,1,ko_occ_jahr,2026
+ort|Hamburg,ort|Helsinki,Undirected,1,ko_occ_jahr,2026
+ort|Hamburg,ort|Heidelberg,Undirected,2,ko_occ_jahr,"2025,2026"
+ort|Hamburg,ort|Vilnius (LT-Vilniaus apskritis),Undirected,1,ko_occ_jahr,2026
+ort|Hamburg,ort|Online,Undirected,2,ko_occ_jahr,"2025,2026"
+ort|Hamburg,ort|München,Undirected,1,ko_occ_jahr,2026
+ort|Hamburg,ort|Togo,Undirected,1,ko_occ_jahr,2026
+ort|Hamburg,ort|Neckarzimmern,Undirected,1,ko_occ_jahr,2026
+ort|Hamburg,ort|London,Undirected,1,ko_occ_jahr,2026
+ort|Hamburg,ort|Leipzig,Undirected,1,ko_occ_jahr,2026
+ort|Hamburg,ort|Tunis,Undirected,1,ko_occ_jahr,2026
+ort|Hamburg,ort|Neustrelitz,Undirected,1,ko_occ_jahr,2026
+ort|Hamburg,ort|Stuttgart,Undirected,1,ko_occ_jahr,2025
+ort|Hamburg,"ort|Luxor, Kairo",Undirected,1,ko_occ_jahr,2025
+ort|Hamburg,ort|Palermo,Undirected,1,ko_occ_jahr,2025
+ort|Hamburg,ort|Würzburg,Undirected,1,ko_occ_jahr,2025
+ort|Hamburg,ort|Worms,Undirected,1,ko_occ_jahr,2025
+ort|Hamburg,ort|Rostock,Undirected,1,ko_occ_jahr,2025
+ort|Hamburg,"ort|Marrakesch, Casablanca, Rabat",Undirected,1,ko_occ_jahr,2025
+ort|Hamburg,ort|Lauterbach/Thüringen,Undirected,1,ko_occ_jahr,2025
+ort|Hamburg,ort|New York,Undirected,1,ko_occ_jahr,2025
+ort|Hamburg,ort|Pullach,Undirected,1,ko_occ_jahr,2025
+ort|Hamburg,ort|Heppenheim,Undirected,1,ko_occ_jahr,2025
+ort|Hamburg,ort|Weimar,Undirected,1,ko_occ_jahr,2025
+ort|Hamburg,ort|Koblenz,Undirected,1,ko_occ_jahr,2025
+ort|Hamburg,ort|Wien,Undirected,1,ko_occ_jahr,2025
+ort|Hamburg,ort|Sarajevo / Banja Luka,Undirected,1,ko_occ_jahr,2025
+ort|Hamburg,ort|Taipeh,Undirected,1,ko_occ_jahr,2025
+ort|Neckarzimmern,ort|Zinnowitz auf Usedom,Undirected,1,ko_occ_jahr,2026
+ort|Neckarzimmern,ort|Venedig,Undirected,1,ko_occ_jahr,2026
+ort|Neckarzimmern,ort|Vilnius (LT-Vilniaus apskritis),Undirected,1,ko_occ_jahr,2026
+ort|Neckarzimmern,ort|Online,Undirected,1,ko_occ_jahr,2026
+ort|Neckarzimmern,ort|Togo,Undirected,1,ko_occ_jahr,2026
+ort|Neckarzimmern,ort|Tunis,Undirected,1,ko_occ_jahr,2026
+ort|Neckarzimmern,ort|Neustrelitz,Undirected,1,ko_occ_jahr,2026
+ort|London,ort|Zinnowitz auf Usedom,Undirected,1,ko_occ_jahr,2026
+ort|London,ort|Venedig,Undirected,1,ko_occ_jahr,2026
+ort|London,ort|Vilnius (LT-Vilniaus apskritis),Undirected,1,ko_occ_jahr,2026
+ort|London,ort|Online,Undirected,1,ko_occ_jahr,2026
+ort|London,ort|München,Undirected,1,ko_occ_jahr,2026
+ort|London,ort|Togo,Undirected,1,ko_occ_jahr,2026
+ort|London,ort|Neckarzimmern,Undirected,1,ko_occ_jahr,2026
+ort|London,ort|Tunis,Undirected,1,ko_occ_jahr,2026
+ort|London,ort|Neustrelitz,Undirected,1,ko_occ_jahr,2026
+ort|Leipzig,ort|Zinnowitz auf Usedom,Undirected,1,ko_occ_jahr,2026
+ort|Leipzig,ort|Venedig,Undirected,1,ko_occ_jahr,2026
+ort|Leipzig,ort|Vilnius (LT-Vilniaus apskritis),Undirected,1,ko_occ_jahr,2026
+ort|Leipzig,ort|Online,Undirected,1,ko_occ_jahr,2026
+ort|Leipzig,ort|München,Undirected,1,ko_occ_jahr,2026
+ort|Leipzig,ort|Togo,Undirected,1,ko_occ_jahr,2026
+ort|Leipzig,ort|Neckarzimmern,Undirected,1,ko_occ_jahr,2026
+ort|Leipzig,ort|London,Undirected,1,ko_occ_jahr,2026
+ort|Leipzig,ort|Tunis,Undirected,1,ko_occ_jahr,2026
+ort|Leipzig,ort|Neustrelitz,Undirected,1,ko_occ_jahr,2026
+ort|Berlin und Potsdam,ort|Zinnowitz auf Usedom,Undirected,1,ko_occ_jahr,2026
+ort|Berlin und Potsdam,ort|Heiligenkreuz im Wienerwald,Undirected,1,ko_occ_jahr,2026
+ort|Berlin und Potsdam,ort|Johanngeorgenstadt (Erzgebirge),Undirected,1,ko_occ_jahr,2026
+ort|Berlin und Potsdam,ort|Venedig,Undirected,1,ko_occ_jahr,2026
+ort|Berlin und Potsdam,ort|Hildesheim (Niedersachsen),Undirected,1,ko_occ_jahr,2026
+ort|Berlin und Potsdam,ort|Den Haag,Undirected,1,ko_occ_jahr,2026
+ort|Berlin und Potsdam,ort|Bonn,Undirected,1,ko_occ_jahr,2026
+ort|Berlin und Potsdam,ort|Helsinki,Undirected,1,ko_occ_jahr,2026
+ort|Berlin und Potsdam,ort|Heidelberg,Undirected,1,ko_occ_jahr,2026
+ort|Berlin und Potsdam,ort|Vilnius (LT-Vilniaus apskritis),Undirected,1,ko_occ_jahr,2026
+ort|Berlin und Potsdam,ort|Online,Undirected,1,ko_occ_jahr,2026
+ort|Berlin und Potsdam,ort|München,Undirected,1,ko_occ_jahr,2026
+ort|Berlin und Potsdam,ort|Frankfurt am Main,Undirected,1,ko_occ_jahr,2026
+ort|Berlin und Potsdam,ort|Togo,Undirected,1,ko_occ_jahr,2026
+ort|Berlin und Potsdam,ort|Hamburg,Undirected,1,ko_occ_jahr,2026
+ort|Berlin und Potsdam,ort|Neckarzimmern,Undirected,1,ko_occ_jahr,2026
+ort|Berlin und Potsdam,ort|London,Undirected,1,ko_occ_jahr,2026
+ort|Berlin und Potsdam,ort|Leipzig,Undirected,1,ko_occ_jahr,2026
+ort|Berlin und Potsdam,ort|Brüssel,Undirected,1,ko_occ_jahr,2026
+ort|Berlin und Potsdam,ort|Tunis,Undirected,1,ko_occ_jahr,2026
+ort|Berlin und Potsdam,ort|Neustrelitz,Undirected,1,ko_occ_jahr,2026
+ort|Berlin und Potsdam,ort|Genf,Undirected,1,ko_occ_jahr,2026
+ort|Bad Staffelstein,ort|Zinnowitz auf Usedom,Undirected,1,ko_occ_jahr,2026
+ort|Bad Staffelstein,ort|Heiligenkreuz im Wienerwald,Undirected,1,ko_occ_jahr,2026
+ort|Bad Staffelstein,ort|Johanngeorgenstadt (Erzgebirge),Undirected,1,ko_occ_jahr,2026
+ort|Bad Staffelstein,ort|Berlin,Undirected,1,ko_occ_jahr,2026
+ort|Bad Staffelstein,ort|Venedig,Undirected,1,ko_occ_jahr,2026
+ort|Bad Staffelstein,ort|Hildesheim (Niedersachsen),Undirected,1,ko_occ_jahr,2026
+ort|Bad Staffelstein,ort|Den Haag,Undirected,1,ko_occ_jahr,2026
+ort|Bad Staffelstein,ort|Bonn,Undirected,1,ko_occ_jahr,2026
+ort|Bad Staffelstein,ort|Helsinki,Undirected,1,ko_occ_jahr,2026
+ort|Bad Staffelstein,ort|Heidelberg,Undirected,1,ko_occ_jahr,2026
+ort|Bad Staffelstein,ort|Vilnius (LT-Vilniaus apskritis),Undirected,1,ko_occ_jahr,2026
+ort|Bad Staffelstein,ort|Online,Undirected,1,ko_occ_jahr,2026
+ort|Bad Staffelstein,ort|München,Undirected,1,ko_occ_jahr,2026
+ort|Bad Staffelstein,ort|Frankfurt am Main,Undirected,1,ko_occ_jahr,2026
+ort|Bad Staffelstein,ort|Togo,Undirected,1,ko_occ_jahr,2026
+ort|Bad Staffelstein,ort|Hamburg,Undirected,1,ko_occ_jahr,2026
+ort|Bad Staffelstein,ort|Neckarzimmern,Undirected,1,ko_occ_jahr,2026
+ort|Bad Staffelstein,ort|London,Undirected,1,ko_occ_jahr,2026
+ort|Bad Staffelstein,ort|Leipzig,Undirected,1,ko_occ_jahr,2026
+ort|Bad Staffelstein,ort|Berlin und Potsdam,Undirected,1,ko_occ_jahr,2026
+ort|Bad Staffelstein,ort|Brüssel,Undirected,1,ko_occ_jahr,2026
+ort|Bad Staffelstein,ort|Tunis,Undirected,1,ko_occ_jahr,2026
+ort|Bad Staffelstein,"ort|Belgrad, Timișoara, Bukarest",Undirected,1,ko_occ_jahr,2026
+ort|Bad Staffelstein,ort|Neustrelitz,Undirected,1,ko_occ_jahr,2026
+ort|Bad Staffelstein,ort|Genf,Undirected,1,ko_occ_jahr,2026
+ort|Brüssel,ort|Zinnowitz auf Usedom,Undirected,1,ko_occ_jahr,2026
+ort|Brüssel,ort|Heiligenkreuz im Wienerwald,Undirected,1,ko_occ_jahr,2026
+ort|Brüssel,ort|Johanngeorgenstadt (Erzgebirge),Undirected,1,ko_occ_jahr,2026
+ort|Brüssel,ort|Venedig,Undirected,1,ko_occ_jahr,2026
+ort|Brüssel,ort|Hildesheim (Niedersachsen),Undirected,1,ko_occ_jahr,2026
+ort|Brüssel,ort|Den Haag,Undirected,1,ko_occ_jahr,2026
+ort|Brüssel,ort|Helsinki,Undirected,1,ko_occ_jahr,2026
+ort|Brüssel,ort|Heidelberg,Undirected,3,ko_occ_jahr,"2023,2025,2026"
+ort|Brüssel,ort|Vilnius (LT-Vilniaus apskritis),Undirected,1,ko_occ_jahr,2026
+ort|Brüssel,ort|Online,Undirected,4,ko_occ_jahr,"2023,2024,2025,2026"
+ort|Brüssel,ort|München,Undirected,1,ko_occ_jahr,2026
+ort|Brüssel,ort|Frankfurt am Main,Undirected,1,ko_occ_jahr,2026
+ort|Brüssel,ort|Togo,Undirected,1,ko_occ_jahr,2026
+ort|Brüssel,ort|Hamburg,Undirected,2,ko_occ_jahr,"2025,2026"
+ort|Brüssel,ort|Neckarzimmern,Undirected,1,ko_occ_jahr,2026
+ort|Brüssel,ort|London,Undirected,1,ko_occ_jahr,2026
+ort|Brüssel,ort|Leipzig,Undirected,1,ko_occ_jahr,2026
+ort|Brüssel,ort|Tunis,Undirected,1,ko_occ_jahr,2026
+ort|Brüssel,ort|Neustrelitz,Undirected,1,ko_occ_jahr,2026
+ort|Brüssel,ort|Genf,Undirected,2,ko_occ_jahr,"2024,2026"
+ort|Brüssel,ort|Stuttgart,Undirected,2,ko_occ_jahr,"2023,2025"
+ort|Brüssel,"ort|Luxor, Kairo",Undirected,1,ko_occ_jahr,2025
+ort|Brüssel,ort|Palermo,Undirected,2,ko_occ_jahr,"2024,2025"
+ort|Brüssel,ort|Würzburg,Undirected,3,ko_occ_jahr,"2023,2024,2025"
+ort|Brüssel,ort|Worms,Undirected,1,ko_occ_jahr,2025
+ort|Brüssel,ort|Halle/Saale,Undirected,1,ko_occ_jahr,2025
+ort|Brüssel,ort|Rostock,Undirected,1,ko_occ_jahr,2025
+ort|Brüssel,"ort|Marrakesch, Casablanca, Rabat",Undirected,1,ko_occ_jahr,2025
+ort|Brüssel,ort|Lauterbach/Thüringen,Undirected,1,ko_occ_jahr,2025
+ort|Brüssel,ort|New York,Undirected,1,ko_occ_jahr,2025
+ort|Brüssel,ort|Pullach,Undirected,2,ko_occ_jahr,"2024,2025"
+ort|Brüssel,ort|Heppenheim,Undirected,1,ko_occ_jahr,2025
+ort|Brüssel,ort|Weimar,Undirected,2,ko_occ_jahr,"2024,2025"
+ort|Brüssel,ort|Koblenz,Undirected,1,ko_occ_jahr,2025
+ort|Brüssel,ort|Wien,Undirected,1,ko_occ_jahr,2025
+ort|Brüssel,ort|Sarajevo / Banja Luka,Undirected,1,ko_occ_jahr,2025
+ort|Brüssel,ort|Taipeh,Undirected,1,ko_occ_jahr,2025
+ort|Brüssel,ort|Gambia,Undirected,1,ko_occ_jahr,2025
+ort|Brüssel,ort|Freiburg,Undirected,2,ko_occ_jahr,"2023,2024"
+ort|Brüssel,ort|Rom,Undirected,1,ko_occ_jahr,2024
+ort|Brüssel,ort|Mannheim,Undirected,1,ko_occ_jahr,2024
+ort|Brüssel,ort|Jena,Undirected,1,ko_occ_jahr,2024
+ort|Brüssel,ort|Zürich,Undirected,1,ko_occ_jahr,2024
+ort|Brüssel,ort|Heiligenkreuz,Undirected,1,ko_occ_jahr,2024
+ort|Brüssel,ort|Usedom,Undirected,1,ko_occ_jahr,2024
+ort|Brüssel,ort|Wittenberg,Undirected,1,ko_occ_jahr,2024
+ort|Brüssel,ort|Windhoek,Undirected,1,ko_occ_jahr,2024
+ort|Brüssel,ort|Herrsching am Ammersee,Undirected,1,ko_occ_jahr,2024
+ort|Brüssel,"ort|Ludwigshafen, Gießen, Bochum/Dortmund",Undirected,1,ko_occ_jahr,2024
+ort|Brüssel,ort|Königstein im Taunus,Undirected,1,ko_occ_jahr,2024
+ort|Brüssel,ort|Lauterbach bei Frankfurt/M.,Undirected,1,ko_occ_jahr,2024
+ort|Brüssel,ort|Frankfurt/Main,Undirected,1,ko_occ_jahr,2024
+ort|Brüssel,ort|Nairobi,Undirected,1,ko_occ_jahr,2024
+ort|Brüssel,ort|Dresden,Undirected,1,ko_occ_jahr,2023
+ort|Brüssel,ort|Dresden/Freiberg,Undirected,1,ko_occ_jahr,2023
+ort|Brüssel,ort|Tifilis,Undirected,1,ko_occ_jahr,2023
+ort|Brüssel,ort|Ulm,Undirected,1,ko_occ_jahr,2023
+ort|Brüssel,ort|Tel Aviv,Undirected,1,ko_occ_jahr,2023
+ort|Brüssel,ort|Unbekannt,Undirected,1,ko_occ_jahr,2023
+ort|Tunis,ort|Zinnowitz auf Usedom,Undirected,1,ko_occ_jahr,2026
+ort|Tunis,ort|Venedig,Undirected,1,ko_occ_jahr,2026
+ort|Tunis,ort|Vilnius (LT-Vilniaus apskritis),Undirected,1,ko_occ_jahr,2026
+"ort|Belgrad, Timișoara, Bukarest",ort|Zinnowitz auf Usedom,Undirected,1,ko_occ_jahr,2026
+"ort|Belgrad, Timișoara, Bukarest",ort|Heiligenkreuz im Wienerwald,Undirected,1,ko_occ_jahr,2026
+"ort|Belgrad, Timișoara, Bukarest",ort|Johanngeorgenstadt (Erzgebirge),Undirected,1,ko_occ_jahr,2026
+"ort|Belgrad, Timișoara, Bukarest",ort|Berlin,Undirected,1,ko_occ_jahr,2026
+"ort|Belgrad, Timișoara, Bukarest",ort|Venedig,Undirected,1,ko_occ_jahr,2026
+"ort|Belgrad, Timișoara, Bukarest",ort|Hildesheim (Niedersachsen),Undirected,1,ko_occ_jahr,2026
+"ort|Belgrad, Timișoara, Bukarest",ort|Den Haag,Undirected,1,ko_occ_jahr,2026
+"ort|Belgrad, Timișoara, Bukarest",ort|Bonn,Undirected,1,ko_occ_jahr,2026
+"ort|Belgrad, Timișoara, Bukarest",ort|Helsinki,Undirected,1,ko_occ_jahr,2026
+"ort|Belgrad, Timișoara, Bukarest",ort|Heidelberg,Undirected,1,ko_occ_jahr,2026
+"ort|Belgrad, Timișoara, Bukarest",ort|Vilnius (LT-Vilniaus apskritis),Undirected,1,ko_occ_jahr,2026
+"ort|Belgrad, Timișoara, Bukarest",ort|Online,Undirected,1,ko_occ_jahr,2026
+"ort|Belgrad, Timișoara, Bukarest",ort|München,Undirected,1,ko_occ_jahr,2026
+"ort|Belgrad, Timișoara, Bukarest",ort|Frankfurt am Main,Undirected,1,ko_occ_jahr,2026
+"ort|Belgrad, Timișoara, Bukarest",ort|Togo,Undirected,1,ko_occ_jahr,2026
+"ort|Belgrad, Timișoara, Bukarest",ort|Hamburg,Undirected,1,ko_occ_jahr,2026
+"ort|Belgrad, Timișoara, Bukarest",ort|Neckarzimmern,Undirected,1,ko_occ_jahr,2026
+"ort|Belgrad, Timișoara, Bukarest",ort|London,Undirected,1,ko_occ_jahr,2026
+"ort|Belgrad, Timișoara, Bukarest",ort|Leipzig,Undirected,1,ko_occ_jahr,2026
+"ort|Belgrad, Timișoara, Bukarest",ort|Berlin und Potsdam,Undirected,1,ko_occ_jahr,2026
+"ort|Belgrad, Timișoara, Bukarest",ort|Brüssel,Undirected,1,ko_occ_jahr,2026
+"ort|Belgrad, Timișoara, Bukarest",ort|Tunis,Undirected,1,ko_occ_jahr,2026
+"ort|Belgrad, Timișoara, Bukarest",ort|Neustrelitz,Undirected,1,ko_occ_jahr,2026
+"ort|Belgrad, Timișoara, Bukarest",ort|Genf,Undirected,1,ko_occ_jahr,2026
+ort|Neustrelitz,ort|Zinnowitz auf Usedom,Undirected,1,ko_occ_jahr,2026
+ort|Neustrelitz,ort|Venedig,Undirected,1,ko_occ_jahr,2026
+ort|Neustrelitz,ort|Vilnius (LT-Vilniaus apskritis),Undirected,1,ko_occ_jahr,2026
+ort|Neustrelitz,ort|Online,Undirected,1,ko_occ_jahr,2026
+ort|Neustrelitz,ort|Togo,Undirected,1,ko_occ_jahr,2026
+ort|Neustrelitz,ort|Tunis,Undirected,1,ko_occ_jahr,2026
+ort|Genf,ort|Zinnowitz auf Usedom,Undirected,1,ko_occ_jahr,2026
+ort|Genf,ort|Heiligenkreuz im Wienerwald,Undirected,1,ko_occ_jahr,2026
+ort|Genf,ort|Johanngeorgenstadt (Erzgebirge),Undirected,1,ko_occ_jahr,2026
+ort|Genf,ort|Venedig,Undirected,1,ko_occ_jahr,2026
+ort|Genf,ort|Hildesheim (Niedersachsen),Undirected,1,ko_occ_jahr,2026
+ort|Genf,ort|Helsinki,Undirected,1,ko_occ_jahr,2026
+ort|Genf,ort|Heidelberg,Undirected,1,ko_occ_jahr,2026
+ort|Genf,ort|Vilnius (LT-Vilniaus apskritis),Undirected,1,ko_occ_jahr,2026
+ort|Genf,ort|Online,Undirected,2,ko_occ_jahr,"2024,2026"
+ort|Genf,ort|München,Undirected,1,ko_occ_jahr,2026
+ort|Genf,ort|Togo,Undirected,1,ko_occ_jahr,2026
+ort|Genf,ort|Hamburg,Undirected,1,ko_occ_jahr,2026
+ort|Genf,ort|Neckarzimmern,Undirected,1,ko_occ_jahr,2026
+ort|Genf,ort|London,Undirected,1,ko_occ_jahr,2026
+ort|Genf,ort|Leipzig,Undirected,1,ko_occ_jahr,2026
+ort|Genf,ort|Tunis,Undirected,1,ko_occ_jahr,2026
+ort|Genf,ort|Neustrelitz,Undirected,1,ko_occ_jahr,2026
+ort|Genf,ort|Palermo,Undirected,1,ko_occ_jahr,2024
+ort|Genf,ort|Würzburg,Undirected,1,ko_occ_jahr,2024
+ort|Genf,ort|Pullach,Undirected,1,ko_occ_jahr,2024
+ort|Genf,ort|Weimar,Undirected,1,ko_occ_jahr,2024
+ort|Genf,ort|Rom,Undirected,1,ko_occ_jahr,2024
+ort|Genf,ort|Mannheim,Undirected,1,ko_occ_jahr,2024
+ort|Genf,ort|Jena,Undirected,1,ko_occ_jahr,2024
+ort|Genf,ort|Zürich,Undirected,1,ko_occ_jahr,2024
+ort|Genf,ort|Heiligenkreuz,Undirected,1,ko_occ_jahr,2024
+ort|Genf,ort|Usedom,Undirected,1,ko_occ_jahr,2024
+ort|Genf,ort|Wittenberg,Undirected,1,ko_occ_jahr,2024
+ort|Genf,ort|Windhoek,Undirected,1,ko_occ_jahr,2024
+ort|Genf,ort|Herrsching am Ammersee,Undirected,1,ko_occ_jahr,2024
+ort|Genf,"ort|Ludwigshafen, Gießen, Bochum/Dortmund",Undirected,1,ko_occ_jahr,2024
+ort|Genf,ort|Königstein im Taunus,Undirected,1,ko_occ_jahr,2024
+ort|Genf,ort|Lauterbach bei Frankfurt/M.,Undirected,1,ko_occ_jahr,2024
+ort|Genf,ort|Nairobi,Undirected,1,ko_occ_jahr,2024
+ort|Stuttgart,ort|Würzburg,Undirected,2,ko_occ_jahr,"2023,2025"
+ort|Stuttgart,ort|Worms,Undirected,1,ko_occ_jahr,2025
+ort|Stuttgart,ort|Weimar,Undirected,1,ko_occ_jahr,2025
+ort|Stuttgart,ort|Wien,Undirected,1,ko_occ_jahr,2025
+ort|Stuttgart,ort|Taipeh,Undirected,1,ko_occ_jahr,2025
+ort|Stuttgart,ort|Tifilis,Undirected,1,ko_occ_jahr,2023
+ort|Stuttgart,ort|Ulm,Undirected,1,ko_occ_jahr,2023
+ort|Stuttgart,ort|Tel Aviv,Undirected,1,ko_occ_jahr,2023
+ort|Stuttgart,ort|Unbekannt,Undirected,1,ko_occ_jahr,2023
+"ort|Luxor, Kairo",ort|Online,Undirected,1,ko_occ_jahr,2025
+"ort|Luxor, Kairo",ort|Stuttgart,Undirected,1,ko_occ_jahr,2025
+"ort|Luxor, Kairo",ort|Palermo,Undirected,1,ko_occ_jahr,2025
+"ort|Luxor, Kairo",ort|Würzburg,Undirected,1,ko_occ_jahr,2025
+"ort|Luxor, Kairo",ort|Worms,Undirected,1,ko_occ_jahr,2025
+"ort|Luxor, Kairo",ort|Rostock,Undirected,1,ko_occ_jahr,2025
+"ort|Luxor, Kairo","ort|Marrakesch, Casablanca, Rabat",Undirected,1,ko_occ_jahr,2025
+"ort|Luxor, Kairo",ort|New York,Undirected,1,ko_occ_jahr,2025
+"ort|Luxor, Kairo",ort|Pullach,Undirected,1,ko_occ_jahr,2025
+"ort|Luxor, Kairo",ort|Weimar,Undirected,1,ko_occ_jahr,2025
+"ort|Luxor, Kairo",ort|Wien,Undirected,1,ko_occ_jahr,2025
+"ort|Luxor, Kairo",ort|Sarajevo / Banja Luka,Undirected,1,ko_occ_jahr,2025
+"ort|Luxor, Kairo",ort|Taipeh,Undirected,1,ko_occ_jahr,2025
+ort|Palermo,ort|Stuttgart,Undirected,1,ko_occ_jahr,2025
+ort|Palermo,ort|Würzburg,Undirected,2,ko_occ_jahr,"2024,2025"
+ort|Palermo,ort|Worms,Undirected,1,ko_occ_jahr,2025
+ort|Palermo,ort|Rostock,Undirected,1,ko_occ_jahr,2025
+ort|Palermo,ort|Pullach,Undirected,2,ko_occ_jahr,"2024,2025"
+ort|Palermo,ort|Weimar,Undirected,2,ko_occ_jahr,"2024,2025"
+ort|Palermo,ort|Wien,Undirected,1,ko_occ_jahr,2025
+ort|Palermo,ort|Sarajevo / Banja Luka,Undirected,1,ko_occ_jahr,2025
+ort|Palermo,ort|Taipeh,Undirected,1,ko_occ_jahr,2025
+ort|Palermo,ort|Rom,Undirected,1,ko_occ_jahr,2024
+ort|Palermo,ort|Zürich,Undirected,1,ko_occ_jahr,2024
+ort|Palermo,ort|Usedom,Undirected,1,ko_occ_jahr,2024
+ort|Palermo,ort|Wittenberg,Undirected,1,ko_occ_jahr,2024
+ort|Palermo,ort|Windhoek,Undirected,1,ko_occ_jahr,2024
+ort|Würzburg,ort|Zürich,Undirected,1,ko_occ_jahr,2024
+ort|Worms,ort|Würzburg,Undirected,1,ko_occ_jahr,2025
+ort|Halle/Saale,ort|Heidelberg,Undirected,1,ko_occ_jahr,2025
+ort|Halle/Saale,ort|Online,Undirected,1,ko_occ_jahr,2025
+ort|Halle/Saale,ort|Hamburg,Undirected,1,ko_occ_jahr,2025
+ort|Halle/Saale,ort|Stuttgart,Undirected,1,ko_occ_jahr,2025
+ort|Halle/Saale,"ort|Luxor, Kairo",Undirected,1,ko_occ_jahr,2025
+ort|Halle/Saale,ort|Palermo,Undirected,1,ko_occ_jahr,2025
+ort|Halle/Saale,ort|Würzburg,Undirected,1,ko_occ_jahr,2025
+ort|Halle/Saale,ort|Worms,Undirected,1,ko_occ_jahr,2025
+ort|Halle/Saale,ort|Rostock,Undirected,1,ko_occ_jahr,2025
+ort|Halle/Saale,"ort|Marrakesch, Casablanca, Rabat",Undirected,1,ko_occ_jahr,2025
+ort|Halle/Saale,ort|Lauterbach/Thüringen,Undirected,1,ko_occ_jahr,2025
+ort|Halle/Saale,ort|New York,Undirected,1,ko_occ_jahr,2025
+ort|Halle/Saale,ort|Pullach,Undirected,1,ko_occ_jahr,2025
+ort|Halle/Saale,ort|Heppenheim,Undirected,1,ko_occ_jahr,2025
+ort|Halle/Saale,ort|Weimar,Undirected,1,ko_occ_jahr,2025
+ort|Halle/Saale,ort|Koblenz,Undirected,1,ko_occ_jahr,2025
+ort|Halle/Saale,ort|Wien,Undirected,1,ko_occ_jahr,2025
+ort|Halle/Saale,ort|Sarajevo / Banja Luka,Undirected,1,ko_occ_jahr,2025
+ort|Halle/Saale,ort|Taipeh,Undirected,1,ko_occ_jahr,2025
+ort|Rostock,ort|Stuttgart,Undirected,1,ko_occ_jahr,2025
+ort|Rostock,ort|Würzburg,Undirected,1,ko_occ_jahr,2025
+ort|Rostock,ort|Worms,Undirected,1,ko_occ_jahr,2025
+ort|Rostock,ort|Weimar,Undirected,1,ko_occ_jahr,2025
+ort|Rostock,ort|Wien,Undirected,1,ko_occ_jahr,2025
+ort|Rostock,ort|Sarajevo / Banja Luka,Undirected,1,ko_occ_jahr,2025
+ort|Rostock,ort|Taipeh,Undirected,1,ko_occ_jahr,2025
+"ort|Marrakesch, Casablanca, Rabat",ort|Online,Undirected,1,ko_occ_jahr,2025
+"ort|Marrakesch, Casablanca, Rabat",ort|Stuttgart,Undirected,1,ko_occ_jahr,2025
+"ort|Marrakesch, Casablanca, Rabat",ort|Palermo,Undirected,1,ko_occ_jahr,2025
+"ort|Marrakesch, Casablanca, Rabat",ort|Würzburg,Undirected,1,ko_occ_jahr,2025
+"ort|Marrakesch, Casablanca, Rabat",ort|Worms,Undirected,1,ko_occ_jahr,2025
+"ort|Marrakesch, Casablanca, Rabat",ort|Rostock,Undirected,1,ko_occ_jahr,2025
+"ort|Marrakesch, Casablanca, Rabat",ort|New York,Undirected,1,ko_occ_jahr,2025
+"ort|Marrakesch, Casablanca, Rabat",ort|Pullach,Undirected,1,ko_occ_jahr,2025
+"ort|Marrakesch, Casablanca, Rabat",ort|Weimar,Undirected,1,ko_occ_jahr,2025
+"ort|Marrakesch, Casablanca, Rabat",ort|Wien,Undirected,1,ko_occ_jahr,2025
+"ort|Marrakesch, Casablanca, Rabat",ort|Sarajevo / Banja Luka,Undirected,1,ko_occ_jahr,2025
+"ort|Marrakesch, Casablanca, Rabat",ort|Taipeh,Undirected,1,ko_occ_jahr,2025
+ort|Lauterbach/Thüringen,ort|Online,Undirected,1,ko_occ_jahr,2025
+ort|Lauterbach/Thüringen,ort|Stuttgart,Undirected,1,ko_occ_jahr,2025
+ort|Lauterbach/Thüringen,"ort|Luxor, Kairo",Undirected,1,ko_occ_jahr,2025
+ort|Lauterbach/Thüringen,ort|Palermo,Undirected,1,ko_occ_jahr,2025
+ort|Lauterbach/Thüringen,ort|Würzburg,Undirected,1,ko_occ_jahr,2025
+ort|Lauterbach/Thüringen,ort|Worms,Undirected,1,ko_occ_jahr,2025
+ort|Lauterbach/Thüringen,ort|Rostock,Undirected,1,ko_occ_jahr,2025
+ort|Lauterbach/Thüringen,"ort|Marrakesch, Casablanca, Rabat",Undirected,1,ko_occ_jahr,2025
+ort|Lauterbach/Thüringen,ort|New York,Undirected,1,ko_occ_jahr,2025
+ort|Lauterbach/Thüringen,ort|Pullach,Undirected,1,ko_occ_jahr,2025
+ort|Lauterbach/Thüringen,ort|Weimar,Undirected,1,ko_occ_jahr,2025
+ort|Lauterbach/Thüringen,ort|Wien,Undirected,1,ko_occ_jahr,2025
+ort|Lauterbach/Thüringen,ort|Sarajevo / Banja Luka,Undirected,1,ko_occ_jahr,2025
+ort|Lauterbach/Thüringen,ort|Taipeh,Undirected,1,ko_occ_jahr,2025
+ort|Braunschweig,ort|Heidelberg,Undirected,1,ko_occ_jahr,2025
+ort|Braunschweig,ort|Online,Undirected,1,ko_occ_jahr,2025
+ort|Braunschweig,ort|Hamburg,Undirected,1,ko_occ_jahr,2025
+ort|Braunschweig,ort|Brüssel,Undirected,1,ko_occ_jahr,2025
+ort|Braunschweig,ort|Stuttgart,Undirected,1,ko_occ_jahr,2025
+ort|Braunschweig,"ort|Luxor, Kairo",Undirected,1,ko_occ_jahr,2025
+ort|Braunschweig,ort|Palermo,Undirected,1,ko_occ_jahr,2025
+ort|Braunschweig,ort|Würzburg,Undirected,1,ko_occ_jahr,2025
+ort|Braunschweig,ort|Worms,Undirected,1,ko_occ_jahr,2025
+ort|Braunschweig,ort|Halle/Saale,Undirected,1,ko_occ_jahr,2025
+ort|Braunschweig,ort|Rostock,Undirected,1,ko_occ_jahr,2025
+ort|Braunschweig,"ort|Marrakesch, Casablanca, Rabat",Undirected,1,ko_occ_jahr,2025
+ort|Braunschweig,ort|Lauterbach/Thüringen,Undirected,1,ko_occ_jahr,2025
+ort|Braunschweig,ort|New York,Undirected,1,ko_occ_jahr,2025
+ort|Braunschweig,ort|Pullach,Undirected,1,ko_occ_jahr,2025
+ort|Braunschweig,ort|Heppenheim,Undirected,1,ko_occ_jahr,2025
+ort|Braunschweig,ort|Weimar,Undirected,1,ko_occ_jahr,2025
+ort|Braunschweig,ort|Koblenz,Undirected,1,ko_occ_jahr,2025
+ort|Braunschweig,ort|Wien,Undirected,1,ko_occ_jahr,2025
+ort|Braunschweig,ort|Sarajevo / Banja Luka,Undirected,1,ko_occ_jahr,2025
+ort|Braunschweig,ort|Taipeh,Undirected,1,ko_occ_jahr,2025
+ort|Braunschweig,ort|Gambia,Undirected,1,ko_occ_jahr,2025
+ort|New York,ort|Online,Undirected,1,ko_occ_jahr,2025
+ort|New York,ort|Stuttgart,Undirected,1,ko_occ_jahr,2025
+ort|New York,ort|Palermo,Undirected,1,ko_occ_jahr,2025
+ort|New York,ort|Würzburg,Undirected,1,ko_occ_jahr,2025
+ort|New York,ort|Worms,Undirected,1,ko_occ_jahr,2025
+ort|New York,ort|Rostock,Undirected,1,ko_occ_jahr,2025
+ort|New York,ort|Pullach,Undirected,1,ko_occ_jahr,2025
+ort|New York,ort|Weimar,Undirected,1,ko_occ_jahr,2025
+ort|New York,ort|Wien,Undirected,1,ko_occ_jahr,2025
+ort|New York,ort|Sarajevo / Banja Luka,Undirected,1,ko_occ_jahr,2025
+ort|New York,ort|Taipeh,Undirected,1,ko_occ_jahr,2025
+"ort|Auschwitz, Oświęcim, Krakau",ort|Heidelberg,Undirected,1,ko_occ_jahr,2025
+"ort|Auschwitz, Oświęcim, Krakau",ort|Online,Undirected,1,ko_occ_jahr,2025
+"ort|Auschwitz, Oświęcim, Krakau",ort|Hamburg,Undirected,1,ko_occ_jahr,2025
+"ort|Auschwitz, Oświęcim, Krakau",ort|Brüssel,Undirected,1,ko_occ_jahr,2025
+"ort|Auschwitz, Oświęcim, Krakau",ort|Stuttgart,Undirected,1,ko_occ_jahr,2025
+"ort|Auschwitz, Oświęcim, Krakau","ort|Luxor, Kairo",Undirected,1,ko_occ_jahr,2025
+"ort|Auschwitz, Oświęcim, Krakau",ort|Palermo,Undirected,1,ko_occ_jahr,2025
+"ort|Auschwitz, Oświęcim, Krakau",ort|Würzburg,Undirected,1,ko_occ_jahr,2025
+"ort|Auschwitz, Oświęcim, Krakau",ort|Worms,Undirected,1,ko_occ_jahr,2025
+"ort|Auschwitz, Oświęcim, Krakau",ort|Halle/Saale,Undirected,1,ko_occ_jahr,2025
+"ort|Auschwitz, Oświęcim, Krakau",ort|Rostock,Undirected,1,ko_occ_jahr,2025
+"ort|Auschwitz, Oświęcim, Krakau","ort|Marrakesch, Casablanca, Rabat",Undirected,1,ko_occ_jahr,2025
+"ort|Auschwitz, Oświęcim, Krakau",ort|Lauterbach/Thüringen,Undirected,1,ko_occ_jahr,2025
+"ort|Auschwitz, Oświęcim, Krakau",ort|Braunschweig,Undirected,1,ko_occ_jahr,2025
+"ort|Auschwitz, Oświęcim, Krakau",ort|New York,Undirected,1,ko_occ_jahr,2025
+"ort|Auschwitz, Oświęcim, Krakau",ort|Pullach,Undirected,1,ko_occ_jahr,2025
+"ort|Auschwitz, Oświęcim, Krakau",ort|Heppenheim,Undirected,1,ko_occ_jahr,2025
+"ort|Auschwitz, Oświęcim, Krakau",ort|Weimar,Undirected,1,ko_occ_jahr,2025
+"ort|Auschwitz, Oświęcim, Krakau",ort|Koblenz,Undirected,1,ko_occ_jahr,2025
+"ort|Auschwitz, Oświęcim, Krakau",ort|Wien,Undirected,1,ko_occ_jahr,2025
+"ort|Auschwitz, Oświęcim, Krakau",ort|Berlin/Potsdam,Undirected,1,ko_occ_jahr,2025
+"ort|Auschwitz, Oświęcim, Krakau",ort|Sarajevo / Banja Luka,Undirected,1,ko_occ_jahr,2025
+"ort|Auschwitz, Oświęcim, Krakau",ort|Taipeh,Undirected,1,ko_occ_jahr,2025
+"ort|Auschwitz, Oświęcim, Krakau",ort|Gambia,Undirected,1,ko_occ_jahr,2025
+ort|Pullach,ort|Stuttgart,Undirected,1,ko_occ_jahr,2025
+ort|Pullach,ort|Würzburg,Undirected,2,ko_occ_jahr,"2024,2025"
+ort|Pullach,ort|Worms,Undirected,1,ko_occ_jahr,2025
+ort|Pullach,ort|Rostock,Undirected,1,ko_occ_jahr,2025
+ort|Pullach,ort|Weimar,Undirected,2,ko_occ_jahr,"2024,2025"
+ort|Pullach,ort|Wien,Undirected,1,ko_occ_jahr,2025
+ort|Pullach,ort|Sarajevo / Banja Luka,Undirected,1,ko_occ_jahr,2025
+ort|Pullach,ort|Taipeh,Undirected,1,ko_occ_jahr,2025
+ort|Pullach,ort|Rom,Undirected,1,ko_occ_jahr,2024
+ort|Pullach,ort|Zürich,Undirected,1,ko_occ_jahr,2024
+ort|Pullach,ort|Usedom,Undirected,1,ko_occ_jahr,2024
+ort|Pullach,ort|Wittenberg,Undirected,2,ko_occ_jahr,"2022,2024"
+ort|Pullach,ort|Windhoek,Undirected,1,ko_occ_jahr,2024
+ort|Pullach,ort|Weiskirchen,Undirected,1,ko_occ_jahr,2022
+ort|Pullach,ort|Tübingen,Undirected,1,ko_occ_jahr,2022
+ort|Heppenheim,ort|Online,Undirected,1,ko_occ_jahr,2025
+ort|Heppenheim,ort|Stuttgart,Undirected,1,ko_occ_jahr,2025
+ort|Heppenheim,"ort|Luxor, Kairo",Undirected,1,ko_occ_jahr,2025
+ort|Heppenheim,ort|Palermo,Undirected,1,ko_occ_jahr,2025
+ort|Heppenheim,ort|Würzburg,Undirected,1,ko_occ_jahr,2025
+ort|Heppenheim,ort|Worms,Undirected,1,ko_occ_jahr,2025
+ort|Heppenheim,ort|Rostock,Undirected,1,ko_occ_jahr,2025
+ort|Heppenheim,"ort|Marrakesch, Casablanca, Rabat",Undirected,1,ko_occ_jahr,2025
+ort|Heppenheim,ort|Lauterbach/Thüringen,Undirected,1,ko_occ_jahr,2025
+ort|Heppenheim,ort|New York,Undirected,1,ko_occ_jahr,2025
+ort|Heppenheim,ort|Pullach,Undirected,1,ko_occ_jahr,2025
+ort|Heppenheim,ort|Weimar,Undirected,1,ko_occ_jahr,2025
+ort|Heppenheim,ort|Koblenz,Undirected,1,ko_occ_jahr,2025
+ort|Heppenheim,ort|Wien,Undirected,1,ko_occ_jahr,2025
+ort|Heppenheim,ort|Sarajevo / Banja Luka,Undirected,1,ko_occ_jahr,2025
+ort|Heppenheim,ort|Taipeh,Undirected,1,ko_occ_jahr,2025
+ort|Weimar,ort|Würzburg,Undirected,2,ko_occ_jahr,"2024,2025"
+ort|Weimar,ort|Worms,Undirected,1,ko_occ_jahr,2025
+ort|Weimar,ort|Wien,Undirected,1,ko_occ_jahr,2025
+ort|Weimar,ort|Zürich,Undirected,1,ko_occ_jahr,2024
+ort|Weimar,ort|Wittenberg,Undirected,1,ko_occ_jahr,2024
+ort|Weimar,ort|Windhoek,Undirected,1,ko_occ_jahr,2024
+ort|Koblenz,ort|Online,Undirected,1,ko_occ_jahr,2025
+ort|Koblenz,ort|Stuttgart,Undirected,1,ko_occ_jahr,2025
+ort|Koblenz,"ort|Luxor, Kairo",Undirected,1,ko_occ_jahr,2025
+ort|Koblenz,ort|Palermo,Undirected,1,ko_occ_jahr,2025
+ort|Koblenz,ort|Würzburg,Undirected,1,ko_occ_jahr,2025
+ort|Koblenz,ort|Worms,Undirected,1,ko_occ_jahr,2025
+ort|Koblenz,ort|Rostock,Undirected,1,ko_occ_jahr,2025
+ort|Koblenz,"ort|Marrakesch, Casablanca, Rabat",Undirected,1,ko_occ_jahr,2025
+ort|Koblenz,ort|Lauterbach/Thüringen,Undirected,1,ko_occ_jahr,2025
+ort|Koblenz,ort|New York,Undirected,1,ko_occ_jahr,2025
+ort|Koblenz,ort|Pullach,Undirected,1,ko_occ_jahr,2025
+ort|Koblenz,ort|Weimar,Undirected,1,ko_occ_jahr,2025
+ort|Koblenz,ort|Wien,Undirected,1,ko_occ_jahr,2025
+ort|Koblenz,ort|Sarajevo / Banja Luka,Undirected,1,ko_occ_jahr,2025
+ort|Koblenz,ort|Taipeh,Undirected,1,ko_occ_jahr,2025
+ort|Wien,ort|Würzburg,Undirected,1,ko_occ_jahr,2025
+ort|Wien,ort|Worms,Undirected,1,ko_occ_jahr,2025
+ort|Berlin/Potsdam,ort|Heidelberg,Undirected,1,ko_occ_jahr,2025
+ort|Berlin/Potsdam,ort|Online,Undirected,1,ko_occ_jahr,2025
+ort|Berlin/Potsdam,ort|Hamburg,Undirected,1,ko_occ_jahr,2025
+ort|Berlin/Potsdam,ort|Brüssel,Undirected,1,ko_occ_jahr,2025
+ort|Berlin/Potsdam,ort|Stuttgart,Undirected,1,ko_occ_jahr,2025
+ort|Berlin/Potsdam,"ort|Luxor, Kairo",Undirected,1,ko_occ_jahr,2025
+ort|Berlin/Potsdam,ort|Palermo,Undirected,1,ko_occ_jahr,2025
+ort|Berlin/Potsdam,ort|Würzburg,Undirected,1,ko_occ_jahr,2025
+ort|Berlin/Potsdam,ort|Worms,Undirected,1,ko_occ_jahr,2025
+ort|Berlin/Potsdam,ort|Halle/Saale,Undirected,1,ko_occ_jahr,2025
+ort|Berlin/Potsdam,ort|Rostock,Undirected,1,ko_occ_jahr,2025
+ort|Berlin/Potsdam,"ort|Marrakesch, Casablanca, Rabat",Undirected,1,ko_occ_jahr,2025
+ort|Berlin/Potsdam,ort|Lauterbach/Thüringen,Undirected,1,ko_occ_jahr,2025
+ort|Berlin/Potsdam,ort|Braunschweig,Undirected,1,ko_occ_jahr,2025
+ort|Berlin/Potsdam,ort|New York,Undirected,1,ko_occ_jahr,2025
+ort|Berlin/Potsdam,ort|Pullach,Undirected,1,ko_occ_jahr,2025
+ort|Berlin/Potsdam,ort|Heppenheim,Undirected,1,ko_occ_jahr,2025
+ort|Berlin/Potsdam,ort|Weimar,Undirected,1,ko_occ_jahr,2025
+ort|Berlin/Potsdam,ort|Koblenz,Undirected,1,ko_occ_jahr,2025
+ort|Berlin/Potsdam,ort|Wien,Undirected,1,ko_occ_jahr,2025
+ort|Berlin/Potsdam,ort|Sarajevo / Banja Luka,Undirected,1,ko_occ_jahr,2025
+ort|Berlin/Potsdam,ort|Taipeh,Undirected,1,ko_occ_jahr,2025
+ort|Berlin/Potsdam,ort|Gambia,Undirected,1,ko_occ_jahr,2025
+ort|Sarajevo / Banja Luka,ort|Stuttgart,Undirected,1,ko_occ_jahr,2025
+ort|Sarajevo / Banja Luka,ort|Würzburg,Undirected,1,ko_occ_jahr,2025
+ort|Sarajevo / Banja Luka,ort|Worms,Undirected,1,ko_occ_jahr,2025
+ort|Sarajevo / Banja Luka,ort|Weimar,Undirected,1,ko_occ_jahr,2025
+ort|Sarajevo / Banja Luka,ort|Wien,Undirected,1,ko_occ_jahr,2025
+ort|Sarajevo / Banja Luka,ort|Taipeh,Undirected,1,ko_occ_jahr,2025
+ort|Taipeh,ort|Würzburg,Undirected,1,ko_occ_jahr,2025
+ort|Taipeh,ort|Worms,Undirected,1,ko_occ_jahr,2025
+ort|Taipeh,ort|Weimar,Undirected,1,ko_occ_jahr,2025
+ort|Taipeh,ort|Wien,Undirected,1,ko_occ_jahr,2025
+ort|Gambia,ort|Heidelberg,Undirected,1,ko_occ_jahr,2025
+ort|Gambia,ort|Online,Undirected,1,ko_occ_jahr,2025
+ort|Gambia,ort|Hamburg,Undirected,1,ko_occ_jahr,2025
+ort|Gambia,ort|Stuttgart,Undirected,1,ko_occ_jahr,2025
+ort|Gambia,"ort|Luxor, Kairo",Undirected,1,ko_occ_jahr,2025
+ort|Gambia,ort|Palermo,Undirected,1,ko_occ_jahr,2025
+ort|Gambia,ort|Würzburg,Undirected,1,ko_occ_jahr,2025
+ort|Gambia,ort|Worms,Undirected,1,ko_occ_jahr,2025
+ort|Gambia,ort|Halle/Saale,Undirected,1,ko_occ_jahr,2025
+ort|Gambia,ort|Rostock,Undirected,1,ko_occ_jahr,2025
+ort|Gambia,"ort|Marrakesch, Casablanca, Rabat",Undirected,1,ko_occ_jahr,2025
+ort|Gambia,ort|Lauterbach/Thüringen,Undirected,1,ko_occ_jahr,2025
+ort|Gambia,ort|New York,Undirected,1,ko_occ_jahr,2025
+ort|Gambia,ort|Pullach,Undirected,1,ko_occ_jahr,2025
+ort|Gambia,ort|Heppenheim,Undirected,1,ko_occ_jahr,2025
+ort|Gambia,ort|Weimar,Undirected,1,ko_occ_jahr,2025
+ort|Gambia,ort|Koblenz,Undirected,1,ko_occ_jahr,2025
+ort|Gambia,ort|Wien,Undirected,1,ko_occ_jahr,2025
+ort|Gambia,ort|Sarajevo / Banja Luka,Undirected,1,ko_occ_jahr,2025
+ort|Gambia,ort|Taipeh,Undirected,1,ko_occ_jahr,2025
+ort|Freiburg,ort|Heidelberg,Undirected,1,ko_occ_jahr,2023
+ort|Freiburg,ort|Online,Undirected,2,ko_occ_jahr,"2023,2024"
+ort|Freiburg,ort|Genf,Undirected,1,ko_occ_jahr,2024
+ort|Freiburg,ort|Stuttgart,Undirected,1,ko_occ_jahr,2023
+ort|Freiburg,ort|Palermo,Undirected,1,ko_occ_jahr,2024
+ort|Freiburg,ort|Würzburg,Undirected,2,ko_occ_jahr,"2023,2024"
+ort|Freiburg,ort|Pullach,Undirected,1,ko_occ_jahr,2024
+ort|Freiburg,ort|Weimar,Undirected,1,ko_occ_jahr,2024
+ort|Freiburg,ort|Rom,Undirected,1,ko_occ_jahr,2024
+ort|Freiburg,ort|Mannheim,Undirected,1,ko_occ_jahr,2024
+ort|Freiburg,ort|Jena,Undirected,1,ko_occ_jahr,2024
+ort|Freiburg,ort|Zürich,Undirected,1,ko_occ_jahr,2024
+ort|Freiburg,ort|Heiligenkreuz,Undirected,1,ko_occ_jahr,2024
+ort|Freiburg,ort|Usedom,Undirected,1,ko_occ_jahr,2024
+ort|Freiburg,ort|Wittenberg,Undirected,1,ko_occ_jahr,2024
+ort|Freiburg,ort|Windhoek,Undirected,1,ko_occ_jahr,2024
+ort|Freiburg,ort|Herrsching am Ammersee,Undirected,1,ko_occ_jahr,2024
+ort|Freiburg,"ort|Ludwigshafen, Gießen, Bochum/Dortmund",Undirected,1,ko_occ_jahr,2024
+ort|Freiburg,ort|Königstein im Taunus,Undirected,1,ko_occ_jahr,2024
+ort|Freiburg,ort|Lauterbach bei Frankfurt/M.,Undirected,1,ko_occ_jahr,2024
+ort|Freiburg,ort|Nairobi,Undirected,1,ko_occ_jahr,2024
+ort|Freiburg,ort|Tifilis,Undirected,1,ko_occ_jahr,2023
+ort|Freiburg,ort|Ulm,Undirected,1,ko_occ_jahr,2023
+ort|Freiburg,ort|Tel Aviv,Undirected,1,ko_occ_jahr,2023
+ort|Freiburg,ort|Unbekannt,Undirected,1,ko_occ_jahr,2023
+ort|Rom,ort|Würzburg,Undirected,1,ko_occ_jahr,2024
+ort|Rom,ort|Weimar,Undirected,1,ko_occ_jahr,2024
+ort|Rom,ort|Zürich,Undirected,1,ko_occ_jahr,2024
+ort|Rom,ort|Usedom,Undirected,1,ko_occ_jahr,2024
+ort|Rom,ort|Wittenberg,Undirected,1,ko_occ_jahr,2024
+ort|Rom,ort|Windhoek,Undirected,1,ko_occ_jahr,2024
+ort|Mannheim,ort|Online,Undirected,1,ko_occ_jahr,2024
+ort|Mannheim,ort|Palermo,Undirected,1,ko_occ_jahr,2024
+ort|Mannheim,ort|Würzburg,Undirected,1,ko_occ_jahr,2024
+ort|Mannheim,ort|Pullach,Undirected,1,ko_occ_jahr,2024
+ort|Mannheim,ort|Weimar,Undirected,1,ko_occ_jahr,2024
+ort|Mannheim,ort|Rom,Undirected,1,ko_occ_jahr,2024
+ort|Mannheim,ort|Zürich,Undirected,1,ko_occ_jahr,2024
+ort|Mannheim,ort|Usedom,Undirected,1,ko_occ_jahr,2024
+ort|Mannheim,ort|Wittenberg,Undirected,1,ko_occ_jahr,2024
+ort|Mannheim,ort|Windhoek,Undirected,1,ko_occ_jahr,2024
+ort|Mannheim,ort|Nairobi,Undirected,1,ko_occ_jahr,2024
+ort|Jena,ort|Online,Undirected,2,ko_occ_jahr,"2022,2024"
+ort|Jena,ort|Palermo,Undirected,1,ko_occ_jahr,2024
+ort|Jena,ort|Würzburg,Undirected,1,ko_occ_jahr,2024
+ort|Jena,ort|Pullach,Undirected,2,ko_occ_jahr,"2022,2024"
+ort|Jena,ort|Weimar,Undirected,1,ko_occ_jahr,2024
+ort|Jena,ort|Rom,Undirected,1,ko_occ_jahr,2024
+ort|Jena,ort|Mannheim,Undirected,1,ko_occ_jahr,2024
+ort|Jena,ort|Zürich,Undirected,1,ko_occ_jahr,2024
+ort|Jena,ort|Usedom,Undirected,1,ko_occ_jahr,2024
+ort|Jena,ort|Wittenberg,Undirected,2,ko_occ_jahr,"2022,2024"
+ort|Jena,ort|Windhoek,Undirected,1,ko_occ_jahr,2024
+ort|Jena,"ort|Ludwigshafen, Gießen, Bochum/Dortmund",Undirected,1,ko_occ_jahr,2024
+ort|Jena,ort|Königstein im Taunus,Undirected,1,ko_occ_jahr,2024
+ort|Jena,ort|Lauterbach bei Frankfurt/M.,Undirected,1,ko_occ_jahr,2024
+ort|Jena,ort|Nairobi,Undirected,1,ko_occ_jahr,2024
+ort|Jena,ort|Kiel,Undirected,1,ko_occ_jahr,2022
+ort|Jena,ort|Oberelsbach,Undirected,1,ko_occ_jahr,2022
+ort|Jena,ort|Weiskirchen,Undirected,1,ko_occ_jahr,2022
+ort|Jena,ort|Paris,Undirected,1,ko_occ_jahr,2022
+ort|Jena,ort|Tübingen,Undirected,1,ko_occ_jahr,2022
+ort|Jena,ort|Neumünster,Undirected,1,ko_occ_jahr,2022
+ort|Heiligenkreuz,ort|Online,Undirected,1,ko_occ_jahr,2024
+ort|Heiligenkreuz,ort|Palermo,Undirected,1,ko_occ_jahr,2024
+ort|Heiligenkreuz,ort|Würzburg,Undirected,1,ko_occ_jahr,2024
+ort|Heiligenkreuz,ort|Pullach,Undirected,1,ko_occ_jahr,2024
+ort|Heiligenkreuz,ort|Weimar,Undirected,1,ko_occ_jahr,2024
+ort|Heiligenkreuz,ort|Rom,Undirected,1,ko_occ_jahr,2024
+ort|Heiligenkreuz,ort|Mannheim,Undirected,1,ko_occ_jahr,2024
+ort|Heiligenkreuz,ort|Jena,Undirected,1,ko_occ_jahr,2024
+ort|Heiligenkreuz,ort|Zürich,Undirected,1,ko_occ_jahr,2024
+ort|Heiligenkreuz,ort|Usedom,Undirected,1,ko_occ_jahr,2024
+ort|Heiligenkreuz,ort|Wittenberg,Undirected,1,ko_occ_jahr,2024
+ort|Heiligenkreuz,ort|Windhoek,Undirected,1,ko_occ_jahr,2024
+ort|Heiligenkreuz,ort|Herrsching am Ammersee,Undirected,1,ko_occ_jahr,2024
+ort|Heiligenkreuz,"ort|Ludwigshafen, Gießen, Bochum/Dortmund",Undirected,1,ko_occ_jahr,2024
+ort|Heiligenkreuz,ort|Königstein im Taunus,Undirected,1,ko_occ_jahr,2024
+ort|Heiligenkreuz,ort|Lauterbach bei Frankfurt/M.,Undirected,1,ko_occ_jahr,2024
+ort|Heiligenkreuz,ort|Nairobi,Undirected,1,ko_occ_jahr,2024
+ort|Athen,ort|Berlin,Undirected,1,ko_occ_jahr,2024
+ort|Athen,ort|Online,Undirected,1,ko_occ_jahr,2024
+ort|Athen,ort|Brüssel,Undirected,1,ko_occ_jahr,2024
+ort|Athen,ort|Genf,Undirected,1,ko_occ_jahr,2024
+ort|Athen,ort|Palermo,Undirected,1,ko_occ_jahr,2024
+ort|Athen,ort|Würzburg,Undirected,1,ko_occ_jahr,2024
+ort|Athen,ort|Pullach,Undirected,1,ko_occ_jahr,2024
+ort|Athen,ort|Weimar,Undirected,1,ko_occ_jahr,2024
+ort|Athen,ort|Freiburg,Undirected,1,ko_occ_jahr,2024
+ort|Athen,ort|Rom,Undirected,1,ko_occ_jahr,2024
+ort|Athen,ort|Mannheim,Undirected,1,ko_occ_jahr,2024
+ort|Athen,ort|Jena,Undirected,1,ko_occ_jahr,2024
+ort|Athen,ort|Zürich,Undirected,1,ko_occ_jahr,2024
+ort|Athen,ort|Heiligenkreuz,Undirected,1,ko_occ_jahr,2024
+ort|Athen,ort|Basel,Undirected,1,ko_occ_jahr,2024
+ort|Athen,ort|Usedom,Undirected,1,ko_occ_jahr,2024
+ort|Athen,ort|Wittenberg,Undirected,1,ko_occ_jahr,2024
+ort|Athen,ort|Windhoek,Undirected,1,ko_occ_jahr,2024
+ort|Athen,ort|Herrsching am Ammersee,Undirected,1,ko_occ_jahr,2024
+ort|Athen,"ort|Ludwigshafen, Gießen, Bochum/Dortmund",Undirected,1,ko_occ_jahr,2024
+ort|Athen,ort|Königstein im Taunus,Undirected,1,ko_occ_jahr,2024
+ort|Athen,ort|Lauterbach bei Frankfurt/M.,Undirected,1,ko_occ_jahr,2024
+ort|Athen,ort|Braunlage,Undirected,1,ko_occ_jahr,2024
+ort|Athen,ort|Frankfurt/Main,Undirected,1,ko_occ_jahr,2024
+ort|Athen,ort|Nairobi,Undirected,1,ko_occ_jahr,2024
+ort|Basel,ort|Berlin,Undirected,1,ko_occ_jahr,2024
+ort|Basel,ort|Online,Undirected,1,ko_occ_jahr,2024
+ort|Basel,ort|Brüssel,Undirected,1,ko_occ_jahr,2024
+ort|Basel,ort|Genf,Undirected,1,ko_occ_jahr,2024
+ort|Basel,ort|Palermo,Undirected,1,ko_occ_jahr,2024
+ort|Basel,ort|Würzburg,Undirected,1,ko_occ_jahr,2024
+ort|Basel,ort|Pullach,Undirected,1,ko_occ_jahr,2024
+ort|Basel,ort|Weimar,Undirected,1,ko_occ_jahr,2024
+ort|Basel,ort|Freiburg,Undirected,1,ko_occ_jahr,2024
+ort|Basel,ort|Rom,Undirected,1,ko_occ_jahr,2024
+ort|Basel,ort|Mannheim,Undirected,1,ko_occ_jahr,2024
+ort|Basel,ort|Jena,Undirected,1,ko_occ_jahr,2024
+ort|Basel,ort|Zürich,Undirected,1,ko_occ_jahr,2024
+ort|Basel,ort|Heiligenkreuz,Undirected,1,ko_occ_jahr,2024
+ort|Basel,ort|Usedom,Undirected,1,ko_occ_jahr,2024
+ort|Basel,ort|Wittenberg,Undirected,1,ko_occ_jahr,2024
+ort|Basel,ort|Windhoek,Undirected,1,ko_occ_jahr,2024
+ort|Basel,ort|Herrsching am Ammersee,Undirected,1,ko_occ_jahr,2024
+ort|Basel,"ort|Ludwigshafen, Gießen, Bochum/Dortmund",Undirected,1,ko_occ_jahr,2024
+ort|Basel,ort|Königstein im Taunus,Undirected,1,ko_occ_jahr,2024
+ort|Basel,ort|Lauterbach bei Frankfurt/M.,Undirected,1,ko_occ_jahr,2024
+ort|Basel,ort|Braunlage,Undirected,1,ko_occ_jahr,2024
+ort|Basel,ort|Frankfurt/Main,Undirected,1,ko_occ_jahr,2024
+ort|Basel,ort|Nairobi,Undirected,1,ko_occ_jahr,2024
+ort|Usedom,ort|Würzburg,Undirected,1,ko_occ_jahr,2024
+ort|Usedom,ort|Weimar,Undirected,1,ko_occ_jahr,2024
+ort|Usedom,ort|Zürich,Undirected,1,ko_occ_jahr,2024
+ort|Usedom,ort|Wittenberg,Undirected,1,ko_occ_jahr,2024
+ort|Usedom,ort|Windhoek,Undirected,1,ko_occ_jahr,2024
+ort|Wittenberg,ort|Würzburg,Undirected,1,ko_occ_jahr,2024
+ort|Wittenberg,ort|Zürich,Undirected,1,ko_occ_jahr,2024
+ort|Windhoek,ort|Würzburg,Undirected,1,ko_occ_jahr,2024
+ort|Windhoek,ort|Zürich,Undirected,1,ko_occ_jahr,2024
+ort|Windhoek,ort|Wittenberg,Undirected,1,ko_occ_jahr,2024
+ort|Herrsching am Ammersee,ort|Online,Undirected,1,ko_occ_jahr,2024
+ort|Herrsching am Ammersee,ort|Palermo,Undirected,1,ko_occ_jahr,2024
+ort|Herrsching am Ammersee,ort|Würzburg,Undirected,1,ko_occ_jahr,2024
+ort|Herrsching am Ammersee,ort|Pullach,Undirected,1,ko_occ_jahr,2024
+ort|Herrsching am Ammersee,ort|Weimar,Undirected,1,ko_occ_jahr,2024
+ort|Herrsching am Ammersee,ort|Rom,Undirected,1,ko_occ_jahr,2024
+ort|Herrsching am Ammersee,ort|Mannheim,Undirected,1,ko_occ_jahr,2024
+ort|Herrsching am Ammersee,ort|Jena,Undirected,1,ko_occ_jahr,2024
+ort|Herrsching am Ammersee,ort|Zürich,Undirected,1,ko_occ_jahr,2024
+ort|Herrsching am Ammersee,ort|Usedom,Undirected,1,ko_occ_jahr,2024
+ort|Herrsching am Ammersee,ort|Wittenberg,Undirected,1,ko_occ_jahr,2024
+ort|Herrsching am Ammersee,ort|Windhoek,Undirected,1,ko_occ_jahr,2024
+ort|Herrsching am Ammersee,"ort|Ludwigshafen, Gießen, Bochum/Dortmund",Undirected,1,ko_occ_jahr,2024
+ort|Herrsching am Ammersee,ort|Königstein im Taunus,Undirected,1,ko_occ_jahr,2024
+ort|Herrsching am Ammersee,ort|Lauterbach bei Frankfurt/M.,Undirected,1,ko_occ_jahr,2024
+ort|Herrsching am Ammersee,ort|Nairobi,Undirected,1,ko_occ_jahr,2024
+ort|Aachen,ort|Berlin,Undirected,3,ko_occ_jahr,"2022,2023,2024"
+ort|Aachen,ort|Bonn,Undirected,1,ko_occ_jahr,2022
+ort|Aachen,ort|Heidelberg,Undirected,2,ko_occ_jahr,"2022,2023"
+ort|Aachen,ort|Online,Undirected,3,ko_occ_jahr,"2022,2023,2024"
+ort|Aachen,ort|Frankfurt am Main,Undirected,1,ko_occ_jahr,2022
+ort|Aachen,ort|Brüssel,Undirected,2,ko_occ_jahr,"2023,2024"
+ort|Aachen,ort|Genf,Undirected,1,ko_occ_jahr,2024
+ort|Aachen,ort|Stuttgart,Undirected,1,ko_occ_jahr,2023
+ort|Aachen,ort|Palermo,Undirected,1,ko_occ_jahr,2024
+ort|Aachen,ort|Würzburg,Undirected,2,ko_occ_jahr,"2023,2024"
+ort|Aachen,ort|Pullach,Undirected,2,ko_occ_jahr,"2022,2024"
+ort|Aachen,ort|Weimar,Undirected,1,ko_occ_jahr,2024
+ort|Aachen,ort|Freiburg,Undirected,2,ko_occ_jahr,"2023,2024"
+ort|Aachen,ort|Rom,Undirected,1,ko_occ_jahr,2024
+ort|Aachen,ort|Mannheim,Undirected,1,ko_occ_jahr,2024
+ort|Aachen,ort|Jena,Undirected,2,ko_occ_jahr,"2022,2024"
+ort|Aachen,ort|Zürich,Undirected,1,ko_occ_jahr,2024
+ort|Aachen,ort|Heiligenkreuz,Undirected,1,ko_occ_jahr,2024
+ort|Aachen,ort|Athen,Undirected,1,ko_occ_jahr,2024
+ort|Aachen,ort|Basel,Undirected,1,ko_occ_jahr,2024
+ort|Aachen,ort|Usedom,Undirected,1,ko_occ_jahr,2024
+ort|Aachen,ort|Wittenberg,Undirected,2,ko_occ_jahr,"2022,2024"
+ort|Aachen,ort|Windhoek,Undirected,1,ko_occ_jahr,2024
+ort|Aachen,ort|Herrsching am Ammersee,Undirected,1,ko_occ_jahr,2024
+ort|Aachen,"ort|Ludwigshafen, Gießen, Bochum/Dortmund",Undirected,1,ko_occ_jahr,2024
+ort|Aachen,ort|Königstein im Taunus,Undirected,1,ko_occ_jahr,2024
+ort|Aachen,ort|Lauterbach bei Frankfurt/M.,Undirected,1,ko_occ_jahr,2024
+ort|Aachen,ort|Braunlage,Undirected,1,ko_occ_jahr,2024
+ort|Aachen,ort|Frankfurt/Main,Undirected,1,ko_occ_jahr,2024
+ort|Aachen,ort|Nairobi,Undirected,1,ko_occ_jahr,2024
+ort|Aachen,ort|Dresden,Undirected,1,ko_occ_jahr,2023
+ort|Aachen,ort|Dresden/Freiberg,Undirected,1,ko_occ_jahr,2023
+ort|Aachen,ort|Althütte,Undirected,1,ko_occ_jahr,2023
+ort|Aachen,ort|Tifilis,Undirected,1,ko_occ_jahr,2023
+ort|Aachen,ort|Ulm,Undirected,1,ko_occ_jahr,2023
+ort|Aachen,ort|Tel Aviv,Undirected,1,ko_occ_jahr,2023
+ort|Aachen,ort|Unbekannt,Undirected,1,ko_occ_jahr,2023
+ort|Aachen,ort|Kiel,Undirected,1,ko_occ_jahr,2022
+ort|Aachen,ort|Oberelsbach,Undirected,1,ko_occ_jahr,2022
+ort|Aachen,ort|Bamberg,Undirected,1,ko_occ_jahr,2022
+ort|Aachen,ort|Halle (Saale),Undirected,1,ko_occ_jahr,2022
+ort|Aachen,ort|Frankfurt/M.,Undirected,1,ko_occ_jahr,2022
+ort|Aachen,ort|Weiskirchen,Undirected,1,ko_occ_jahr,2022
+ort|Aachen,ort|Paris,Undirected,1,ko_occ_jahr,2022
+ort|Aachen,ort|Homburg (Saar),Undirected,1,ko_occ_jahr,2022
+ort|Aachen,ort|Bautzen,Undirected,1,ko_occ_jahr,2022
+ort|Aachen,ort|Tübingen,Undirected,1,ko_occ_jahr,2022
+ort|Aachen,ort|Bayreuth,Undirected,1,ko_occ_jahr,2022
+ort|Aachen,ort|Neumünster,Undirected,1,ko_occ_jahr,2022
+"ort|Ludwigshafen, Gießen, Bochum/Dortmund",ort|Online,Undirected,1,ko_occ_jahr,2024
+"ort|Ludwigshafen, Gießen, Bochum/Dortmund",ort|Palermo,Undirected,1,ko_occ_jahr,2024
+"ort|Ludwigshafen, Gießen, Bochum/Dortmund",ort|Würzburg,Undirected,1,ko_occ_jahr,2024
+"ort|Ludwigshafen, Gießen, Bochum/Dortmund",ort|Pullach,Undirected,1,ko_occ_jahr,2024
+"ort|Ludwigshafen, Gießen, Bochum/Dortmund",ort|Weimar,Undirected,1,ko_occ_jahr,2024
+"ort|Ludwigshafen, Gießen, Bochum/Dortmund",ort|Rom,Undirected,1,ko_occ_jahr,2024
+"ort|Ludwigshafen, Gießen, Bochum/Dortmund",ort|Mannheim,Undirected,1,ko_occ_jahr,2024
+"ort|Ludwigshafen, Gießen, Bochum/Dortmund",ort|Zürich,Undirected,1,ko_occ_jahr,2024
+"ort|Ludwigshafen, Gießen, Bochum/Dortmund",ort|Usedom,Undirected,1,ko_occ_jahr,2024
+"ort|Ludwigshafen, Gießen, Bochum/Dortmund",ort|Wittenberg,Undirected,1,ko_occ_jahr,2024
+"ort|Ludwigshafen, Gießen, Bochum/Dortmund",ort|Windhoek,Undirected,1,ko_occ_jahr,2024
+"ort|Ludwigshafen, Gießen, Bochum/Dortmund",ort|Nairobi,Undirected,1,ko_occ_jahr,2024
+ort|Königstein im Taunus,ort|Online,Undirected,1,ko_occ_jahr,2024
+ort|Königstein im Taunus,ort|Palermo,Undirected,1,ko_occ_jahr,2024
+ort|Königstein im Taunus,ort|Würzburg,Undirected,1,ko_occ_jahr,2024
+ort|Königstein im Taunus,ort|Pullach,Undirected,1,ko_occ_jahr,2024
+ort|Königstein im Taunus,ort|Weimar,Undirected,1,ko_occ_jahr,2024
+ort|Königstein im Taunus,ort|Rom,Undirected,1,ko_occ_jahr,2024
+ort|Königstein im Taunus,ort|Mannheim,Undirected,1,ko_occ_jahr,2024
+ort|Königstein im Taunus,ort|Zürich,Undirected,1,ko_occ_jahr,2024
+ort|Königstein im Taunus,ort|Usedom,Undirected,1,ko_occ_jahr,2024
+ort|Königstein im Taunus,ort|Wittenberg,Undirected,1,ko_occ_jahr,2024
+ort|Königstein im Taunus,ort|Windhoek,Undirected,1,ko_occ_jahr,2024
+ort|Königstein im Taunus,"ort|Ludwigshafen, Gießen, Bochum/Dortmund",Undirected,1,ko_occ_jahr,2024
+ort|Königstein im Taunus,ort|Lauterbach bei Frankfurt/M.,Undirected,1,ko_occ_jahr,2024
+ort|Königstein im Taunus,ort|Nairobi,Undirected,1,ko_occ_jahr,2024
+ort|Lauterbach bei Frankfurt/M.,ort|Online,Undirected,1,ko_occ_jahr,2024
+ort|Lauterbach bei Frankfurt/M.,ort|Palermo,Undirected,1,ko_occ_jahr,2024
+ort|Lauterbach bei Frankfurt/M.,ort|Würzburg,Undirected,1,ko_occ_jahr,2024
+ort|Lauterbach bei Frankfurt/M.,ort|Pullach,Undirected,1,ko_occ_jahr,2024
+ort|Lauterbach bei Frankfurt/M.,ort|Weimar,Undirected,1,ko_occ_jahr,2024
+ort|Lauterbach bei Frankfurt/M.,ort|Rom,Undirected,1,ko_occ_jahr,2024
+ort|Lauterbach bei Frankfurt/M.,ort|Mannheim,Undirected,1,ko_occ_jahr,2024
+ort|Lauterbach bei Frankfurt/M.,ort|Zürich,Undirected,1,ko_occ_jahr,2024
+ort|Lauterbach bei Frankfurt/M.,ort|Usedom,Undirected,1,ko_occ_jahr,2024
+ort|Lauterbach bei Frankfurt/M.,ort|Wittenberg,Undirected,1,ko_occ_jahr,2024
+ort|Lauterbach bei Frankfurt/M.,ort|Windhoek,Undirected,1,ko_occ_jahr,2024
+ort|Lauterbach bei Frankfurt/M.,"ort|Ludwigshafen, Gießen, Bochum/Dortmund",Undirected,1,ko_occ_jahr,2024
+ort|Lauterbach bei Frankfurt/M.,ort|Nairobi,Undirected,1,ko_occ_jahr,2024
+ort|Braunlage,ort|Online,Undirected,1,ko_occ_jahr,2024
+ort|Braunlage,ort|Brüssel,Undirected,1,ko_occ_jahr,2024
+ort|Braunlage,ort|Genf,Undirected,1,ko_occ_jahr,2024
+ort|Braunlage,ort|Palermo,Undirected,1,ko_occ_jahr,2024
+ort|Braunlage,ort|Würzburg,Undirected,1,ko_occ_jahr,2024
+ort|Braunlage,ort|Pullach,Undirected,1,ko_occ_jahr,2024
+ort|Braunlage,ort|Weimar,Undirected,1,ko_occ_jahr,2024
+ort|Braunlage,ort|Freiburg,Undirected,1,ko_occ_jahr,2024
+ort|Braunlage,ort|Rom,Undirected,1,ko_occ_jahr,2024
+ort|Braunlage,ort|Mannheim,Undirected,1,ko_occ_jahr,2024
+ort|Braunlage,ort|Jena,Undirected,1,ko_occ_jahr,2024
+ort|Braunlage,ort|Zürich,Undirected,1,ko_occ_jahr,2024
+ort|Braunlage,ort|Heiligenkreuz,Undirected,1,ko_occ_jahr,2024
+ort|Braunlage,ort|Usedom,Undirected,1,ko_occ_jahr,2024
+ort|Braunlage,ort|Wittenberg,Undirected,1,ko_occ_jahr,2024
+ort|Braunlage,ort|Windhoek,Undirected,1,ko_occ_jahr,2024
+ort|Braunlage,ort|Herrsching am Ammersee,Undirected,1,ko_occ_jahr,2024
+ort|Braunlage,"ort|Ludwigshafen, Gießen, Bochum/Dortmund",Undirected,1,ko_occ_jahr,2024
+ort|Braunlage,ort|Königstein im Taunus,Undirected,1,ko_occ_jahr,2024
+ort|Braunlage,ort|Lauterbach bei Frankfurt/M.,Undirected,1,ko_occ_jahr,2024
+ort|Braunlage,ort|Frankfurt/Main,Undirected,1,ko_occ_jahr,2024
+ort|Braunlage,ort|Nairobi,Undirected,1,ko_occ_jahr,2024
+ort|Frankfurt/Main,ort|Online,Undirected,1,ko_occ_jahr,2024
+ort|Frankfurt/Main,ort|Genf,Undirected,1,ko_occ_jahr,2024
+ort|Frankfurt/Main,ort|Palermo,Undirected,1,ko_occ_jahr,2024
+ort|Frankfurt/Main,ort|Würzburg,Undirected,1,ko_occ_jahr,2024
+ort|Frankfurt/Main,ort|Pullach,Undirected,1,ko_occ_jahr,2024
+ort|Frankfurt/Main,ort|Weimar,Undirected,1,ko_occ_jahr,2024
+ort|Frankfurt/Main,ort|Freiburg,Undirected,1,ko_occ_jahr,2024
+ort|Frankfurt/Main,ort|Rom,Undirected,1,ko_occ_jahr,2024
+ort|Frankfurt/Main,ort|Mannheim,Undirected,1,ko_occ_jahr,2024
+ort|Frankfurt/Main,ort|Jena,Undirected,1,ko_occ_jahr,2024
+ort|Frankfurt/Main,ort|Zürich,Undirected,1,ko_occ_jahr,2024
+ort|Frankfurt/Main,ort|Heiligenkreuz,Undirected,1,ko_occ_jahr,2024
+ort|Frankfurt/Main,ort|Usedom,Undirected,1,ko_occ_jahr,2024
+ort|Frankfurt/Main,ort|Wittenberg,Undirected,1,ko_occ_jahr,2024
+ort|Frankfurt/Main,ort|Windhoek,Undirected,1,ko_occ_jahr,2024
+ort|Frankfurt/Main,ort|Herrsching am Ammersee,Undirected,1,ko_occ_jahr,2024
+ort|Frankfurt/Main,"ort|Ludwigshafen, Gießen, Bochum/Dortmund",Undirected,1,ko_occ_jahr,2024
+ort|Frankfurt/Main,ort|Königstein im Taunus,Undirected,1,ko_occ_jahr,2024
+ort|Frankfurt/Main,ort|Lauterbach bei Frankfurt/M.,Undirected,1,ko_occ_jahr,2024
+ort|Frankfurt/Main,ort|Nairobi,Undirected,1,ko_occ_jahr,2024
+ort|Nairobi,ort|Online,Undirected,1,ko_occ_jahr,2024
+ort|Nairobi,ort|Palermo,Undirected,1,ko_occ_jahr,2024
+ort|Nairobi,ort|Würzburg,Undirected,1,ko_occ_jahr,2024
+ort|Nairobi,ort|Pullach,Undirected,1,ko_occ_jahr,2024
+ort|Nairobi,ort|Weimar,Undirected,1,ko_occ_jahr,2024
+ort|Nairobi,ort|Rom,Undirected,1,ko_occ_jahr,2024
+ort|Nairobi,ort|Zürich,Undirected,1,ko_occ_jahr,2024
+ort|Nairobi,ort|Usedom,Undirected,1,ko_occ_jahr,2024
+ort|Nairobi,ort|Wittenberg,Undirected,1,ko_occ_jahr,2024
+ort|Nairobi,ort|Windhoek,Undirected,1,ko_occ_jahr,2024
+ort|Dresden,ort|Heidelberg,Undirected,1,ko_occ_jahr,2023
+ort|Dresden,ort|Online,Undirected,1,ko_occ_jahr,2023
+ort|Dresden,ort|Stuttgart,Undirected,1,ko_occ_jahr,2023
+ort|Dresden,ort|Würzburg,Undirected,1,ko_occ_jahr,2023
+ort|Dresden,ort|Freiburg,Undirected,1,ko_occ_jahr,2023
+ort|Dresden,ort|Dresden/Freiberg,Undirected,1,ko_occ_jahr,2023
+ort|Dresden,ort|Tifilis,Undirected,1,ko_occ_jahr,2023
+ort|Dresden,ort|Ulm,Undirected,1,ko_occ_jahr,2023
+ort|Dresden,ort|Tel Aviv,Undirected,1,ko_occ_jahr,2023
+ort|Dresden,ort|Unbekannt,Undirected,1,ko_occ_jahr,2023
+ort|Dresden/Freiberg,ort|Heidelberg,Undirected,1,ko_occ_jahr,2023
+ort|Dresden/Freiberg,ort|Online,Undirected,1,ko_occ_jahr,2023
+ort|Dresden/Freiberg,ort|Stuttgart,Undirected,1,ko_occ_jahr,2023
+ort|Dresden/Freiberg,ort|Würzburg,Undirected,1,ko_occ_jahr,2023
+ort|Dresden/Freiberg,ort|Freiburg,Undirected,1,ko_occ_jahr,2023
+ort|Dresden/Freiberg,ort|Tifilis,Undirected,1,ko_occ_jahr,2023
+ort|Dresden/Freiberg,ort|Ulm,Undirected,1,ko_occ_jahr,2023
+ort|Dresden/Freiberg,ort|Tel Aviv,Undirected,1,ko_occ_jahr,2023
+ort|Dresden/Freiberg,ort|Unbekannt,Undirected,1,ko_occ_jahr,2023
+ort|Althütte,ort|Berlin,Undirected,1,ko_occ_jahr,2023
+ort|Althütte,ort|Heidelberg,Undirected,1,ko_occ_jahr,2023
+ort|Althütte,ort|Online,Undirected,1,ko_occ_jahr,2023
+ort|Althütte,ort|Brüssel,Undirected,1,ko_occ_jahr,2023
+ort|Althütte,ort|Stuttgart,Undirected,1,ko_occ_jahr,2023
+ort|Althütte,ort|Würzburg,Undirected,1,ko_occ_jahr,2023
+ort|Althütte,ort|Freiburg,Undirected,1,ko_occ_jahr,2023
+ort|Althütte,ort|Dresden,Undirected,1,ko_occ_jahr,2023
+ort|Althütte,ort|Dresden/Freiberg,Undirected,1,ko_occ_jahr,2023
+ort|Althütte,ort|Tifilis,Undirected,1,ko_occ_jahr,2023
+ort|Althütte,ort|Ulm,Undirected,1,ko_occ_jahr,2023
+ort|Althütte,ort|Tel Aviv,Undirected,1,ko_occ_jahr,2023
+ort|Althütte,ort|Unbekannt,Undirected,1,ko_occ_jahr,2023
+ort|Tifilis,ort|Würzburg,Undirected,1,ko_occ_jahr,2023
+ort|Tifilis,ort|Ulm,Undirected,1,ko_occ_jahr,2023
+ort|Tifilis,ort|Unbekannt,Undirected,1,ko_occ_jahr,2023
+ort|Ulm,ort|Würzburg,Undirected,1,ko_occ_jahr,2023
+ort|Ulm,ort|Unbekannt,Undirected,1,ko_occ_jahr,2023
+ort|Tel Aviv,ort|Würzburg,Undirected,1,ko_occ_jahr,2023
+ort|Tel Aviv,ort|Tifilis,Undirected,1,ko_occ_jahr,2023
+ort|Tel Aviv,ort|Ulm,Undirected,1,ko_occ_jahr,2023
+ort|Tel Aviv,ort|Unbekannt,Undirected,1,ko_occ_jahr,2023
+ort|Unbekannt,ort|Würzburg,Undirected,1,ko_occ_jahr,2023
+ort|Kiel,ort|Online,Undirected,1,ko_occ_jahr,2022
+ort|Kiel,ort|Pullach,Undirected,1,ko_occ_jahr,2022
+ort|Kiel,ort|Wittenberg,Undirected,1,ko_occ_jahr,2022
+ort|Kiel,ort|Oberelsbach,Undirected,1,ko_occ_jahr,2022
+ort|Kiel,ort|Weiskirchen,Undirected,1,ko_occ_jahr,2022
+ort|Kiel,ort|Paris,Undirected,1,ko_occ_jahr,2022
+ort|Kiel,ort|Tübingen,Undirected,1,ko_occ_jahr,2022
+ort|Kiel,ort|Neumünster,Undirected,1,ko_occ_jahr,2022
+ort|Oberelsbach,ort|Online,Undirected,1,ko_occ_jahr,2022
+ort|Oberelsbach,ort|Pullach,Undirected,1,ko_occ_jahr,2022
+ort|Oberelsbach,ort|Wittenberg,Undirected,1,ko_occ_jahr,2022
+ort|Oberelsbach,ort|Weiskirchen,Undirected,1,ko_occ_jahr,2022
+ort|Oberelsbach,ort|Paris,Undirected,1,ko_occ_jahr,2022
+ort|Oberelsbach,ort|Tübingen,Undirected,1,ko_occ_jahr,2022
+ort|Bamberg,ort|Berlin,Undirected,1,ko_occ_jahr,2022
+ort|Bamberg,ort|Bonn,Undirected,1,ko_occ_jahr,2022
+ort|Bamberg,ort|Heidelberg,Undirected,1,ko_occ_jahr,2022
+ort|Bamberg,ort|Online,Undirected,1,ko_occ_jahr,2022
+ort|Bamberg,ort|Frankfurt am Main,Undirected,1,ko_occ_jahr,2022
+ort|Bamberg,ort|Pullach,Undirected,1,ko_occ_jahr,2022
+ort|Bamberg,ort|Jena,Undirected,1,ko_occ_jahr,2022
+ort|Bamberg,ort|Wittenberg,Undirected,1,ko_occ_jahr,2022
+ort|Bamberg,ort|Kiel,Undirected,1,ko_occ_jahr,2022
+ort|Bamberg,ort|Oberelsbach,Undirected,1,ko_occ_jahr,2022
+ort|Bamberg,ort|Halle (Saale),Undirected,1,ko_occ_jahr,2022
+ort|Bamberg,ort|Frankfurt/M.,Undirected,1,ko_occ_jahr,2022
+ort|Bamberg,ort|Weiskirchen,Undirected,1,ko_occ_jahr,2022
+ort|Bamberg,ort|Paris,Undirected,1,ko_occ_jahr,2022
+ort|Bamberg,ort|Homburg (Saar),Undirected,1,ko_occ_jahr,2022
+ort|Bamberg,ort|Bautzen,Undirected,1,ko_occ_jahr,2022
+ort|Bamberg,ort|Tübingen,Undirected,1,ko_occ_jahr,2022
+ort|Bamberg,ort|Bayreuth,Undirected,1,ko_occ_jahr,2022
+ort|Bamberg,ort|Neumünster,Undirected,1,ko_occ_jahr,2022
+ort|Halle (Saale),ort|Heidelberg,Undirected,1,ko_occ_jahr,2022
+ort|Halle (Saale),ort|Online,Undirected,1,ko_occ_jahr,2022
+ort|Halle (Saale),ort|Pullach,Undirected,1,ko_occ_jahr,2022
+ort|Halle (Saale),ort|Jena,Undirected,1,ko_occ_jahr,2022
+ort|Halle (Saale),ort|Wittenberg,Undirected,1,ko_occ_jahr,2022
+ort|Halle (Saale),ort|Kiel,Undirected,1,ko_occ_jahr,2022
+ort|Halle (Saale),ort|Oberelsbach,Undirected,1,ko_occ_jahr,2022
+ort|Halle (Saale),ort|Weiskirchen,Undirected,1,ko_occ_jahr,2022
+ort|Halle (Saale),ort|Paris,Undirected,1,ko_occ_jahr,2022
+ort|Halle (Saale),ort|Homburg (Saar),Undirected,1,ko_occ_jahr,2022
+ort|Halle (Saale),ort|Tübingen,Undirected,1,ko_occ_jahr,2022
+ort|Halle (Saale),ort|Neumünster,Undirected,1,ko_occ_jahr,2022
+ort|Frankfurt/M.,ort|Heidelberg,Undirected,1,ko_occ_jahr,2022
+ort|Frankfurt/M.,ort|Online,Undirected,1,ko_occ_jahr,2022
+ort|Frankfurt/M.,ort|Pullach,Undirected,1,ko_occ_jahr,2022
+ort|Frankfurt/M.,ort|Jena,Undirected,1,ko_occ_jahr,2022
+ort|Frankfurt/M.,ort|Wittenberg,Undirected,1,ko_occ_jahr,2022
+ort|Frankfurt/M.,ort|Kiel,Undirected,1,ko_occ_jahr,2022
+ort|Frankfurt/M.,ort|Oberelsbach,Undirected,1,ko_occ_jahr,2022
+ort|Frankfurt/M.,ort|Halle (Saale),Undirected,1,ko_occ_jahr,2022
+ort|Frankfurt/M.,ort|Weiskirchen,Undirected,1,ko_occ_jahr,2022
+ort|Frankfurt/M.,ort|Paris,Undirected,1,ko_occ_jahr,2022
+ort|Frankfurt/M.,ort|Homburg (Saar),Undirected,1,ko_occ_jahr,2022
+ort|Frankfurt/M.,ort|Tübingen,Undirected,1,ko_occ_jahr,2022
+ort|Frankfurt/M.,ort|Neumünster,Undirected,1,ko_occ_jahr,2022
+ort|Weiskirchen,ort|Wittenberg,Undirected,1,ko_occ_jahr,2022
+ort|Paris,ort|Pullach,Undirected,1,ko_occ_jahr,2022
+ort|Paris,ort|Wittenberg,Undirected,1,ko_occ_jahr,2022
+ort|Paris,ort|Weiskirchen,Undirected,1,ko_occ_jahr,2022
+ort|Paris,ort|Tübingen,Undirected,1,ko_occ_jahr,2022
+ort|Homburg (Saar),ort|Online,Undirected,1,ko_occ_jahr,2022
+ort|Homburg (Saar),ort|Pullach,Undirected,1,ko_occ_jahr,2022
+ort|Homburg (Saar),ort|Jena,Undirected,1,ko_occ_jahr,2022
+ort|Homburg (Saar),ort|Wittenberg,Undirected,1,ko_occ_jahr,2022
+ort|Homburg (Saar),ort|Kiel,Undirected,1,ko_occ_jahr,2022
+ort|Homburg (Saar),ort|Oberelsbach,Undirected,1,ko_occ_jahr,2022
+ort|Homburg (Saar),ort|Weiskirchen,Undirected,1,ko_occ_jahr,2022
+ort|Homburg (Saar),ort|Paris,Undirected,1,ko_occ_jahr,2022
+ort|Homburg (Saar),ort|Tübingen,Undirected,1,ko_occ_jahr,2022
+ort|Homburg (Saar),ort|Neumünster,Undirected,1,ko_occ_jahr,2022
+ort|Bautzen,ort|Berlin,Undirected,1,ko_occ_jahr,2022
+ort|Bautzen,ort|Bonn,Undirected,1,ko_occ_jahr,2022
+ort|Bautzen,ort|Heidelberg,Undirected,1,ko_occ_jahr,2022
+ort|Bautzen,ort|Online,Undirected,1,ko_occ_jahr,2022
+ort|Bautzen,ort|Frankfurt am Main,Undirected,1,ko_occ_jahr,2022
+ort|Bautzen,ort|Pullach,Undirected,1,ko_occ_jahr,2022
+ort|Bautzen,ort|Jena,Undirected,1,ko_occ_jahr,2022
+ort|Bautzen,ort|Wittenberg,Undirected,1,ko_occ_jahr,2022
+ort|Bautzen,ort|Kiel,Undirected,1,ko_occ_jahr,2022
+ort|Bautzen,ort|Oberelsbach,Undirected,1,ko_occ_jahr,2022
+ort|Bautzen,ort|Halle (Saale),Undirected,1,ko_occ_jahr,2022
+ort|Bautzen,ort|Frankfurt/M.,Undirected,1,ko_occ_jahr,2022
+ort|Bautzen,ort|Weiskirchen,Undirected,1,ko_occ_jahr,2022
+ort|Bautzen,ort|Paris,Undirected,1,ko_occ_jahr,2022
+ort|Bautzen,ort|Homburg (Saar),Undirected,1,ko_occ_jahr,2022
+ort|Bautzen,ort|Tübingen,Undirected,1,ko_occ_jahr,2022
+ort|Bautzen,ort|Bayreuth,Undirected,1,ko_occ_jahr,2022
+ort|Bautzen,ort|Neumünster,Undirected,1,ko_occ_jahr,2022
+ort|Tübingen,ort|Wittenberg,Undirected,1,ko_occ_jahr,2022
+ort|Tübingen,ort|Weiskirchen,Undirected,1,ko_occ_jahr,2022
+ort|Bayreuth,ort|Berlin,Undirected,1,ko_occ_jahr,2022
+ort|Bayreuth,ort|Bonn,Undirected,1,ko_occ_jahr,2022
+ort|Bayreuth,ort|Heidelberg,Undirected,1,ko_occ_jahr,2022
+ort|Bayreuth,ort|Online,Undirected,1,ko_occ_jahr,2022
+ort|Bayreuth,ort|Frankfurt am Main,Undirected,1,ko_occ_jahr,2022
+ort|Bayreuth,ort|Pullach,Undirected,1,ko_occ_jahr,2022
+ort|Bayreuth,ort|Jena,Undirected,1,ko_occ_jahr,2022
+ort|Bayreuth,ort|Wittenberg,Undirected,1,ko_occ_jahr,2022
+ort|Bayreuth,ort|Kiel,Undirected,1,ko_occ_jahr,2022
+ort|Bayreuth,ort|Oberelsbach,Undirected,1,ko_occ_jahr,2022
+ort|Bayreuth,ort|Halle (Saale),Undirected,1,ko_occ_jahr,2022
+ort|Bayreuth,ort|Frankfurt/M.,Undirected,1,ko_occ_jahr,2022
+ort|Bayreuth,ort|Weiskirchen,Undirected,1,ko_occ_jahr,2022
+ort|Bayreuth,ort|Paris,Undirected,1,ko_occ_jahr,2022
+ort|Bayreuth,ort|Homburg (Saar),Undirected,1,ko_occ_jahr,2022
+ort|Bayreuth,ort|Tübingen,Undirected,1,ko_occ_jahr,2022
+ort|Bayreuth,ort|Neumünster,Undirected,1,ko_occ_jahr,2022
+ort|Neumünster,ort|Online,Undirected,1,ko_occ_jahr,2022
+ort|Neumünster,ort|Pullach,Undirected,1,ko_occ_jahr,2022
+ort|Neumünster,ort|Wittenberg,Undirected,1,ko_occ_jahr,2022
+ort|Neumünster,ort|Oberelsbach,Undirected,1,ko_occ_jahr,2022
+ort|Neumünster,ort|Weiskirchen,Undirected,1,ko_occ_jahr,2022
+ort|Neumünster,ort|Paris,Undirected,1,ko_occ_jahr,2022
+ort|Neumünster,ort|Tübingen,Undirected,1,ko_occ_jahr,2022

@@ -1,0 +1,180 @@
+﻿Source,Target,Type,Weight,share_pct
+werk|Avicenna-Studienwerk,buzzword|KI / Künstl. Intelligenz,Directed,2,0.9
+werk|Avicenna-Studienwerk,buzzword|Klima,Directed,9,4.1
+werk|Avicenna-Studienwerk,buzzword|Krieg / Konflikt,Directed,12,5.5
+werk|Avicenna-Studienwerk,buzzword|Demokratie,Directed,17,7.8
+werk|Avicenna-Studienwerk,buzzword|Europa,Directed,15,6.8
+werk|Avicenna-Studienwerk,buzzword|Energie,Directed,3,1.4
+werk|Avicenna-Studienwerk,buzzword|Migration / Flucht,Directed,80,36.5
+werk|Avicenna-Studienwerk,buzzword|Gender / Feminismus,Directed,26,11.9
+werk|Avicenna-Studienwerk,buzzword|Digitalisierung,Directed,20,9.1
+werk|Avicenna-Studienwerk,buzzword|Nachhaltigkeit / Umwelt,Directed,13,5.9
+werk|Avicenna-Studienwerk,buzzword|Leistung / Meritokratie,Directed,6,2.7
+werk|Avicenna-Studienwerk,buzzword|Verantwortung / Ethik,Directed,17,7.8
+werk|Avicenna-Studienwerk,buzzword|China,Directed,2,0.9
+werk|Avicenna-Studienwerk,buzzword|Wirtschaft,Directed,11,5.0
+werk|Avicenna-Studienwerk,buzzword|Religion / Glaube,Directed,101,46.1
+werk|Avicenna-Studienwerk,buzzword|Bildung / Universität,Directed,80,36.5
+werk|Avicenna-Studienwerk,buzzword|Gesundheit / Medizin,Directed,22,10.0
+werk|Avicenna-Studienwerk,buzzword|Kultur / Kunst,Directed,70,32.0
+werk|Avicenna-Studienwerk,buzzword|Recht / Justiz,Directed,7,3.2
+werk|Avicenna-Studienwerk,buzzword|Arbeit / Arbeitswelt,Directed,90,41.1
+werk|Cusanuswerk,buzzword|Europa,Directed,2,100.0
+werk|Cusanuswerk,buzzword|Migration / Flucht,Directed,1,50.0
+werk|Cusanuswerk,buzzword|Gender / Feminismus,Directed,1,50.0
+werk|Cusanuswerk,buzzword|Digitalisierung,Directed,2,100.0
+werk|Cusanuswerk,buzzword|Verantwortung / Ethik,Directed,1,50.0
+werk|Cusanuswerk,buzzword|Religion / Glaube,Directed,1,50.0
+werk|Cusanuswerk,buzzword|Bildung / Universität,Directed,2,100.0
+werk|Cusanuswerk,buzzword|Gesundheit / Medizin,Directed,1,50.0
+werk|Cusanuswerk,buzzword|Kultur / Kunst,Directed,2,100.0
+werk|Cusanuswerk,buzzword|Arbeit / Arbeitswelt,Directed,2,100.0
+werk|Ernst-Ludwig-Ehrlich-Studienwerk (ELES),buzzword|Demokratie,Directed,6,75.0
+werk|Ernst-Ludwig-Ehrlich-Studienwerk (ELES),buzzword|Wirtschaft,Directed,1,12.5
+werk|Ernst-Ludwig-Ehrlich-Studienwerk (ELES),buzzword|Bildung / Universität,Directed,1,12.5
+werk|Ernst-Ludwig-Ehrlich-Studienwerk (ELES),buzzword|Kultur / Kunst,Directed,8,100.0
+werk|Evangelisches Studienwerk Villigst,buzzword|KI / Künstl. Intelligenz,Directed,7,3.4
+werk|Evangelisches Studienwerk Villigst,buzzword|Klima,Directed,25,12.3
+werk|Evangelisches Studienwerk Villigst,buzzword|Krieg / Konflikt,Directed,19,9.4
+werk|Evangelisches Studienwerk Villigst,buzzword|Demokratie,Directed,39,19.2
+werk|Evangelisches Studienwerk Villigst,buzzword|Europa,Directed,14,6.9
+werk|Evangelisches Studienwerk Villigst,buzzword|Energie,Directed,3,1.5
+werk|Evangelisches Studienwerk Villigst,buzzword|Migration / Flucht,Directed,17,8.4
+werk|Evangelisches Studienwerk Villigst,buzzword|Gender / Feminismus,Directed,31,15.3
+werk|Evangelisches Studienwerk Villigst,buzzword|Digitalisierung,Directed,46,22.7
+werk|Evangelisches Studienwerk Villigst,buzzword|Nachhaltigkeit / Umwelt,Directed,13,6.4
+werk|Evangelisches Studienwerk Villigst,buzzword|Leistung / Meritokratie,Directed,4,2.0
+werk|Evangelisches Studienwerk Villigst,buzzword|Verantwortung / Ethik,Directed,21,10.3
+werk|Evangelisches Studienwerk Villigst,buzzword|China,Directed,1,0.5
+werk|Evangelisches Studienwerk Villigst,buzzword|Wirtschaft,Directed,23,11.3
+werk|Evangelisches Studienwerk Villigst,buzzword|Religion / Glaube,Directed,36,17.7
+werk|Evangelisches Studienwerk Villigst,buzzword|Bildung / Universität,Directed,61,30.0
+werk|Evangelisches Studienwerk Villigst,buzzword|Gesundheit / Medizin,Directed,21,10.3
+werk|Evangelisches Studienwerk Villigst,buzzword|Kultur / Kunst,Directed,47,23.2
+werk|Evangelisches Studienwerk Villigst,buzzword|Recht / Justiz,Directed,5,2.5
+werk|Evangelisches Studienwerk Villigst,buzzword|Arbeit / Arbeitswelt,Directed,129,63.5
+werk|Friedrich-Ebert-Stiftung,buzzword|KI / Künstl. Intelligenz,Directed,13,5.2
+werk|Friedrich-Ebert-Stiftung,buzzword|Klima,Directed,24,9.6
+werk|Friedrich-Ebert-Stiftung,buzzword|Krieg / Konflikt,Directed,45,18.1
+werk|Friedrich-Ebert-Stiftung,buzzword|Demokratie,Directed,85,34.1
+werk|Friedrich-Ebert-Stiftung,buzzword|Europa,Directed,34,13.7
+werk|Friedrich-Ebert-Stiftung,buzzword|Energie,Directed,9,3.6
+werk|Friedrich-Ebert-Stiftung,buzzword|Migration / Flucht,Directed,49,19.7
+werk|Friedrich-Ebert-Stiftung,buzzword|Gender / Feminismus,Directed,33,13.3
+werk|Friedrich-Ebert-Stiftung,buzzword|Digitalisierung,Directed,50,20.1
+werk|Friedrich-Ebert-Stiftung,buzzword|Nachhaltigkeit / Umwelt,Directed,17,6.8
+werk|Friedrich-Ebert-Stiftung,buzzword|Leistung / Meritokratie,Directed,8,3.2
+werk|Friedrich-Ebert-Stiftung,buzzword|Verantwortung / Ethik,Directed,21,8.4
+werk|Friedrich-Ebert-Stiftung,buzzword|China,Directed,3,1.2
+werk|Friedrich-Ebert-Stiftung,buzzword|Wirtschaft,Directed,31,12.4
+werk|Friedrich-Ebert-Stiftung,buzzword|Religion / Glaube,Directed,9,3.6
+werk|Friedrich-Ebert-Stiftung,buzzword|Bildung / Universität,Directed,101,40.6
+werk|Friedrich-Ebert-Stiftung,buzzword|Gesundheit / Medizin,Directed,17,6.8
+werk|Friedrich-Ebert-Stiftung,buzzword|Kultur / Kunst,Directed,67,26.9
+werk|Friedrich-Ebert-Stiftung,buzzword|Recht / Justiz,Directed,13,5.2
+werk|Friedrich-Ebert-Stiftung,buzzword|Arbeit / Arbeitswelt,Directed,109,43.8
+werk|Friedrich-Naumann-Stiftung,buzzword|KI / Künstl. Intelligenz,Directed,59,2.3
+werk|Friedrich-Naumann-Stiftung,buzzword|Klima,Directed,152,6.0
+werk|Friedrich-Naumann-Stiftung,buzzword|Krieg / Konflikt,Directed,607,23.8
+werk|Friedrich-Naumann-Stiftung,buzzword|Demokratie,Directed,559,22.0
+werk|Friedrich-Naumann-Stiftung,buzzword|Europa,Directed,525,20.6
+werk|Friedrich-Naumann-Stiftung,buzzword|Energie,Directed,183,7.2
+werk|Friedrich-Naumann-Stiftung,buzzword|Migration / Flucht,Directed,291,11.4
+werk|Friedrich-Naumann-Stiftung,buzzword|Gender / Feminismus,Directed,235,9.2
+werk|Friedrich-Naumann-Stiftung,buzzword|Digitalisierung,Directed,256,10.1
+werk|Friedrich-Naumann-Stiftung,buzzword|Nachhaltigkeit / Umwelt,Directed,116,4.6
+werk|Friedrich-Naumann-Stiftung,buzzword|Leistung / Meritokratie,Directed,87,3.4
+werk|Friedrich-Naumann-Stiftung,buzzword|Verantwortung / Ethik,Directed,163,6.4
+werk|Friedrich-Naumann-Stiftung,buzzword|China,Directed,106,4.2
+werk|Friedrich-Naumann-Stiftung,buzzword|Wirtschaft,Directed,580,22.8
+werk|Friedrich-Naumann-Stiftung,buzzword|Religion / Glaube,Directed,159,6.2
+werk|Friedrich-Naumann-Stiftung,buzzword|Bildung / Universität,Directed,539,21.2
+werk|Friedrich-Naumann-Stiftung,buzzword|Gesundheit / Medizin,Directed,197,7.7
+werk|Friedrich-Naumann-Stiftung,buzzword|Kultur / Kunst,Directed,447,17.6
+werk|Friedrich-Naumann-Stiftung,buzzword|Recht / Justiz,Directed,239,9.4
+werk|Friedrich-Naumann-Stiftung,buzzword|Arbeit / Arbeitswelt,Directed,830,32.6
+werk|Hanns-Seidel-Stiftung,buzzword|KI / Künstl. Intelligenz,Directed,1,10.0
+werk|Hanns-Seidel-Stiftung,buzzword|Klima,Directed,1,10.0
+werk|Hanns-Seidel-Stiftung,buzzword|Energie,Directed,1,10.0
+werk|Hanns-Seidel-Stiftung,buzzword|Migration / Flucht,Directed,1,10.0
+werk|Hanns-Seidel-Stiftung,buzzword|Digitalisierung,Directed,2,20.0
+werk|Hanns-Seidel-Stiftung,buzzword|Nachhaltigkeit / Umwelt,Directed,1,10.0
+werk|Hanns-Seidel-Stiftung,buzzword|Gesundheit / Medizin,Directed,2,20.0
+werk|Hanns-Seidel-Stiftung,buzzword|Kultur / Kunst,Directed,1,10.0
+werk|Hanns-Seidel-Stiftung,buzzword|Arbeit / Arbeitswelt,Directed,1,10.0
+werk|Hans-Böckler-Stiftung,buzzword|KI / Künstl. Intelligenz,Directed,1,11.1
+werk|Hans-Böckler-Stiftung,buzzword|Klima,Directed,2,22.2
+werk|Hans-Böckler-Stiftung,buzzword|Krieg / Konflikt,Directed,1,11.1
+werk|Hans-Böckler-Stiftung,buzzword|Demokratie,Directed,2,22.2
+werk|Hans-Böckler-Stiftung,buzzword|Europa,Directed,4,44.4
+werk|Hans-Böckler-Stiftung,buzzword|Energie,Directed,1,11.1
+werk|Hans-Böckler-Stiftung,buzzword|Gender / Feminismus,Directed,2,22.2
+werk|Hans-Böckler-Stiftung,buzzword|Digitalisierung,Directed,1,11.1
+werk|Hans-Böckler-Stiftung,buzzword|Nachhaltigkeit / Umwelt,Directed,1,11.1
+werk|Hans-Böckler-Stiftung,buzzword|Leistung / Meritokratie,Directed,1,11.1
+werk|Hans-Böckler-Stiftung,buzzword|Wirtschaft,Directed,2,22.2
+werk|Hans-Böckler-Stiftung,buzzword|Bildung / Universität,Directed,3,33.3
+werk|Hans-Böckler-Stiftung,buzzword|Gesundheit / Medizin,Directed,3,33.3
+werk|Hans-Böckler-Stiftung,buzzword|Kultur / Kunst,Directed,2,22.2
+werk|Hans-Böckler-Stiftung,buzzword|Recht / Justiz,Directed,1,11.1
+werk|Hans-Böckler-Stiftung,buzzword|Arbeit / Arbeitswelt,Directed,6,66.7
+werk|Heinrich-Böll-Stiftung,buzzword|KI / Künstl. Intelligenz,Directed,7,0.6
+werk|Heinrich-Böll-Stiftung,buzzword|Klima,Directed,79,7.0
+werk|Heinrich-Böll-Stiftung,buzzword|Krieg / Konflikt,Directed,82,7.2
+werk|Heinrich-Böll-Stiftung,buzzword|Demokratie,Directed,101,8.9
+werk|Heinrich-Böll-Stiftung,buzzword|Europa,Directed,84,7.4
+werk|Heinrich-Böll-Stiftung,buzzword|Energie,Directed,37,3.3
+werk|Heinrich-Böll-Stiftung,buzzword|Migration / Flucht,Directed,74,6.5
+werk|Heinrich-Böll-Stiftung,buzzword|Gender / Feminismus,Directed,178,15.7
+werk|Heinrich-Böll-Stiftung,buzzword|Digitalisierung,Directed,34,3.0
+werk|Heinrich-Böll-Stiftung,buzzword|Nachhaltigkeit / Umwelt,Directed,65,5.7
+werk|Heinrich-Böll-Stiftung,buzzword|Leistung / Meritokratie,Directed,5,0.4
+werk|Heinrich-Böll-Stiftung,buzzword|Verantwortung / Ethik,Directed,13,1.1
+werk|Heinrich-Böll-Stiftung,buzzword|China,Directed,4,0.4
+werk|Heinrich-Böll-Stiftung,buzzword|Wirtschaft,Directed,74,6.5
+werk|Heinrich-Böll-Stiftung,buzzword|Religion / Glaube,Directed,11,1.0
+werk|Heinrich-Böll-Stiftung,buzzword|Bildung / Universität,Directed,91,8.0
+werk|Heinrich-Böll-Stiftung,buzzword|Gesundheit / Medizin,Directed,16,1.4
+werk|Heinrich-Böll-Stiftung,buzzword|Kultur / Kunst,Directed,106,9.4
+werk|Heinrich-Böll-Stiftung,buzzword|Recht / Justiz,Directed,19,1.7
+werk|Heinrich-Böll-Stiftung,buzzword|Arbeit / Arbeitswelt,Directed,123,10.9
+werk|Rosa-Luxemburg-Stiftung,buzzword|KI / Künstl. Intelligenz,Directed,8,1.0
+werk|Rosa-Luxemburg-Stiftung,buzzword|Klima,Directed,53,6.6
+werk|Rosa-Luxemburg-Stiftung,buzzword|Krieg / Konflikt,Directed,232,28.9
+werk|Rosa-Luxemburg-Stiftung,buzzword|Demokratie,Directed,192,23.9
+werk|Rosa-Luxemburg-Stiftung,buzzword|Europa,Directed,135,16.8
+werk|Rosa-Luxemburg-Stiftung,buzzword|Energie,Directed,41,5.1
+werk|Rosa-Luxemburg-Stiftung,buzzword|Migration / Flucht,Directed,139,17.3
+werk|Rosa-Luxemburg-Stiftung,buzzword|Gender / Feminismus,Directed,189,23.6
+werk|Rosa-Luxemburg-Stiftung,buzzword|Digitalisierung,Directed,40,5.0
+werk|Rosa-Luxemburg-Stiftung,buzzword|Nachhaltigkeit / Umwelt,Directed,77,9.6
+werk|Rosa-Luxemburg-Stiftung,buzzword|Leistung / Meritokratie,Directed,26,3.2
+werk|Rosa-Luxemburg-Stiftung,buzzword|Verantwortung / Ethik,Directed,37,4.6
+werk|Rosa-Luxemburg-Stiftung,buzzword|China,Directed,18,2.2
+werk|Rosa-Luxemburg-Stiftung,buzzword|Wirtschaft,Directed,171,21.3
+werk|Rosa-Luxemburg-Stiftung,buzzword|Religion / Glaube,Directed,53,6.6
+werk|Rosa-Luxemburg-Stiftung,buzzword|Bildung / Universität,Directed,315,39.3
+werk|Rosa-Luxemburg-Stiftung,buzzword|Gesundheit / Medizin,Directed,61,7.6
+werk|Rosa-Luxemburg-Stiftung,buzzword|Kultur / Kunst,Directed,245,30.5
+werk|Rosa-Luxemburg-Stiftung,buzzword|Recht / Justiz,Directed,61,7.6
+werk|Rosa-Luxemburg-Stiftung,buzzword|Arbeit / Arbeitswelt,Directed,395,49.3
+werk|Studienstiftung des deutschen Volkes,buzzword|KI / Künstl. Intelligenz,Directed,170,9.2
+werk|Studienstiftung des deutschen Volkes,buzzword|Klima,Directed,234,12.7
+werk|Studienstiftung des deutschen Volkes,buzzword|Krieg / Konflikt,Directed,260,14.1
+werk|Studienstiftung des deutschen Volkes,buzzword|Demokratie,Directed,235,12.7
+werk|Studienstiftung des deutschen Volkes,buzzword|Europa,Directed,326,17.7
+werk|Studienstiftung des deutschen Volkes,buzzword|Energie,Directed,118,6.4
+werk|Studienstiftung des deutschen Volkes,buzzword|Migration / Flucht,Directed,234,12.7
+werk|Studienstiftung des deutschen Volkes,buzzword|Gender / Feminismus,Directed,170,9.2
+werk|Studienstiftung des deutschen Volkes,buzzword|Digitalisierung,Directed,308,16.7
+werk|Studienstiftung des deutschen Volkes,buzzword|Nachhaltigkeit / Umwelt,Directed,231,12.5
+werk|Studienstiftung des deutschen Volkes,buzzword|Leistung / Meritokratie,Directed,79,4.3
+werk|Studienstiftung des deutschen Volkes,buzzword|Verantwortung / Ethik,Directed,201,10.9
+werk|Studienstiftung des deutschen Volkes,buzzword|China,Directed,107,5.8
+werk|Studienstiftung des deutschen Volkes,buzzword|Wirtschaft,Directed,428,23.2
+werk|Studienstiftung des deutschen Volkes,buzzword|Religion / Glaube,Directed,104,5.6
+werk|Studienstiftung des deutschen Volkes,buzzword|Bildung / Universität,Directed,934,50.6
+werk|Studienstiftung des deutschen Volkes,buzzword|Gesundheit / Medizin,Directed,252,13.7
+werk|Studienstiftung des deutschen Volkes,buzzword|Kultur / Kunst,Directed,666,36.1
+werk|Studienstiftung des deutschen Volkes,buzzword|Recht / Justiz,Directed,87,4.7
+werk|Studienstiftung des deutschen Volkes,buzzword|Arbeit / Arbeitswelt,Directed,1125,60.9

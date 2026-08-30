@@ -1,7 +1,7 @@
 [project]
 name = "topic-analysis"
 version = "0.1.0"
-description = "Unsupervised topic analysis for social-media data — built from scratch, plus a BERTopic comparison"
+description = "Topic- und Netzwerk-Analyse der Veranstaltungen der deutschen Begabtenförderungswerke"
 readme = "README.md"
 requires-python = ">=3.12,<3.13"
 dependencies = [
@@ -14,9 +14,15 @@ dependencies = [
     "plotly>=5.24",
     "pandas>=2.2",
     "pyarrow>=17.0",
-    "ollama>=0.4",
     "tqdm>=4.66",
     "numpy>=1.26,<2.0",
+    # Daten-Pipeline (scripts/scrape|process|export)
+    "requests>=2.32",
+    "beautifulsoup4>=4.12",
+    "matplotlib>=3.8",
+    "PyMuPDF>=1.24",
+    # LLM-Topic-Labels (run_all_werke.py / run_stusti_smp.py, optional)
+    "openai>=1.30",
 ]
 
 [dependency-groups]

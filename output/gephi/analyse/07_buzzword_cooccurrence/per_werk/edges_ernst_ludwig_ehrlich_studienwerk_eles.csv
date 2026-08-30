@@ -1,0 +1,6 @@
+﻿Source,Target,Type,Weight,n_cooccur,jaccard
+buzzword|Demokratie,buzzword|Kultur / Kunst,Undirected,0.75,6,0.75
+buzzword|Bildung / Universität,buzzword|Demokratie,Undirected,0.125,1,0.1667
+buzzword|Bildung / Universität,buzzword|Kultur / Kunst,Undirected,0.125,1,0.125
+buzzword|Demokratie,buzzword|Wirtschaft,Undirected,0.125,1,0.1667
+buzzword|Kultur / Kunst,buzzword|Wirtschaft,Undirected,0.125,1,0.125

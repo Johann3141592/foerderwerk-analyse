@@ -1,0 +1,75 @@
+﻿Source,Target,Type,Weight,n_cooccur,jaccard
+topic|Arbeit & Arbeitsmarkt,topic|Hochschule & Wissenschaft,Undirected,0.4444,4,0.6667
+topic|Arbeit & Arbeitsmarkt,topic|Armut & Ungleichheit,Undirected,0.4444,4,0.6667
+topic|Arbeit & Arbeitsmarkt,topic|Gewerkschaft & Mitbestimmung,Undirected,0.4444,4,0.5714
+topic|Gewerkschaft & Mitbestimmung,topic|Industrie & Mittelstand,Undirected,0.3333,3,0.6
+topic|Armut & Ungleichheit,topic|Gewerkschaft & Mitbestimmung,Undirected,0.3333,3,0.5
+topic|Armut & Ungleichheit,topic|Hochschule & Wissenschaft,Undirected,0.3333,3,0.6
+topic|Europa & EU,topic|Wirtschaftspolitik,Undirected,0.2222,2,0.4
+topic|Arbeit & Arbeitsmarkt,topic|Gesundheit & Pflege,Undirected,0.2222,2,0.3333
+topic|Europa & EU,topic|Gender & Feminismus,Undirected,0.2222,2,0.5
+topic|Arbeit & Arbeitsmarkt,topic|Demokratie & Wahlen,Undirected,0.2222,2,0.3333
+topic|Arbeit & Arbeitsmarkt,topic|Wirtschaftspolitik,Undirected,0.2222,2,0.2857
+topic|Armut & Ungleichheit,topic|Demokratie & Wahlen,Undirected,0.2222,2,0.5
+topic|Armut & Ungleichheit,topic|Wirtschaftspolitik,Undirected,0.2222,2,0.4
+topic|Demokratie & Wahlen,topic|Hochschule & Wissenschaft,Undirected,0.2222,2,0.5
+topic|Gewerkschaft & Mitbestimmung,topic|Hochschule & Wissenschaft,Undirected,0.2222,2,0.2857
+topic|Gewerkschaft & Mitbestimmung,topic|Wirtschaftspolitik,Undirected,0.2222,2,0.3333
+topic|Hochschule & Wissenschaft,topic|Wirtschaftspolitik,Undirected,0.2222,2,0.4
+topic|Arbeit & Arbeitsmarkt,topic|Europa & EU,Undirected,0.2222,2,0.25
+topic|Armut & Ungleichheit,topic|Europa & EU,Undirected,0.2222,2,0.3333
+topic|Europa & EU,topic|Hochschule & Wissenschaft,Undirected,0.2222,2,0.3333
+topic|Arbeit & Arbeitsmarkt,topic|Industrie & Mittelstand,Undirected,0.2222,2,0.2857
+topic|Gewerkschaft & Mitbestimmung,topic|Weiterbildung,Undirected,0.1111,1,0.2
+topic|Industrie & Mittelstand,topic|Weiterbildung,Undirected,0.1111,1,0.3333
+topic|Arbeit & Arbeitsmarkt,topic|Digitalisierung,Undirected,0.1111,1,0.1667
+topic|Arbeit & Arbeitsmarkt,topic|Künstliche Intelligenz,Undirected,0.1111,1,0.1667
+topic|Arbeit & Arbeitsmarkt,topic|Philosophie,Undirected,0.1111,1,0.1667
+topic|Arbeit & Arbeitsmarkt,topic|Russland,Undirected,0.1111,1,0.1667
+topic|Digitalisierung,topic|Gesundheit & Pflege,Undirected,0.1111,1,0.5
+topic|Digitalisierung,topic|Hochschule & Wissenschaft,Undirected,0.1111,1,0.25
+topic|Digitalisierung,topic|Künstliche Intelligenz,Undirected,0.1111,1,1.0
+topic|Digitalisierung,topic|Philosophie,Undirected,0.1111,1,1.0
+topic|Digitalisierung,topic|Russland,Undirected,0.1111,1,1.0
+topic|Gesundheit & Pflege,topic|Hochschule & Wissenschaft,Undirected,0.1111,1,0.2
+topic|Gesundheit & Pflege,topic|Künstliche Intelligenz,Undirected,0.1111,1,0.5
+topic|Gesundheit & Pflege,topic|Philosophie,Undirected,0.1111,1,0.5
+topic|Gesundheit & Pflege,topic|Russland,Undirected,0.1111,1,0.5
+topic|Hochschule & Wissenschaft,topic|Künstliche Intelligenz,Undirected,0.1111,1,0.25
+topic|Hochschule & Wissenschaft,topic|Philosophie,Undirected,0.1111,1,0.25
+topic|Hochschule & Wissenschaft,topic|Russland,Undirected,0.1111,1,0.25
+topic|Künstliche Intelligenz,topic|Philosophie,Undirected,0.1111,1,1.0
+topic|Künstliche Intelligenz,topic|Russland,Undirected,0.1111,1,1.0
+topic|Philosophie,topic|Russland,Undirected,0.1111,1,1.0
+topic|Europa & EU,topic|Nachhaltigkeit,Undirected,0.1111,1,0.25
+topic|Gender & Feminismus,topic|Nachhaltigkeit,Undirected,0.1111,1,0.5
+topic|Demokratie & Wahlen,topic|Gewerkschaft & Mitbestimmung,Undirected,0.1111,1,0.1667
+topic|Demokratie & Wahlen,topic|Wirtschaftspolitik,Undirected,0.1111,1,0.25
+topic|Arbeit & Arbeitsmarkt,topic|Film & Kino,Undirected,0.1111,1,0.1667
+topic|Arbeit & Arbeitsmarkt,topic|Gender & Feminismus,Undirected,0.1111,1,0.1429
+topic|Armut & Ungleichheit,topic|Film & Kino,Undirected,0.1111,1,0.25
+topic|Armut & Ungleichheit,topic|Gender & Feminismus,Undirected,0.1111,1,0.2
+topic|Demokratie & Wahlen,topic|Europa & EU,Undirected,0.1111,1,0.2
+topic|Demokratie & Wahlen,topic|Film & Kino,Undirected,0.1111,1,0.5
+topic|Demokratie & Wahlen,topic|Gender & Feminismus,Undirected,0.1111,1,0.3333
+topic|Europa & EU,topic|Film & Kino,Undirected,0.1111,1,0.25
+topic|Film & Kino,topic|Gender & Feminismus,Undirected,0.1111,1,0.5
+topic|Film & Kino,topic|Hochschule & Wissenschaft,Undirected,0.1111,1,0.25
+topic|Gender & Feminismus,topic|Hochschule & Wissenschaft,Undirected,0.1111,1,0.2
+topic|Arbeit & Arbeitsmarkt,topic|Daten & Datenschutz,Undirected,0.1111,1,0.1667
+topic|Arbeit & Arbeitsmarkt,topic|Leistung & Meritokratie,Undirected,0.1111,1,0.1667
+topic|Arbeit & Arbeitsmarkt,topic|Verfassung & Rechtsstaat,Undirected,0.1111,1,0.1667
+topic|Daten & Datenschutz,topic|Gewerkschaft & Mitbestimmung,Undirected,0.1111,1,0.2
+topic|Daten & Datenschutz,topic|Industrie & Mittelstand,Undirected,0.1111,1,0.3333
+topic|Daten & Datenschutz,topic|Leistung & Meritokratie,Undirected,0.1111,1,1.0
+topic|Daten & Datenschutz,topic|Verfassung & Rechtsstaat,Undirected,0.1111,1,1.0
+topic|Gewerkschaft & Mitbestimmung,topic|Leistung & Meritokratie,Undirected,0.1111,1,0.2
+topic|Gewerkschaft & Mitbestimmung,topic|Verfassung & Rechtsstaat,Undirected,0.1111,1,0.2
+topic|Industrie & Mittelstand,topic|Leistung & Meritokratie,Undirected,0.1111,1,0.3333
+topic|Industrie & Mittelstand,topic|Verfassung & Rechtsstaat,Undirected,0.1111,1,0.3333
+topic|Leistung & Meritokratie,topic|Verfassung & Rechtsstaat,Undirected,0.1111,1,1.0
+topic|Europa & EU,topic|Gewerkschaft & Mitbestimmung,Undirected,0.1111,1,0.125
+topic|Armut & Ungleichheit,topic|Gesundheit & Pflege,Undirected,0.1111,1,0.2
+topic|Armut & Ungleichheit,topic|Industrie & Mittelstand,Undirected,0.1111,1,0.1667
+topic|Gesundheit & Pflege,topic|Gewerkschaft & Mitbestimmung,Undirected,0.1111,1,0.1667
+topic|Gesundheit & Pflege,topic|Industrie & Mittelstand,Undirected,0.1111,1,0.25

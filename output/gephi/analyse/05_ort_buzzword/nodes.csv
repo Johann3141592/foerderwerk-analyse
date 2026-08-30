@@ -1,0 +1,221 @@
+﻿Id,Label,type,color,n_events
+ort|Aachen,Aachen,ort,#9C755F,11
+ort|Addis Abeba und Region Kaffa,Addis Abeba und Region Kaffa,ort,#9C755F,5
+ort|Alfter,Alfter,ort,#9C755F,4
+ort|Althütte,Althütte,ort,#9C755F,2
+ort|Amsterdam,Amsterdam,ort,#9C755F,2
+ort|Annecy,Annecy,ort,#9C755F,109
+ort|Athen,Athen,ort,#9C755F,6
+ort|Augsburg,Augsburg,ort,#9C755F,1
+"ort|Auschwitz, Oświęcim, Krakau","Auschwitz, Oświęcim, Krakau",ort,#9C755F,4
+ort|Bad Honnef,Bad Honnef,ort,#9C755F,2
+ort|Bad Staffelstein,Bad Staffelstein,ort,#9C755F,50
+ort|Bamberg,Bamberg,ort,#9C755F,2
+ort|Bamberg - Coburg,Bamberg - Coburg,ort,#9C755F,1
+ort|Barcelona,Barcelona,ort,#9C755F,10
+ort|Basel,Basel,ort,#9C755F,1
+ort|Bautzen,Bautzen,ort,#9C755F,6
+ort|Bayreuth,Bayreuth,ort,#9C755F,7
+ort|Beilngrieß,Beilngrieß,ort,#9C755F,3
+"ort|Belgrad, Timișoara, Bukarest","Belgrad, Timișoara, Bukarest",ort,#9C755F,3
+ort|Berlin,Berlin,ort,#9C755F,265
+ort|Berlin Weißensee,Berlin Weißensee,ort,#9C755F,3
+ort|Berlin und Potsdam,Berlin und Potsdam,ort,#9C755F,4
+ort|Berlin/Potsdam,Berlin/Potsdam,ort,#9C755F,2
+ort|Bern,Bern,ort,#9C755F,7
+ort|Bielefeld,Bielefeld,ort,#9C755F,13
+ort|Bochum,Bochum,ort,#9C755F,18
+ort|Bologna,Bologna,ort,#9C755F,5
+ort|Bonn,Bonn,ort,#9C755F,31
+ort|Bonn / Online,Bonn / Online,ort,#9C755F,4
+ort|Boston,Boston,ort,#9C755F,3
+"ort|Boston, MA","Boston, MA",ort,#9C755F,1
+ort|Braunlage,Braunlage,ort,#9C755F,3
+ort|Braunschweig,Braunschweig,ort,#9C755F,6
+ort|Bremen,Bremen,ort,#9C755F,7
+ort|Brixen,Brixen,ort,#9C755F,46
+ort|Broadstairs,Broadstairs,ort,#9C755F,5
+ort|Bruneck / Südtirol,Bruneck / Südtirol,ort,#9C755F,2
+ort|Brüssel,Brüssel,ort,#9C755F,15
+ort|Bukarest,Bukarest,ort,#9C755F,3
+ort|Cambridge,Cambridge,ort,#9C755F,2
+ort|Colditz,Colditz,ort,#9C755F,123
+ort|Darmstadt,Darmstadt,ort,#9C755F,1
+ort|Den Haag,Den Haag,ort,#9C755F,4
+ort|Disentis,Disentis,ort,#9C755F,93
+ort|Disentis/Mustér,Disentis/Mustér,ort,#9C755F,19
+"ort|Doonybrook, Dublin","Doonybrook, Dublin",ort,#9C755F,2
+ort|Dortmund,Dortmund,ort,#9C755F,1
+ort|Dresden,Dresden,ort,#9C755F,11
+ort|Dresden/Freiberg,Dresden/Freiberg,ort,#9C755F,2
+ort|Driebergen / Utrecht,Driebergen / Utrecht,ort,#9C755F,40
+ort|Duisburg,Duisburg,ort,#9C755F,1
+ort|Düsseldorf,Düsseldorf,ort,#9C755F,39
+ort|Düsseldorf-Oberkassel,Düsseldorf-Oberkassel,ort,#9C755F,7
+ort|Eindhoven,Eindhoven,ort,#9C755F,1
+ort|Erfurt,Erfurt,ort,#9C755F,3
+ort|Erlangen,Erlangen,ort,#9C755F,3
+ort|Essen,Essen,ort,#9C755F,4
+ort|Flensburg,Flensburg,ort,#9C755F,24
+ort|Florenz,Florenz,ort,#9C755F,3
+ort|Frankfurt am Main,Frankfurt am Main,ort,#9C755F,10
+ort|Frankfurt-Hanau,Frankfurt-Hanau,ort,#9C755F,4
+ort|Frankfurt/M.,Frankfurt/M.,ort,#9C755F,1
+ort|Frankfurt/Main,Frankfurt/Main,ort,#9C755F,9
+ort|Freiburg,Freiburg,ort,#9C755F,8
+ort|Gambia,Gambia,ort,#9C755F,3
+ort|Garching bei München,Garching bei München,ort,#9C755F,1
+ort|Genf,Genf,ort,#9C755F,9
+ort|Gießen,Gießen,ort,#9C755F,6
+ort|Greifswald,Greifswald,ort,#9C755F,3
+ort|Göttingen,Göttingen,ort,#9C755F,3
+ort|Halle,Halle,ort,#9C755F,3
+ort|Halle (Saale),Halle (Saale),ort,#9C755F,3
+ort|Halle an der Saale,Halle an der Saale,ort,#9C755F,2
+ort|Halle/Saale,Halle/Saale,ort,#9C755F,2
+ort|Hamburg,Hamburg,ort,#9C755F,11
+ort|Hannover,Hannover,ort,#9C755F,7
+ort|Hattingen,Hattingen,ort,#9C755F,75
+ort|Heidelberg,Heidelberg,ort,#9C755F,101
+ort|Heiligenkreuz,Heiligenkreuz,ort,#9C755F,5
+ort|Heiligenkreuz im Wienerwald,Heiligenkreuz im Wienerwald,ort,#9C755F,1
+ort|Helsinki,Helsinki,ort,#9C755F,1
+ort|Heppenheim,Heppenheim,ort,#9C755F,3
+ort|Herrsching am Ammersee,Herrsching am Ammersee,ort,#9C755F,4
+ort|Homburg,Homburg,ort,#9C755F,1
+ort|Homburg (Saar),Homburg (Saar),ort,#9C755F,2
+ort|Izmir,Izmir,ort,#9C755F,1
+ort|Jena,Jena,ort,#9C755F,4
+ort|Johanngeorgenstadt (Erzgebirge),Johanngeorgenstadt (Erzgebirge),ort,#9C755F,4
+ort|Kaiserslautern,Kaiserslautern,ort,#9C755F,3
+ort|Karlsruhe,Karlsruhe,ort,#9C755F,1
+ort|Kassel,Kassel,ort,#9C755F,4
+ort|Kiel,Kiel,ort,#9C755F,2
+ort|Kobe,Kobe,ort,#9C755F,1
+ort|Koblenz,Koblenz,ort,#9C755F,3
+ort|Konstanz,Konstanz,ort,#9C755F,3
+ort|Kopenhagen,Kopenhagen,ort,#9C755F,2
+ort|Köln,Köln,ort,#9C755F,31
+ort|Köln-Deutz,Köln-Deutz,ort,#9C755F,1
+ort|Königstein im Taunus,Königstein im Taunus,ort,#9C755F,3
+ort|La Colle-sur-Loup,La Colle-sur-Loup,ort,#9C755F,61
+ort|Labenbachhof,Labenbachhof,ort,#9C755F,1
+ort|Lauterbach bei Frankfurt/M.,Lauterbach bei Frankfurt/M.,ort,#9C755F,6
+ort|Lauterbach/Thüringen,Lauterbach/Thüringen,ort,#9C755F,2
+ort|Leipzig,Leipzig,ort,#9C755F,12
+ort|Leysin,Leysin,ort,#9C755F,254
+ort|Lissabon,Lissabon,ort,#9C755F,1
+ort|Ljubljana,Ljubljana,ort,#9C755F,137
+ort|London,London,ort,#9C755F,33
+"ort|Ludwigshafen, Gießen, Bochum/Dortmund","Ludwigshafen, Gießen, Bochum/Dortmund",ort,#9C755F,1
+"ort|Luxor, Kairo","Luxor, Kairo",ort,#9C755F,4
+ort|Luzern und Alto Ticino,Luzern und Alto Ticino,ort,#9C755F,6
+ort|Lyon,Lyon,ort,#9C755F,3
+ort|Lüneburg,Lüneburg,ort,#9C755F,4
+ort|Magdeburg,Magdeburg,ort,#9C755F,4
+ort|Magliaso,Magliaso,ort,#9C755F,48
+ort|Mannheim,Mannheim,ort,#9C755F,80
+ort|Marburg,Marburg,ort,#9C755F,2
+ort|Marl,Marl,ort,#9C755F,5
+"ort|Marrakesch, Casablanca, Rabat","Marrakesch, Casablanca, Rabat",ort,#9C755F,3
+ort|München,München,ort,#9C755F,14
+ort|Münster,Münster,ort,#9C755F,4
+ort|Nairobi,Nairobi,ort,#9C755F,2
+ort|Neckarzimmern,Neckarzimmern,ort,#9C755F,2
+ort|Neu-Delhi,Neu-Delhi,ort,#9C755F,1
+ort|Neubeuern,Neubeuern,ort,#9C755F,127
+ort|Neubeuern/Inn,Neubeuern/Inn,ort,#9C755F,19
+ort|Neudietendorf,Neudietendorf,ort,#9C755F,9
+ort|Neumünster,Neumünster,ort,#9C755F,1
+ort|Neustrelitz,Neustrelitz,ort,#9C755F,4
+ort|New York,New York,ort,#9C755F,6
+ort|Nürnberg,Nürnberg,ort,#9C755F,26
+ort|Oberelsbach,Oberelsbach,ort,#9C755F,3
+ort|Obertauern,Obertauern,ort,#9C755F,37
+ort|Olang,Olang,ort,#9C755F,158
+ort|Online,Online,ort,#9C755F,1397
+ort|Osnabrück,Osnabrück,ort,#9C755F,2
+ort|Oxford,Oxford,ort,#9C755F,58
+ort|Paderborn,Paderborn,ort,#9C755F,2
+ort|Palermo,Palermo,ort,#9C755F,7
+ort|Papenburg,Papenburg,ort,#9C755F,4
+ort|Paris,Paris,ort,#9C755F,5
+ort|Passau,Passau,ort,#9C755F,2
+ort|Plön,Plön,ort,#9C755F,276
+ort|Potsdam,Potsdam,ort,#9C755F,4
+ort|Pullach,Pullach,ort,#9C755F,12
+ort|Regensburg,Regensburg,ort,#9C755F,4
+ort|Regenstauf,Regenstauf,ort,#9C755F,29
+ort|Roggenburg,Roggenburg,ort,#9C755F,339
+ort|Rom,Rom,ort,#9C755F,2
+ort|Rostock,Rostock,ort,#9C755F,4
+ort|Rot an der Rot,Rot an der Rot,ort,#9C755F,149
+ort|Saarbrücken,Saarbrücken,ort,#9C755F,1
+ort|Saint Jorioz,Saint Jorioz,ort,#9C755F,47
+ort|San Francisco,San Francisco,ort,#9C755F,1
+ort|Sarajevo / Banja Luka,Sarajevo / Banja Luka,ort,#9C755F,3
+ort|Schmitten (Hochtaunus),Schmitten (Hochtaunus),ort,#9C755F,4
+ort|Schweiz,Schweiz,ort,#9C755F,4
+ort|Schwerte-Villigst,Schwerte-Villigst,ort,#9C755F,6
+ort|Seoul,Seoul,ort,#9C755F,1
+ort|Sofia,Sofia,ort,#9C755F,5
+ort|Springe,Springe,ort,#9C755F,105
+ort|St. Gallen,St. Gallen,ort,#9C755F,1
+ort|St. Johann,St. Johann,ort,#9C755F,35
+ort|St. Johann i. Ahrntal/Südtirol,St. Johann i. Ahrntal/Südtirol,ort,#9C755F,38
+ort|St. Johann im Ahrntal,St. Johann im Ahrntal,ort,#9C755F,174
+ort|Stockholm,Stockholm,ort,#9C755F,1
+ort|Stuttgart,Stuttgart,ort,#9C755F,16
+ort|Taipeh,Taipeh,ort,#9C755F,3
+ort|Tifilis,Tifilis,ort,#9C755F,4
+ort|Togo,Togo,ort,#9C755F,4
+ort|Trier,Trier,ort,#9C755F,2
+ort|Tunis,Tunis,ort,#9C755F,2
+ort|Tutzing,Tutzing,ort,#9C755F,5
+ort|Tübingen,Tübingen,ort,#9C755F,26
+ort|Ulm,Ulm,ort,#9C755F,5
+ort|Ulm + Online,Ulm + Online,ort,#9C755F,4
+ort|Unbekannt,Unbekannt,ort,#9C755F,12
+ort|Uppsala,Uppsala,ort,#9C755F,1
+ort|Usedom,Usedom,ort,#9C755F,3
+ort|Valdaora di Mezzo,Valdaora di Mezzo,ort,#9C755F,18
+ort|Venedig,Venedig,ort,#9C755F,10
+ort|Verschiedene Orte,Verschiedene Orte,ort,#9C755F,86
+ort|Vilnius,Vilnius,ort,#9C755F,68
+ort|Vilnius (LT-Vilniaus apskritis),Vilnius (LT-Vilniaus apskritis),ort,#9C755F,3
+ort|Weimar,Weimar,ort,#9C755F,295
+ort|Weiskirchen,Weiskirchen,ort,#9C755F,5
+ort|Westernhohe,Westernhohe,ort,#9C755F,1
+ort|Wien,Wien,ort,#9C755F,209
+ort|Windhoek,Windhoek,ort,#9C755F,8
+ort|Wittenberg,Wittenberg,ort,#9C755F,4
+ort|Worms,Worms,ort,#9C755F,1
+ort|Wroclaw,Wroclaw,ort,#9C755F,83
+ort|Wrocław,Wrocław,ort,#9C755F,108
+ort|Würzburg,Würzburg,ort,#9C755F,19
+ort|Zagreb,Zagreb,ort,#9C755F,21
+ort|Zinnowitz auf Usedom,Zinnowitz auf Usedom,ort,#9C755F,4
+ort|Zinzendorfhaus in Neudietendorf,Zinzendorfhaus in Neudietendorf,ort,#9C755F,3
+ort|Zürich,Zürich,ort,#9C755F,7
+ort|online,online,ort,#9C755F,29
+ort|verschiedene Orte / Online,verschiedene Orte / Online,ort,#9C755F,2
+buzzword|KI / Künstl. Intelligenz,KI / Künstl. Intelligenz,buzzword,#F58518,170
+buzzword|Klima,Klima,buzzword,#F58518,234
+buzzword|Krieg / Konflikt,Krieg / Konflikt,buzzword,#F58518,260
+buzzword|Demokratie,Demokratie,buzzword,#F58518,235
+buzzword|Europa,Europa,buzzword,#F58518,326
+buzzword|Energie,Energie,buzzword,#F58518,118
+buzzword|Migration / Flucht,Migration / Flucht,buzzword,#F58518,234
+buzzword|Gender / Feminismus,Gender / Feminismus,buzzword,#F58518,170
+buzzword|Digitalisierung,Digitalisierung,buzzword,#F58518,308
+buzzword|Nachhaltigkeit / Umwelt,Nachhaltigkeit / Umwelt,buzzword,#F58518,231
+buzzword|Leistung / Meritokratie,Leistung / Meritokratie,buzzword,#F58518,79
+buzzword|Verantwortung / Ethik,Verantwortung / Ethik,buzzword,#F58518,201
+buzzword|China,China,buzzword,#F58518,107
+buzzword|Wirtschaft,Wirtschaft,buzzword,#F58518,428
+buzzword|Religion / Glaube,Religion / Glaube,buzzword,#F58518,104
+buzzword|Bildung / Universität,Bildung / Universität,buzzword,#F58518,934
+buzzword|Gesundheit / Medizin,Gesundheit / Medizin,buzzword,#F58518,252
+buzzword|Kultur / Kunst,Kultur / Kunst,buzzword,#F58518,666
+buzzword|Recht / Justiz,Recht / Justiz,buzzword,#F58518,87
+buzzword|Arbeit / Arbeitswelt,Arbeit / Arbeitswelt,buzzword,#F58518,1125

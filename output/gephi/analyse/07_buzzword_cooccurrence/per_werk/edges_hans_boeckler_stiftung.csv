@@ -1,0 +1,45 @@
+﻿Source,Target,Type,Weight,n_cooccur,jaccard
+buzzword|Arbeit / Arbeitswelt,buzzword|Gesundheit / Medizin,Undirected,0.3333,3,0.5
+buzzword|Europa,buzzword|Klima,Undirected,0.2222,2,0.5
+buzzword|Arbeit / Arbeitswelt,buzzword|Kultur / Kunst,Undirected,0.2222,2,0.3333
+buzzword|Europa,buzzword|Gender / Feminismus,Undirected,0.2222,2,0.5
+buzzword|Arbeit / Arbeitswelt,buzzword|Bildung / Universität,Undirected,0.2222,2,0.2857
+buzzword|Arbeit / Arbeitswelt,buzzword|Demokratie,Undirected,0.2222,2,0.3333
+buzzword|Arbeit / Arbeitswelt,buzzword|Wirtschaft,Undirected,0.2222,2,0.3333
+buzzword|Bildung / Universität,buzzword|Demokratie,Undirected,0.2222,2,0.6667
+buzzword|Arbeit / Arbeitswelt,buzzword|Europa,Undirected,0.2222,2,0.25
+buzzword|Energie,buzzword|Europa,Undirected,0.1111,1,0.25
+buzzword|Energie,buzzword|Klima,Undirected,0.1111,1,0.5
+buzzword|Arbeit / Arbeitswelt,buzzword|Digitalisierung,Undirected,0.1111,1,0.1667
+buzzword|Arbeit / Arbeitswelt,buzzword|KI / Künstl. Intelligenz,Undirected,0.1111,1,0.1667
+buzzword|Digitalisierung,buzzword|Gesundheit / Medizin,Undirected,0.1111,1,0.3333
+buzzword|Digitalisierung,buzzword|KI / Künstl. Intelligenz,Undirected,0.1111,1,1.0
+buzzword|Digitalisierung,buzzword|Kultur / Kunst,Undirected,0.1111,1,0.5
+buzzword|Gesundheit / Medizin,buzzword|KI / Künstl. Intelligenz,Undirected,0.1111,1,0.3333
+buzzword|Gesundheit / Medizin,buzzword|Kultur / Kunst,Undirected,0.1111,1,0.25
+buzzword|KI / Künstl. Intelligenz,buzzword|Kultur / Kunst,Undirected,0.1111,1,0.5
+buzzword|Europa,buzzword|Krieg / Konflikt,Undirected,0.1111,1,0.25
+buzzword|Europa,buzzword|Nachhaltigkeit / Umwelt,Undirected,0.1111,1,0.25
+buzzword|Gender / Feminismus,buzzword|Klima,Undirected,0.1111,1,0.3333
+buzzword|Gender / Feminismus,buzzword|Krieg / Konflikt,Undirected,0.1111,1,0.5
+buzzword|Gender / Feminismus,buzzword|Nachhaltigkeit / Umwelt,Undirected,0.1111,1,0.5
+buzzword|Klima,buzzword|Krieg / Konflikt,Undirected,0.1111,1,0.5
+buzzword|Klima,buzzword|Nachhaltigkeit / Umwelt,Undirected,0.1111,1,0.5
+buzzword|Krieg / Konflikt,buzzword|Nachhaltigkeit / Umwelt,Undirected,0.1111,1,1.0
+buzzword|Bildung / Universität,buzzword|Wirtschaft,Undirected,0.1111,1,0.25
+buzzword|Demokratie,buzzword|Wirtschaft,Undirected,0.1111,1,0.3333
+buzzword|Arbeit / Arbeitswelt,buzzword|Gender / Feminismus,Undirected,0.1111,1,0.1429
+buzzword|Bildung / Universität,buzzword|Europa,Undirected,0.1111,1,0.1667
+buzzword|Bildung / Universität,buzzword|Gender / Feminismus,Undirected,0.1111,1,0.25
+buzzword|Bildung / Universität,buzzword|Kultur / Kunst,Undirected,0.1111,1,0.25
+buzzword|Demokratie,buzzword|Europa,Undirected,0.1111,1,0.2
+buzzword|Demokratie,buzzword|Gender / Feminismus,Undirected,0.1111,1,0.3333
+buzzword|Demokratie,buzzword|Kultur / Kunst,Undirected,0.1111,1,0.3333
+buzzword|Europa,buzzword|Kultur / Kunst,Undirected,0.1111,1,0.2
+buzzword|Gender / Feminismus,buzzword|Kultur / Kunst,Undirected,0.1111,1,0.3333
+buzzword|Arbeit / Arbeitswelt,buzzword|Leistung / Meritokratie,Undirected,0.1111,1,0.1667
+buzzword|Arbeit / Arbeitswelt,buzzword|Recht / Justiz,Undirected,0.1111,1,0.1667
+buzzword|Gesundheit / Medizin,buzzword|Leistung / Meritokratie,Undirected,0.1111,1,0.3333
+buzzword|Gesundheit / Medizin,buzzword|Recht / Justiz,Undirected,0.1111,1,0.3333
+buzzword|Leistung / Meritokratie,buzzword|Recht / Justiz,Undirected,0.1111,1,1.0
+buzzword|Europa,buzzword|Wirtschaft,Undirected,0.1111,1,0.2

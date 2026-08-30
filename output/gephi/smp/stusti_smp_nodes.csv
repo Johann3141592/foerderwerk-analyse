@@ -1,0 +1,309 @@
+﻿Id,Label,type,n_events,datum,jahr
+ort|Aachen,Aachen,ort,4,,
+ort|Addis Abeba und Region Kaffa,Addis Abeba und Region Kaffa,ort,1,,
+ort|Althütte,Althütte,ort,1,,
+ort|Athen,Athen,ort,1,,
+"ort|Auschwitz, Oświęcim, Krakau","Auschwitz, Oświęcim, Krakau",ort,1,,
+ort|Bad Staffelstein,Bad Staffelstein,ort,1,,
+ort|Bamberg,Bamberg,ort,1,,
+ort|Basel,Basel,ort,1,,
+ort|Bautzen,Bautzen,ort,1,,
+ort|Bayreuth,Bayreuth,ort,1,,
+"ort|Belgrad, Timișoara, Bukarest","Belgrad, Timișoara, Bukarest",ort,1,,
+ort|Berlin,Berlin,ort,11,,
+ort|Berlin und Potsdam,Berlin und Potsdam,ort,1,,
+ort|Berlin/Potsdam,Berlin/Potsdam,ort,1,,
+ort|Bonn,Bonn,ort,3,,
+ort|Braunlage,Braunlage,ort,1,,
+ort|Braunschweig,Braunschweig,ort,1,,
+ort|Brüssel,Brüssel,ort,4,,
+ort|Den Haag,Den Haag,ort,1,,
+ort|Dresden,Dresden,ort,1,,
+ort|Dresden/Freiberg,Dresden/Freiberg,ort,1,,
+ort|Frankfurt am Main,Frankfurt am Main,ort,2,,
+ort|Frankfurt/M.,Frankfurt/M.,ort,2,,
+ort|Frankfurt/Main,Frankfurt/Main,ort,1,,
+ort|Freiburg,Freiburg,ort,2,,
+ort|Gambia,Gambia,ort,1,,
+ort|Genf,Genf,ort,3,,
+ort|Halle (Saale),Halle (Saale),ort,1,,
+ort|Halle/Saale,Halle/Saale,ort,1,,
+ort|Hamburg,Hamburg,ort,2,,
+ort|Heidelberg,Heidelberg,ort,4,,
+ort|Heiligenkreuz,Heiligenkreuz,ort,1,,
+ort|Heiligenkreuz im Wienerwald,Heiligenkreuz im Wienerwald,ort,1,,
+ort|Helsinki,Helsinki,ort,1,,
+ort|Heppenheim,Heppenheim,ort,1,,
+ort|Herrsching am Ammersee,Herrsching am Ammersee,ort,1,,
+ort|Hildesheim (Niedersachsen),Hildesheim (Niedersachsen),ort,1,,
+ort|Homburg (Saar),Homburg (Saar),ort,1,,
+ort|Jena,Jena,ort,2,,
+ort|Johanngeorgenstadt (Erzgebirge),Johanngeorgenstadt (Erzgebirge),ort,1,,
+ort|Kiel,Kiel,ort,1,,
+ort|Koblenz,Koblenz,ort,1,,
+ort|Königstein im Taunus,Königstein im Taunus,ort,1,,
+ort|Lauterbach bei Frankfurt/M.,Lauterbach bei Frankfurt/M.,ort,1,,
+ort|Lauterbach/Thüringen,Lauterbach/Thüringen,ort,1,,
+ort|Leipzig,Leipzig,ort,1,,
+ort|London,London,ort,1,,
+"ort|Ludwigshafen, Gießen, Bochum/Dortmund","Ludwigshafen, Gießen, Bochum/Dortmund",ort,1,,
+"ort|Luxor, Kairo","Luxor, Kairo",ort,1,,
+ort|Mannheim,Mannheim,ort,1,,
+"ort|Marrakesch, Casablanca, Rabat","Marrakesch, Casablanca, Rabat",ort,1,,
+ort|München,München,ort,1,,
+ort|Nairobi,Nairobi,ort,1,,
+ort|Neckarzimmern,Neckarzimmern,ort,1,,
+ort|Neumünster,Neumünster,ort,1,,
+ort|Neustrelitz,Neustrelitz,ort,1,,
+ort|New York,New York,ort,1,,
+ort|Oberelsbach,Oberelsbach,ort,1,,
+ort|Online,Online,ort,98,,
+ort|Palermo,Palermo,ort,2,,
+ort|Paris,Paris,ort,1,,
+ort|Pullach,Pullach,ort,4,,
+ort|Rom,Rom,ort,1,,
+ort|Rostock,Rostock,ort,1,,
+ort|Sarajevo / Banja Luka,Sarajevo / Banja Luka,ort,1,,
+ort|Stuttgart,Stuttgart,ort,2,,
+ort|Taipeh,Taipeh,ort,1,,
+ort|Tel Aviv,Tel Aviv,ort,1,,
+ort|Tifilis,Tifilis,ort,1,,
+ort|Togo,Togo,ort,1,,
+ort|Tunis,Tunis,ort,1,,
+ort|Tübingen,Tübingen,ort,1,,
+ort|Ulm,Ulm,ort,1,,
+ort|Unbekannt,Unbekannt,ort,1,,
+ort|Usedom,Usedom,ort,1,,
+ort|Venedig,Venedig,ort,1,,
+ort|Vilnius (LT-Vilniaus apskritis),Vilnius (LT-Vilniaus apskritis),ort,1,,
+ort|Weimar,Weimar,ort,2,,
+ort|Weiskirchen,Weiskirchen,ort,1,,
+ort|Westernhohe,Westernhohe,ort,1,,
+ort|Wien,Wien,ort,1,,
+ort|Windhoek,Windhoek,ort,1,,
+ort|Wittenberg,Wittenberg,ort,2,,
+ort|Worms,Worms,ort,1,,
+ort|Würzburg,Würzburg,ort,3,,
+ort|Zinnowitz auf Usedom,Zinnowitz auf Usedom,ort,1,,
+ort|Zürich,Zürich,ort,1,,
+smp|26032500,Sportwissenschaftliche Akademie 2026,event,,2026-08-29,2026
+smp|26031000,Ist Religion glaubwürdig?,event,,2026-09-06,2026
+smp|26037700,Äthiopien zwischen Autonomie und Kohäsion,event,,2026-09-12,2026
+smp|26032300,Biohacking trifft Bademantel,event,,2026-09-16,2026
+smp|26031400,Sicherheitspolitik im Kontext hybrider Bedrohungen,event,,2026-09-19,2026
+smp|26037300,Echo oder Resonanz?,event,,2026-09-19,2026
+smp|26031300,Science Meets Society,event,,2026-09-24,2026
+smp|26032000,Quantum matters,event,,2026-09-29,2026
+smp|23030700,Nachhaltigkeit in der Raumfahrt,event,,2026-10-07,2026
+smp|26037500,Bildung Denken,event,,2026-11-10,2026
+smp|26030500,Wehrt euch!,event,,2026-11-18,2026
+smp|26032900,Tanz!,event,,2026-08-17,2026
+smp|26037100,"Erst die Ukraine, dann das Baltikum, dann wir?",event,,2026-08-08,2026
+smp|26031200,"Indien - ein Land, 1.4 Milliarden Wirklichkeiten",event,,2026-07-15,2026
+smp|26033500,Drittes Online-Symposium:,event,,2026-07-01,2026
+smp|26032800,KI made in Germany,event,,2026-06-17,2026
+smp|26030800,Rente im Wandel,event,,2026-06-10,2026
+smp|26033400,Für ein nachhaltiges Morgen,event,,2026-06-07,2026
+smp|26031900,"Was ist Geld, und wenn ja, wie viele?",event,,2026-06-03,2026
+smp|26036600,Togoisch-deutsche Beziehungen,event,,2026-05-30,2026
+smp|26033300,Für ein Nachhaltiges Morgen,event,,2026-05-20,2026
+smp|26031100,"LWWS XIV 2026: Du bist, was du isst?",event,,2026-05-12,2026
+smp|26030900,Queerstifti-Bundestreffen 2026: Diversity in Infinite Combinations?,event,,2026-04-29,2026
+smp|26033200,Für ein nachhaltiges Morgen,event,,2026-04-28,2026
+smp|26036400,Critical Condition,event,,2026-04-24,2026
+smp|26030400,Mediatisierte Jugend,event,,2026-04-16,2026
+smp|26032400,Designing the Future of Health,event,,2026-04-16,2026
+smp|26030300,"Klassische Ästhetik - Schön, wahr und gut?",event,,2026-04-09,2026
+smp|26030222,Zukunft unter Spannung,event,,2026-03-27,2026
+smp|26030600,Wessen Problem ist Einsamkeit?,event,,2026-03-26,2026
+smp|26036000,"Zwischen Aufbruch, Ankunft und Abschottung",event,,2026-03-20,2026
+smp|26036300,Balkanismus revisited?,event,,2026-03-20,2026
+smp|26031700,Für ein nachhaltiges Morgen,event,,2026-02-22,2026
+smp|26032200,Für ein nachhaltiges Morgen,event,,2026-01-28,2026
+smp|26030100,Leistung! Leistung. Leistung?,event,,2026-01-21,2026
+smp|26031600,"Den Männern, die die Welt verbrennen, mit Evidenz begegnen",event,,2026-01-18,2026
+smp|26031500,Ein neuer Generationenvertrag für ein nachhaltiges Morgen,event,,2026-01-14,2026
+smp|26036200,Künstliche Intelligenz in Forschung und Gesellschaft,event,,2026-01-06,2026
+smp|25037500,Praktische Anwendungen von Laserphysik,event,,2025-12-08,2025
+smp|25037000,Ägypten auf Identitätssuche,event,,2025-12-03,2025
+smp|25032100,Was macht ein:e Diplomat:in?,event,,2025-11-26,2025
+smp|25032300,"Sprache in der Krise, Krise in der Sprache",event,,2025-11-19,2025
+smp|25037400,Palermo – Stadt der Aufnahme?,event,,2025-10-31,2025
+smp|25031600,11. Kolloquium Neurologische Forschung,event,,2025-10-23,2025
+smp|25031700,Residenzakademie 2025,event,,2025-10-23,2025
+smp|25036900,Ist Religion nur noch Geschichte?,event,,2025-10-23,2025
+smp|25030900,"Wuchs zusammen, was zusammengehört?",event,,2025-10-01,2025
+smp|25037200,Maritime Sicherheitspolitik in der Ostsee,event,,2025-09-27,2025
+smp|25036700,Marokko im Spannungsfeld von Tradition und Demokratie,event,,2025-09-25,2025
+smp|25031400,Queer Academy 2025,event,,2025-09-13,2025
+smp|25031500,Der ökologische Handabdruck,event,,2025-09-11,2025
+smp|25036000,Ist der transatlantische Traum ausgeträumt?,event,,2025-08-10,2025
+smp|25036400,Auschwitz - Wie erinnert und was gelernt?,event,,2025-08-03,2025
+smp|25031800,Day 1133 of the Russian invasion of Ukraine,event,,2025-07-10,2025
+smp|25031000,Verteidigungspolitik am Wendepunkt?,event,,2025-07-09,2025
+smp|25031900,Für ein nachhaltiges Morgen,event,,2025-06-15,2025
+smp|25032000,Ostdeutschland verstehen,event,,2025-06-10,2025
+smp|25030300,Mehr als Spaß?,event,,2025-06-05,2025
+smp|25030700,QSBT 2025 Queering Art & Arting Queer,event,,2025-06-05,2025
+smp|25030600,Wachsen oder nicht wachsen?,event,,2025-05-28,2025
+smp|25031300,Pathways of Bioinformatics,event,,2025-05-15,2025
+smp|25030800,LWWS XIII 2025,event,,2025-04-29,2025
+smp|25036500,"Identitäre, Ibiza und Benko – Was ist los in Österreich?",event,,2025-04-11,2025
+smp|25030200,Ungewollte Kinderlosigkeit,event,,2025-04-03,2025
+smp|25036300,Frieden durch Teilung oder geteilte Unzufriedenheit?,event,,2025-03-23,2025
+smp|25036100,Politics of Gender!?,event,,2025-03-21,2025
+smp|25036200,Dimensionen und Dynamiken von Migration in Gambia,event,,2025-03-07,2025
+smp|25030400,A Just Transition or just a transition?,event,,2025-03-05,2025
+smp|25031100,Für ein nachhaltiges Morgen: Die grüne Arztpraxis,event,,2025-01-22,2025
+smp|24032900,Was geht in Nordafrika?,event,,2025-01-20,2025
+smp|25032500,Was geht in Nordafrika?,event,,2025-01-12,2025
+smp|25030100,Was geht in Nordafrika?,event,,2025-01-05,2025
+smp|24033700,"Es kostet nicht die Welt, die Erde zu retten",event,,2024-12-09,2024
+smp|24769318,Games for Future: Spielerisch Utopien erleben,event,,2024-12-04,2024
+smp|24032800,Was geht in Nordafrika?,event,,2024-12-01,2024
+smp|24038004,Neue Ansätze für Small Data Analysen im Gesundheitswesen,event,,2024-11-28,2024
+smp|24032700,Was geht in Nordafrika?,event,,2024-11-17,2024
+smp|24036800,Città eterna – problemi eterni,event,,2024-11-09,2024
+smp|24031100,Debattenkultur,event,,2024-11-06,2024
+smp|24032600,Was geht in Nordafrika?,event,,2024-11-04,2024
+smp|24033500,Wirksam für ein nachhaltiges Morgen,event,,2024-11-03,2024
+smp|24033400,Gründen für ein nachhaltiges Morgen,event,,2024-10-28,2024
+smp|24033000,Die US-Wahl,event,,2024-10-24,2024
+smp|24038006,Kolloquium Neurologische Forschung,event,,2024-10-24,2024
+smp|24031900,DNA der Zukunft – Hoffnungsträger oder Schicksalswende?,event,,2024-10-17,2024
+smp|24031400,Zwischen Molekülen und Menschen,event,,2024-10-03,2024
+smp|24032000,Faszination Jesus,event,,2024-09-22,2024
+smp|24036700,Griechenland & Europa,event,,2024-09-15,2024
+smp|24036600,Migration und Staatenlosigkeit,event,,2024-09-14,2024
+smp|24036300,"Archivieren, Kuratieren, Rezipieren",event,,2024-09-08,2024
+smp|24038001,Angewandte Sicherheitspolitik,event,,2024-09-06,2024
+smp|24038005,Sportwissenschaftliche Akademie 2024,event,,2024-08-31,2024
+smp|24032300,Fashion mit einer positiven Agenda – Cradle to Cradle in der Mode-Industrie,event,,2024-07-07,2024
+smp|24032400,Day 863 of the Russian invasion of Ukraine,event,,2024-07-04,2024
+smp|24031700,Anpacken für ein nachhaltiges Morgen,event,,2024-07-02,2024
+smp|24030500,Feminismus und Sexualität,event,,2024-06-27,2024
+smp|24030800,Klimakrise,event,,2024-06-20,2024
+smp|24032200,Für ein nachhaltiges Morgen,event,,2024-06-18,2024
+smp|24110400,Von deutscher Kolonialherrschaft zum afrikanischen Vorzeigestaat?,event,,2024-06-17,2024
+smp|24030300,Stress verstehen,event,,2024-06-13,2024
+smp|24032100,Für ein nachhaltiges Morgen,event,,2024-06-03,2024
+smp|24031800,Für ein nachhaltiges Morgen,event,,2024-05-27,2024
+smp|24038002,Queerstifti-Bundestreffen 2024,event,,2024-05-16,2024
+smp|24110600,Einfach anders wild - Urban Ugliness in der BRD,event,,2024-05-11,2024
+smp|24038003,Lebenswissenschaftliches Wochenendseminar 2024,event,,2024-05-07,2024
+smp|24036200,Tagesexkursion ans CERN,event,,2024-05-02,2024
+smp|24110500,Physics meets Politics,event,,2024-04-30,2024
+smp|24030600,Ist unsere Demokratie zu unsexy?,event,,2024-04-25,2024
+smp|24036500,Planung und Psyche,event,,2024-04-25,2024
+smp|24030400,Erste Stipendiatische Klimakonferenz 2024,event,,2024-04-09,2024
+smp|24030100,Wir und unser Geld,event,,2024-03-21,2024
+smp|24031500,Planung und Psyche,event,,2024-03-20,2024
+smp|24030200,EU-Emissionshandel for future?,event,,2024-02-14,2024
+smp|24031200,Für ein nachhaltiges Morgen,event,,2024-01-30,2024
+smp|24030900,Für ein nachhaltiges Morgen,event,,2024-01-14,2024
+smp|24036000,Almosen oder Augenhöhe,event,,2024-01-12,2024
+smp|24038000,Das oft vergessene Land mitten in Europa,event,,2024-01-11,2024
+smp|23032000,6 Monate Deutsche Sicherheitsstrategie,event,,2023-12-17,2023
+smp|23031502,Ursachen gesellschaftlicher Spaltung und dem Erstarken populistischer Bewegungen - und was wir dagegen tun können,event,,2023-12-13,2023
+smp|23110500,Miteinander über Flucht sprechen,event,,2023-12-06,2023
+smp|23031501,Emotionen und politischer Zusammenhalt,event,,2023-12-05,2023
+smp|23031900,Klimakommunikation,event,,2023-11-28,2023
+smp|23031500,Politik für das Wohlergehen der Menschen?,event,,2023-11-22,2023
+smp|23031800,Nachhaltige Landwirtschaft,event,,2023-11-14,2023
+smp|23038100,9. Kolloquium Neurologische Forschung,event,,2023-11-14,2023
+smp|23031700,Grenzübergreifende Nachhaltigkeit: Europas Grüner Deal und seine Auswirkungen auf den globalen Süden,event,,2023-11-13,2023
+smp|23031600,Social Climate Fund – Wie gelingt eine sozial gerechte und grüne Transformation?,event,,2023-11-07,2023
+smp|23030800,Effektiver Altruismus,event,,2023-11-02,2023
+smp|23031301,"Mehr als nur Klima, aber immer noch zu wenig?",event,,2023-11-01,2023
+smp|23031100,"Herr Röntgen, was halten Sie von KI?",event,,2023-10-26,2023
+smp|23039933,Risiken im Zeitalter der KI: Gesellschaftliche Konflikte und Governance,event,,2023-10-17,2023
+smp|23039932,"Kurzfristige Lösungen, langfristige Probleme: Die verpasste Gelegenheit einer zukunftsweisenden Flüchtlingspolitik",event,,2023-10-03,2023
+smp|23031000,LWWS XI,event,,2023-09-28,2023
+smp|23039931,Resilienz für Europa und Deutschland: Was ist zu tun?,event,,2023-09-19,2023
+smp|23030673,Steine machen Programm,event,,2023-08-30,2023
+smp|23030200,Grenzüberschreitungen,event,,2023-08-24,2023
+smp|23030500,Werkzeugkasten der theoretischen Physik,event,,2023-06-07,2023
+smp|23038000,Queerstifti-Bundestreffen 2023,event,,2023-05-25,2023
+smp|23110200,Exkursion nach Georgien,event,,2023-05-20,2023
+smp|23030300,Zukunftswege der Landwirtschaft,event,,2023-05-18,2023
+smp|23030600,Eine kurze Klimageschichte und die Rolle der Wälder in der Klimakrise,event,,2023-05-10,2023
+smp|23030400,Ethische Konzepte und Fragestellungen in der Medizin,event,,2023-05-04,2023
+smp|23030900,Die Gemeinwohl-Ökonomie,event,,2023-04-10,2023
+smp|23110300,"Israel - Gelobtes Land, umkämpftes Land",event,,2023-04-09,2023
+smp|23797979,Planetare Gesundheit - Wie sieht eine Ernährungswende aus?,event,,2023-02-22,2023
+smp|23030100,Der Europäische Green Deal – Fit for 55?,event,,2023-02-02,2023
+smp|22033700,Kinderschutz als gesamtgesellschaftliche Aufgabe,event,,2022-11-17,2022
+smp|22110200,"Gefeiert, gehört, ignoriert oder gehasst",event,,2022-11-16,2022
+smp|22034300,Ein Blick in die Kugel,event,,2022-10-13,2022
+smp|22038900,Kolloquium Neurologische Forschung,event,,2022-10-13,2022
+smp|22999816,Militärstrategisches Kalkül bewaffneter Konflikte,event,,2022-10-10,2022
+smp|22038600,Queer Academy,event,,2022-09-24,2022
+smp|22034700,Von Platon bis Nietzsche,event,,2022-09-22,2022
+smp|22033800,Nackt verpackt,event,,2022-09-01,2022
+smp|22139100,Sexuell befreit?,event,,2022-09-01,2022
+smp|22034200,Artistic Research und das Forschen an Dingen,event,,2022-08-31,2022
+smp|22033300,Safeguarding Humanity's Longterm Future,event,,2022-08-25,2022
+smp|22032700,Nachhaltigkeitsakademie,event,,2022-08-18,2022
+smp|22033900,Menschliche Echoortung,event,,2022-08-18,2022
+smp|22030000,Kunst und Design im Gegenstandslosen,event,,2022-08-17,2022
+smp|22034000,Männlichkeit(en),event,,2022-07-28,2022
+smp|20030100,Internet Governance,event,,2022-07-25,2022
+smp|22034500,Wärmepumpe/-wende,event,,2022-06-22,2022
+smp|22039000,Strukturwandel in der Lausitz,event,,2022-06-22,2022
+smp|22032900,10. Aachener Kongress,event,,2022-06-16,2022
+smp|22032500,Ästhetik der Krise,event,,2022-06-09,2022
+smp|22033600,Effektiver Altruismus,event,,2022-06-09,2022
+smp|22034400,Für ein nachhaltiges Morgen,event,,2022-06-08,2022
+smp|22038800,Queerstifti-Bundestreffen 2022,event,,2022-06-02,2022
+smp|22033500,Wahlverhalten in Ostdeutschland,event,,2022-06-01,2022
+smp|22032400,"Gehörlosenkultur: Sprache, Identität, Gemeinschaft",event,,2022-05-26,2022
+smp|22038700,Lebenswissenschaftliches Wochenendseminar X.2,event,,2022-05-25,2022
+smp|22034100,Windkraft in die Landschaft integrieren?,event,,2022-05-17,2022
+smp|22032800,Skills für moderne Mediziner:innen,event,,2022-05-05,2022
+smp|22039996,Aktueller Weltklimabericht,event,,2022-04-12,2022
+smp|22032600,(Wie) Kann K.I. Kunst?,event,,2022-04-07,2022
+smp|22030011,Akademie Datenschutz,event,,2022-04-02,2022
+smp|21033100,Krieg im Namen der Menschlichkeit?,event,,2022-03-02,2022
+smp|21030600,Würzburger Winterakademie 2021: Mythos und Moderne,event,,2021-12-02,2021
+smp|21033000,Sexismus in der Wissenschaft,event,,2021-11-18,2021
+smp|21032900,SmP-Hackathon: Gamifying Science,event,,2021-11-14,2021
+smp|21032500,Game Studies,event,,2021-11-10,2021
+smp|21032800,Antiziganismus – Formen und Widerstand,event,,2021-11-04,2021
+smp|21032700,Digital Literacy,event,,2021-10-18,2021
+smp|21038200,Sexuell befreit?! Die (Ent)Tabuisierung von Sexualität in der modernen Gesellschaft,event,,2021-10-13,2021
+smp|21030100,Kinderschutz als unsere gesamtgesellschaftliche Aufgabe,event,,2021-10-03,2021
+smp|21032600,Epigenetik und Gesundheit,event,,2021-09-09,2021
+smp|21031900,Über das Sterben sprechen,event,,2021-09-07,2021
+smp|21038400,Kolloquium Neurologische Forschung 2021,event,,2021-09-02,2021
+smp|21032200,Wissenschaftskommunikation - Praktisch Gedacht,event,,2021-09-01,2021
+smp|21038500,Queerstifti-Camp 2021,event,,2021-08-26,2021
+smp|21032000,In vitro Veritas,event,,2021-06-17,2021
+smp|21030800,9. Aachener Kongress: Glück,event,,2021-06-10,2021
+smp|21032100,You're never alone: Höhepunkte der Infektionsbiologie,event,,2021-06-03,2021
+smp|21031100,Schläfst du noch oder träumst du schon?,event,,2021-05-30,2021
+smp|21038300,Queerstifti-Bundestreffen 2021: Queertopia,event,,2021-05-20,2021
+smp|21030400,Bild-Macht-Geschichte,event,,2021-05-13,2021
+smp|21031800,Digitalisierung und Nutzung von Daten im Gesundheitswesen der Zukunft,event,,2021-05-02,2021
+smp|21031707,"Journalismus, Nachrichtenmedien & Demokratie im Zeitalter von Big Data und KI",event,,2021-04-28,2021
+smp|21031600,Stipendiatische Nachhaltigkeitsakademie 2021,event,,2021-04-25,2021
+smp|21030701,Visible Together,event,,2021-03-18,2021
+smp|21031500,Digitaler Zwilling – die Entwicklung eines Phänomens,event,,2021-03-07,2021
+smp|21031400,Quanten-resistente Kryptographie auf dem Weg in die Praxis,event,,2021-03-03,2021
+smp|21030700,Visible Together,event,,2021-03-02,2021
+smp|21031200,Vis omnia vincit?,event,,2021-02-14,2021
+smp|20031500,Entwicklungszusammenarbeit auf Augenhöhe?,event,,2021-01-28,2021
+smp|21030200,Aktuelle Herausforderungen in den Geistes- und Sozialwissenschaften,event,,2021-01-21,2021
+smp|21031300,GAIA-X – Eine vernetzte Dateninfrastruktur als Grundlage eines europäischen digitalen Ökosystems,event,,2021-01-19,2021
+smp|20032100,Sustainability in the Information Age,event,,2021-01-13,2021
+smp|21030900,Secure Software,event,,2021-01-07,2021
+smp|20031901,"Cybersecurity: Eine Herausforderung für Staat, Wirtschaft und Gesellschaft",event,,2020-12-10,2020
+smp|20031400,Klimagerechtigkeit,event,,2020-11-22,2020
+smp|20031300,Bildungsgerechtigkeit im digitalen Zeitalter,event,,2020-11-20,2020
+smp|20031900,Algorithmic Bias,event,,2020-11-18,2020
+smp|20031600,Die Rolle indigener Frauen im Kampf um das Amazonasgebiet,event,,2020-11-10,2020
+smp|20031800,Understanding Digital Platforms,event,,2020-10-25,2020
+smp|21031700,Technologierecht – von transparenten Menschen und selbstfahrenden Autos,event,,2020-10-21,2020
+smp|20031200,Im Zeichen der Wissenschaft?,event,,2020-10-08,2020
+smp|20031100,Nie wieder Völkermord,event,,2020-09-17,2020
+smp|20031000,e-Tour zu nachhaltigen Energiespeichern und Mobilität in Niedersachsen,event,,2020-09-16,2020
+smp|20039100,Kolloquium neurologische Forschung,event,,2020-09-10,2020

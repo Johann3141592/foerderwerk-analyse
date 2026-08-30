@@ -1,0 +1,8 @@
+﻿Source,Target,Type,Weight,n_cooccur,jaccard
+buzzword|Gesundheit / Medizin,buzzword|Nachhaltigkeit / Umwelt,Undirected,0.1,1,0.5
+buzzword|Arbeit / Arbeitswelt,buzzword|Digitalisierung,Undirected,0.1,1,0.5
+buzzword|Arbeit / Arbeitswelt,buzzword|Kultur / Kunst,Undirected,0.1,1,1.0
+buzzword|Digitalisierung,buzzword|Kultur / Kunst,Undirected,0.1,1,0.5
+buzzword|Gesundheit / Medizin,buzzword|Klima,Undirected,0.1,1,0.5
+buzzword|Gesundheit / Medizin,buzzword|Migration / Flucht,Undirected,0.1,1,0.5
+buzzword|Klima,buzzword|Migration / Flucht,Undirected,0.1,1,1.0

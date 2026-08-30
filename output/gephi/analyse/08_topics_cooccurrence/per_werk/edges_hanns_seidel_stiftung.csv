@@ -1,0 +1,7 @@
+﻿Source,Target,Type,Weight,n_cooccur,jaccard
+topic|Gesundheit & Pflege,topic|Umwelt & Natur,Undirected,0.2,2,1.0
+topic|Digitalisierung,topic|Social Media,Undirected,0.1,1,1.0
+topic|Gesundheit & Pflege,topic|Hochschule & Wissenschaft,Undirected,0.1,1,0.5
+topic|Hochschule & Wissenschaft,topic|Umwelt & Natur,Undirected,0.1,1,0.5
+topic|Gesundheit & Pflege,topic|Klimakrise,Undirected,0.1,1,0.5
+topic|Klimakrise,topic|Umwelt & Natur,Undirected,0.1,1,0.5

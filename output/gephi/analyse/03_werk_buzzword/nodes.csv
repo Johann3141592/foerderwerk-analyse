@@ -1,0 +1,32 @@
+﻿Id,Label,type,color,n_events,n_werke,start_jahr,end_jahr
+werk|Avicenna-Studienwerk,Avicenna-Studienwerk,werk,#7F7F7F,219,,2015,2022
+werk|Cusanuswerk,Cusanuswerk,werk,#9C755F,2,,,
+werk|Ernst-Ludwig-Ehrlich-Studienwerk (ELES),Ernst-Ludwig-Ehrlich-Studienwerk (ELES),werk,#17BECF,8,,2025,2027
+werk|Evangelisches Studienwerk Villigst,Evangelisches Studienwerk Villigst,werk,#BCBD22,203,,2024,2026
+werk|Friedrich-Ebert-Stiftung,Friedrich-Ebert-Stiftung,werk,#9467BD,249,,2022,2027
+werk|Friedrich-Naumann-Stiftung,Friedrich-Naumann-Stiftung,werk,#2CA02C,2546,,2020,2026
+werk|Hanns-Seidel-Stiftung,Hanns-Seidel-Stiftung,werk,#8C564B,10,,2026,2026
+werk|Hans-Böckler-Stiftung,Hans-Böckler-Stiftung,werk,#E377C2,9,,2026,2026
+werk|Heinrich-Böll-Stiftung,Heinrich-Böll-Stiftung,werk,#FF7F0E,1132,,2015,2026
+werk|Rosa-Luxemburg-Stiftung,Rosa-Luxemburg-Stiftung,werk,#D62728,802,,2017,2026
+werk|Studienstiftung des deutschen Volkes,Studienstiftung des deutschen Volkes,werk,#1F77B4,1846,,2020,2027
+buzzword|KI / Künstl. Intelligenz,KI / Künstl. Intelligenz,buzzword,#F58518,268,9,,
+buzzword|Klima,Klima,buzzword,#F58518,579,9,,
+buzzword|Krieg / Konflikt,Krieg / Konflikt,buzzword,#F58518,1258,8,,
+buzzword|Demokratie,Demokratie,buzzword,#F58518,1236,9,,
+buzzword|Europa,Europa,buzzword,#F58518,1139,9,,
+buzzword|Energie,Energie,buzzword,#F58518,396,9,,
+buzzword|Migration / Flucht,Migration / Flucht,buzzword,#F58518,886,9,,
+buzzword|Gender / Feminismus,Gender / Feminismus,buzzword,#F58518,865,9,,
+buzzword|Digitalisierung,Digitalisierung,buzzword,#F58518,759,10,,
+buzzword|Nachhaltigkeit / Umwelt,Nachhaltigkeit / Umwelt,buzzword,#F58518,534,9,,
+buzzword|Leistung / Meritokratie,Leistung / Meritokratie,buzzword,#F58518,216,8,,
+buzzword|Verantwortung / Ethik,Verantwortung / Ethik,buzzword,#F58518,474,8,,
+buzzword|China,China,buzzword,#F58518,241,7,,
+buzzword|Wirtschaft,Wirtschaft,buzzword,#F58518,1321,9,,
+buzzword|Religion / Glaube,Religion / Glaube,buzzword,#F58518,474,8,,
+buzzword|Bildung / Universität,Bildung / Universität,buzzword,#F58518,2127,10,,
+buzzword|Gesundheit / Medizin,Gesundheit / Medizin,buzzword,#F58518,592,10,,
+buzzword|Kultur / Kunst,Kultur / Kunst,buzzword,#F58518,1661,11,,
+buzzword|Recht / Justiz,Recht / Justiz,buzzword,#F58518,432,8,,
+buzzword|Arbeit / Arbeitswelt,Arbeit / Arbeitswelt,buzzword,#F58518,2810,10,,

@@ -1,0 +1,46 @@
+﻿Source,Target,Type,Weight,n_cooccur,jaccard
+buzzword|Arbeit / Arbeitswelt,buzzword|Bildung / Universität,Undirected,1.0,2,1.0
+buzzword|Arbeit / Arbeitswelt,buzzword|Digitalisierung,Undirected,1.0,2,1.0
+buzzword|Arbeit / Arbeitswelt,buzzword|Europa,Undirected,1.0,2,1.0
+buzzword|Arbeit / Arbeitswelt,buzzword|Kultur / Kunst,Undirected,1.0,2,1.0
+buzzword|Bildung / Universität,buzzword|Digitalisierung,Undirected,1.0,2,1.0
+buzzword|Bildung / Universität,buzzword|Europa,Undirected,1.0,2,1.0
+buzzword|Bildung / Universität,buzzword|Kultur / Kunst,Undirected,1.0,2,1.0
+buzzword|Digitalisierung,buzzword|Europa,Undirected,1.0,2,1.0
+buzzword|Digitalisierung,buzzword|Kultur / Kunst,Undirected,1.0,2,1.0
+buzzword|Europa,buzzword|Kultur / Kunst,Undirected,1.0,2,1.0
+buzzword|Arbeit / Arbeitswelt,buzzword|Gender / Feminismus,Undirected,0.5,1,0.5
+buzzword|Arbeit / Arbeitswelt,buzzword|Gesundheit / Medizin,Undirected,0.5,1,0.5
+buzzword|Arbeit / Arbeitswelt,buzzword|Migration / Flucht,Undirected,0.5,1,0.5
+buzzword|Arbeit / Arbeitswelt,buzzword|Religion / Glaube,Undirected,0.5,1,0.5
+buzzword|Arbeit / Arbeitswelt,buzzword|Verantwortung / Ethik,Undirected,0.5,1,0.5
+buzzword|Bildung / Universität,buzzword|Gender / Feminismus,Undirected,0.5,1,0.5
+buzzword|Bildung / Universität,buzzword|Gesundheit / Medizin,Undirected,0.5,1,0.5
+buzzword|Bildung / Universität,buzzword|Migration / Flucht,Undirected,0.5,1,0.5
+buzzword|Bildung / Universität,buzzword|Religion / Glaube,Undirected,0.5,1,0.5
+buzzword|Bildung / Universität,buzzword|Verantwortung / Ethik,Undirected,0.5,1,0.5
+buzzword|Digitalisierung,buzzword|Gender / Feminismus,Undirected,0.5,1,0.5
+buzzword|Digitalisierung,buzzword|Gesundheit / Medizin,Undirected,0.5,1,0.5
+buzzword|Digitalisierung,buzzword|Migration / Flucht,Undirected,0.5,1,0.5
+buzzword|Digitalisierung,buzzword|Religion / Glaube,Undirected,0.5,1,0.5
+buzzword|Digitalisierung,buzzword|Verantwortung / Ethik,Undirected,0.5,1,0.5
+buzzword|Europa,buzzword|Gender / Feminismus,Undirected,0.5,1,0.5
+buzzword|Europa,buzzword|Gesundheit / Medizin,Undirected,0.5,1,0.5
+buzzword|Europa,buzzword|Migration / Flucht,Undirected,0.5,1,0.5
+buzzword|Europa,buzzword|Religion / Glaube,Undirected,0.5,1,0.5
+buzzword|Europa,buzzword|Verantwortung / Ethik,Undirected,0.5,1,0.5
+buzzword|Gender / Feminismus,buzzword|Gesundheit / Medizin,Undirected,0.5,1,1.0
+buzzword|Gender / Feminismus,buzzword|Kultur / Kunst,Undirected,0.5,1,0.5
+buzzword|Gender / Feminismus,buzzword|Migration / Flucht,Undirected,0.5,1,1.0
+buzzword|Gender / Feminismus,buzzword|Religion / Glaube,Undirected,0.5,1,1.0
+buzzword|Gender / Feminismus,buzzword|Verantwortung / Ethik,Undirected,0.5,1,1.0
+buzzword|Gesundheit / Medizin,buzzword|Kultur / Kunst,Undirected,0.5,1,0.5
+buzzword|Gesundheit / Medizin,buzzword|Migration / Flucht,Undirected,0.5,1,1.0
+buzzword|Gesundheit / Medizin,buzzword|Religion / Glaube,Undirected,0.5,1,1.0
+buzzword|Gesundheit / Medizin,buzzword|Verantwortung / Ethik,Undirected,0.5,1,1.0
+buzzword|Kultur / Kunst,buzzword|Migration / Flucht,Undirected,0.5,1,0.5
+buzzword|Kultur / Kunst,buzzword|Religion / Glaube,Undirected,0.5,1,0.5
+buzzword|Kultur / Kunst,buzzword|Verantwortung / Ethik,Undirected,0.5,1,0.5
+buzzword|Migration / Flucht,buzzword|Religion / Glaube,Undirected,0.5,1,1.0
+buzzword|Migration / Flucht,buzzword|Verantwortung / Ethik,Undirected,0.5,1,1.0
+buzzword|Religion / Glaube,buzzword|Verantwortung / Ethik,Undirected,0.5,1,1.0

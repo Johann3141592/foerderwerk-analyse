@@ -1,0 +1,446 @@
+[
+  {
+    "werk": "COMBINED (alle)",
+    "events": 7277,
+    "skipped": false,
+    "n_topics": 96,
+    "noise": 0.3629,
+    "top_topics": [
+      {
+        "topic": 0,
+        "name": "0_Women's history and feminism",
+        "count": 386
+      },
+      {
+        "topic": 1,
+        "name": "1_Antisemitism in Germany",
+        "count": 228
+      },
+      {
+        "topic": 2,
+        "name": "2_Ukraine war support",
+        "count": 157
+      },
+      {
+        "topic": 3,
+        "name": "3_Community events and discussions",
+        "count": 136
+      },
+      {
+        "topic": 4,
+        "name": "4_China's economic rise",
+        "count": 124
+      },
+      {
+        "topic": 5,
+        "name": "5_AI and society",
+        "count": 112
+      },
+      {
+        "topic": 6,
+        "name": "6_Studienstiftung Jubiläumsfeier",
+        "count": 111
+      },
+      {
+        "topic": 7,
+        "name": "7_Refugee accommodation art project",
+        "count": 101
+      },
+      {
+        "topic": 8,
+        "name": "8_Urban history and city tours",
+        "count": 97
+      },
+      {
+        "topic": 9,
+        "name": "9_Digitalization and society",
+        "count": 97
+      },
+      {
+        "topic": 10,
+        "name": "10_Political rhetoric training",
+        "count": 97
+      },
+      {
+        "topic": 11,
+        "name": "11_Europe geopolitics and integration",
+        "count": 89
+      }
+    ],
+    "folder": "year-all_werk-all"
+  },
+  {
+    "werk": "Friedrich-Naumann-Stiftung",
+    "events": 2546,
+    "skipped": false,
+    "n_topics": 43,
+    "noise": 0.3943,
+    "top_topics": [
+      {
+        "topic": 0,
+        "name": "0_German city walking tours",
+        "count": 96
+      },
+      {
+        "topic": 1,
+        "name": "1_Persuasive political communication training",
+        "count": 93
+      },
+      {
+        "topic": 2,
+        "name": "2_Women in politics",
+        "count": 78
+      },
+      {
+        "topic": 3,
+        "name": "3_Ukraine war and support",
+        "count": 76
+      },
+      {
+        "topic": 4,
+        "name": "4_Antisemitism in German rap",
+        "count": 56
+      },
+      {
+        "topic": 5,
+        "name": "5_Stauffenberg assassination legacy",
+        "count": 53
+      },
+      {
+        "topic": 6,
+        "name": "6_China's Global Influence",
+        "count": 53
+      },
+      {
+        "topic": 7,
+        "name": "7_Political newcomer training",
+        "count": 52
+      },
+      {
+        "topic": 8,
+        "name": "8_Political education events",
+        "count": 52
+      },
+      {
+        "topic": 9,
+        "name": "9_Liberal democracy and freedom",
+        "count": 49
+      },
+      {
+        "topic": 10,
+        "name": "10_Middle East conflict",
+        "count": 47
+      },
+      {
+        "topic": 11,
+        "name": "11_Jewish life and history",
+        "count": 46
+      }
+    ],
+    "folder": "year-all_werk-friedrich-naumann-stiftung"
+  },
+  {
+    "werk": "Studienstiftung des deutschen Volkes",
+    "events": 1846,
+    "skipped": false,
+    "n_topics": 28,
+    "noise": 0.1668,
+    "top_topics": [
+      {
+        "topic": 0,
+        "name": "0_EU climate policy events",
+        "count": 169
+      },
+      {
+        "topic": 1,
+        "name": "1_100th anniversary events",
+        "count": 145
+      },
+      {
+        "topic": 2,
+        "name": "2_Health and biomedicine",
+        "count": 138
+      },
+      {
+        "topic": 3,
+        "name": "3_Career development events",
+        "count": 105
+      },
+      {
+        "topic": 4,
+        "name": "4_Democratic and legal challenges",
+        "count": 94
+      },
+      {
+        "topic": 5,
+        "name": "5_Global governance challenges",
+        "count": 73
+      },
+      {
+        "topic": 6,
+        "name": "6_AI & Society",
+        "count": 71
+      },
+      {
+        "topic": 7,
+        "name": "7_China's Global Role",
+        "count": 67
+      },
+      {
+        "topic": 8,
+        "name": "8_Digital transformation and society",
+        "count": 63
+      },
+      {
+        "topic": 9,
+        "name": "9_Migration and European-African relations",
+        "count": 58
+      },
+      {
+        "topic": 10,
+        "name": "10_Intercultural training programs",
+        "count": 52
+      },
+      {
+        "topic": 11,
+        "name": "11_Art, mathematics, and aesthetics",
+        "count": 45
+      }
+    ],
+    "folder": "year-all_werk-studienstiftung-des-deutschen-volkes"
+  },
+  {
+    "werk": "Heinrich-Böll-Stiftung",
+    "events": 1383,
+    "skipped": false,
+    "n_topics": 17,
+    "noise": 0.3153,
+    "top_topics": [
+      {
+        "topic": 0,
+        "name": "0_Communication and presentation skills",
+        "count": 197
+      },
+      {
+        "topic": 1,
+        "name": "1_Feminist activism and gender equality",
+        "count": 121
+      },
+      {
+        "topic": 2,
+        "name": "2_Gedenken und Erinnerungskultur",
+        "count": 97
+      },
+      {
+        "topic": 3,
+        "name": "3_Threats to democracy",
+        "count": 67
+      },
+      {
+        "topic": 4,
+        "name": "4_Klimakrise und Lösungen",
+        "count": 66
+      },
+      {
+        "topic": 5,
+        "name": "5_Anti-racism training",
+        "count": 65
+      },
+      {
+        "topic": 6,
+        "name": "6_Sustainable urban development",
+        "count": 51
+      },
+      {
+        "topic": 7,
+        "name": "7_Film festival screenings",
+        "count": 45
+      },
+      {
+        "topic": 8,
+        "name": "8_Sustainable agriculture events",
+        "count": 44
+      },
+      {
+        "topic": 9,
+        "name": "9_Urban revitalization and culture",
+        "count": 40
+      },
+      {
+        "topic": 10,
+        "name": "10_Democracy training camps",
+        "count": 26
+      },
+      {
+        "topic": 11,
+        "name": "11_Russia-Ukraine war",
+        "count": 26
+      }
+    ],
+    "folder": "year-all_werk-heinrich-boell-stiftung"
+  },
+  {
+    "werk": "Rosa-Luxemburg-Stiftung",
+    "events": 802,
+    "skipped": false,
+    "n_topics": 11,
+    "noise": 0.308,
+    "top_topics": [
+      {
+        "topic": 0,
+        "name": "0_Marx and capitalism",
+        "count": 191
+      },
+      {
+        "topic": 1,
+        "name": "1_Historical political events",
+        "count": 72
+      },
+      {
+        "topic": 2,
+        "name": "2_Feministischer Antimilitarismus und Lesekreise",
+        "count": 63
+      },
+      {
+        "topic": 3,
+        "name": "3_Political education seminars",
+        "count": 49
+      },
+      {
+        "topic": 4,
+        "name": "4_Right-wing extremism and counter-movements",
+        "count": 47
+      },
+      {
+        "topic": 5,
+        "name": "5_German November Revolution",
+        "count": 29
+      },
+      {
+        "topic": 6,
+        "name": "6_Migration and asylum rights",
+        "count": 25
+      },
+      {
+        "topic": 7,
+        "name": "7_Kurdistan and Armenian Genocide",
+        "count": 23
+      },
+      {
+        "topic": 8,
+        "name": "8_Rosa Luxemburg and historical films",
+        "count": 20
+      },
+      {
+        "topic": 9,
+        "name": "9_NATO and Militarization",
+        "count": 18
+      },
+      {
+        "topic": 10,
+        "name": "10_German urban development",
+        "count": 18
+      }
+    ],
+    "folder": "year-all_werk-rosa-luxemburg-stiftung"
+  },
+  {
+    "werk": "Friedrich-Ebert-Stiftung",
+    "events": 249,
+    "skipped": false,
+    "n_topics": 4,
+    "noise": 0.2008,
+    "top_topics": [
+      {
+        "topic": 0,
+        "name": "0_Political education seminars",
+        "count": 68
+      },
+      {
+        "topic": 1,
+        "name": "1_Political cultural events",
+        "count": 67
+      },
+      {
+        "topic": 2,
+        "name": "2_Political education seminars",
+        "count": 42
+      },
+      {
+        "topic": 3,
+        "name": "3_KI-Training-Seminare",
+        "count": 22
+      }
+    ],
+    "folder": "year-all_werk-friedrich-ebert-stiftung"
+  },
+  {
+    "werk": "Avicenna-Studienwerk",
+    "events": 219,
+    "skipped": false,
+    "n_topics": 2,
+    "noise": 0.0822,
+    "top_topics": [
+      {
+        "topic": 0,
+        "name": "0_Islamic theology events",
+        "count": 133
+      },
+      {
+        "topic": 1,
+        "name": "1_Refugee children engagement projects",
+        "count": 68
+      }
+    ],
+    "folder": "year-all_werk-avicenna-studienwerk"
+  },
+  {
+    "werk": "Evangelisches Studienwerk Villigst",
+    "events": 203,
+    "skipped": false,
+    "n_topics": 3,
+    "noise": 0.1626,
+    "top_topics": [
+      {
+        "topic": 0,
+        "name": "0_Seminar on housing crisis",
+        "count": 134
+      },
+      {
+        "topic": 1,
+        "name": "1_Youth delegations & climate conferences",
+        "count": 19
+      },
+      {
+        "topic": 2,
+        "name": "2_Villigster scholarship selection process",
+        "count": 17
+      }
+    ],
+    "folder": "year-all_werk-evangelisches-studienwerk-villigst"
+  },
+  {
+    "werk": "Hanns-Seidel-Stiftung",
+    "events": 10,
+    "skipped": true,
+    "folder": "year-all_werk-hanns-seidel-stiftung"
+  },
+  {
+    "werk": "Hans-Böckler-Stiftung",
+    "events": 9,
+    "skipped": true,
+    "folder": "year-all_werk-hans-boeckler-stiftung"
+  },
+  {
+    "werk": "Ernst-Ludwig-Ehrlich-Studienwerk (ELES)",
+    "events": 8,
+    "skipped": true,
+    "folder": "year-all_werk-ernst-ludwig-ehrlich-studienwerk-eles"
+  },
+  {
+    "werk": "Cusanuswerk",
+    "events": 2,
+    "skipped": true,
+    "folder": "year-all_werk-cusanuswerk"
+  }
+]

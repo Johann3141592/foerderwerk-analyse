@@ -1,0 +1,1228 @@
+﻿Source,Target,Type,Weight
+ort|Online,buzzword|Arbeit / Arbeitswelt,Undirected,233
+ort|Online,buzzword|Bildung / Universität,Undirected,202
+ort|Online,buzzword|Digitalisierung,Undirected,167
+ort|Online,buzzword|Wirtschaft,Undirected,105
+ort|Online,buzzword|Kultur / Kunst,Undirected,95
+ort|Online,buzzword|Europa,Undirected,90
+ort|Roggenburg,buzzword|Arbeit / Arbeitswelt,Undirected,69
+ort|Plön,buzzword|Arbeit / Arbeitswelt,Undirected,68
+ort|Weimar,buzzword|Arbeit / Arbeitswelt,Undirected,67
+ort|Online,buzzword|Krieg / Konflikt,Undirected,64
+ort|Weimar,buzzword|Kultur / Kunst,Undirected,58
+ort|Weimar,buzzword|Bildung / Universität,Undirected,57
+ort|Online,buzzword|Klima,Undirected,55
+ort|Roggenburg,buzzword|Bildung / Universität,Undirected,51
+ort|Online,buzzword|Demokratie,Undirected,50
+ort|Online,buzzword|Nachhaltigkeit / Umwelt,Undirected,49
+ort|Online,buzzword|Migration / Flucht,Undirected,47
+ort|Leysin,buzzword|Arbeit / Arbeitswelt,Undirected,46
+ort|Online,buzzword|Gesundheit / Medizin,Undirected,45
+ort|Online,buzzword|Gender / Feminismus,Undirected,44
+ort|Wien,buzzword|Arbeit / Arbeitswelt,Undirected,41
+ort|Berlin,buzzword|Arbeit / Arbeitswelt,Undirected,40
+ort|Roggenburg,buzzword|Kultur / Kunst,Undirected,38
+ort|Online,buzzword|China,Undirected,37
+ort|Berlin,buzzword|China,Undirected,36
+ort|Plön,buzzword|Bildung / Universität,Undirected,35
+ort|Leysin,buzzword|Bildung / Universität,Undirected,34
+ort|Berlin,buzzword|Bildung / Universität,Undirected,34
+ort|St. Johann im Ahrntal,buzzword|Arbeit / Arbeitswelt,Undirected,33
+ort|St. Johann im Ahrntal,buzzword|Bildung / Universität,Undirected,33
+ort|Olang,buzzword|Arbeit / Arbeitswelt,Undirected,32
+ort|Olang,buzzword|Bildung / Universität,Undirected,30
+ort|Wien,buzzword|Bildung / Universität,Undirected,29
+ort|Rot an der Rot,buzzword|Bildung / Universität,Undirected,29
+ort|Online,buzzword|Verantwortung / Ethik,Undirected,29
+ort|Berlin,buzzword|Kultur / Kunst,Undirected,29
+ort|Plön,buzzword|Wirtschaft,Undirected,27
+ort|Rot an der Rot,buzzword|Arbeit / Arbeitswelt,Undirected,27
+ort|Springe,buzzword|Arbeit / Arbeitswelt,Undirected,25
+ort|Wien,buzzword|Kultur / Kunst,Undirected,24
+ort|Online,buzzword|Energie,Undirected,24
+ort|Mannheim,buzzword|Kultur / Kunst,Undirected,24
+ort|Ljubljana,buzzword|Arbeit / Arbeitswelt,Undirected,24
+ort|Online,buzzword|KI / Künstl. Intelligenz,Undirected,24
+ort|Mannheim,buzzword|Verantwortung / Ethik,Undirected,23
+ort|Mannheim,buzzword|Wirtschaft,Undirected,23
+ort|Roggenburg,buzzword|Wirtschaft,Undirected,22
+ort|Vilnius,buzzword|Europa,Undirected,22
+ort|Neubeuern,buzzword|Bildung / Universität,Undirected,21
+ort|Wrocław,buzzword|Bildung / Universität,Undirected,21
+ort|Wrocław,buzzword|Arbeit / Arbeitswelt,Undirected,21
+ort|Berlin,buzzword|Wirtschaft,Undirected,21
+ort|Neubeuern,buzzword|Arbeit / Arbeitswelt,Undirected,20
+ort|Springe,buzzword|Bildung / Universität,Undirected,20
+ort|Disentis,buzzword|Arbeit / Arbeitswelt,Undirected,20
+ort|Ljubljana,buzzword|Bildung / Universität,Undirected,20
+ort|Verschiedene Orte,buzzword|Arbeit / Arbeitswelt,Undirected,20
+ort|Wien,buzzword|Wirtschaft,Undirected,19
+ort|Annecy,buzzword|Arbeit / Arbeitswelt,Undirected,19
+ort|Heidelberg,buzzword|Arbeit / Arbeitswelt,Undirected,18
+ort|Leysin,buzzword|Wirtschaft,Undirected,18
+ort|Rot an der Rot,buzzword|Kultur / Kunst,Undirected,18
+ort|Colditz,buzzword|Arbeit / Arbeitswelt,Undirected,18
+ort|St. Johann im Ahrntal,buzzword|Kultur / Kunst,Undirected,18
+ort|Roggenburg,buzzword|Migration / Flucht,Undirected,18
+ort|Online,buzzword|Religion / Glaube,Undirected,18
+ort|Verschiedene Orte,buzzword|Bildung / Universität,Undirected,18
+ort|Leysin,buzzword|Kultur / Kunst,Undirected,17
+ort|Olang,buzzword|Kultur / Kunst,Undirected,17
+ort|Ljubljana,buzzword|Kultur / Kunst,Undirected,17
+ort|Colditz,buzzword|Bildung / Universität,Undirected,16
+ort|Plön,buzzword|Kultur / Kunst,Undirected,16
+ort|Brixen,buzzword|Kultur / Kunst,Undirected,16
+ort|Hattingen,buzzword|Arbeit / Arbeitswelt,Undirected,16
+ort|Heidelberg,buzzword|Kultur / Kunst,Undirected,15
+ort|Brixen,buzzword|Arbeit / Arbeitswelt,Undirected,15
+ort|Roggenburg,buzzword|Nachhaltigkeit / Umwelt,Undirected,15
+ort|Leysin,buzzword|Gesundheit / Medizin,Undirected,14
+ort|Plön,buzzword|Gesundheit / Medizin,Undirected,14
+ort|Leysin,buzzword|Europa,Undirected,14
+ort|Roggenburg,buzzword|Gesundheit / Medizin,Undirected,14
+ort|Roggenburg,buzzword|Verantwortung / Ethik,Undirected,14
+ort|La Colle-sur-Loup,buzzword|Arbeit / Arbeitswelt,Undirected,14
+ort|Wroclaw,buzzword|Bildung / Universität,Undirected,14
+ort|Heidelberg,buzzword|Demokratie,Undirected,13
+ort|Leysin,buzzword|Klima,Undirected,13
+ort|Wien,buzzword|Verantwortung / Ethik,Undirected,13
+ort|Leysin,buzzword|Migration / Flucht,Undirected,13
+ort|Leysin,buzzword|Nachhaltigkeit / Umwelt,Undirected,13
+ort|St. Johann im Ahrntal,buzzword|Wirtschaft,Undirected,13
+ort|Roggenburg,buzzword|Krieg / Konflikt,Undirected,13
+ort|Berlin,buzzword|Gender / Feminismus,Undirected,13
+ort|Berlin,buzzword|Krieg / Konflikt,Undirected,13
+ort|Berlin,buzzword|Europa,Undirected,13
+ort|Disentis,buzzword|Bildung / Universität,Undirected,13
+ort|Colditz,buzzword|Kultur / Kunst,Undirected,13
+ort|Wien,buzzword|Klima,Undirected,12
+ort|Plön,buzzword|Digitalisierung,Undirected,12
+ort|Wrocław,buzzword|Kultur / Kunst,Undirected,12
+ort|Olang,buzzword|Wirtschaft,Undirected,12
+ort|Vilnius,buzzword|Bildung / Universität,Undirected,12
+ort|Plön,buzzword|Nachhaltigkeit / Umwelt,Undirected,12
+ort|Berlin,buzzword|Demokratie,Undirected,12
+ort|Annecy,buzzword|Bildung / Universität,Undirected,12
+ort|Bochum,buzzword|Demokratie,Undirected,12
+ort|Heidelberg,buzzword|Bildung / Universität,Undirected,11
+ort|Wien,buzzword|Gesundheit / Medizin,Undirected,11
+ort|Neubeuern,buzzword|Kultur / Kunst,Undirected,11
+ort|Plön,buzzword|Krieg / Konflikt,Undirected,11
+ort|Leysin,buzzword|KI / Künstl. Intelligenz,Undirected,11
+ort|Annecy,buzzword|Europa,Undirected,11
+ort|Plön,buzzword|Demokratie,Undirected,11
+ort|Roggenburg,buzzword|Demokratie,Undirected,11
+ort|Oxford,buzzword|Bildung / Universität,Undirected,11
+ort|Weimar,buzzword|Digitalisierung,Undirected,11
+ort|Online,buzzword|Leistung / Meritokratie,Undirected,11
+ort|Disentis,buzzword|Kultur / Kunst,Undirected,11
+ort|Leysin,buzzword|Krieg / Konflikt,Undirected,11
+ort|Weimar,buzzword|Migration / Flucht,Undirected,11
+ort|Weimar,buzzword|KI / Künstl. Intelligenz,Undirected,11
+ort|Wien,buzzword|Nachhaltigkeit / Umwelt,Undirected,10
+ort|Vilnius,buzzword|Kultur / Kunst,Undirected,10
+ort|Leysin,buzzword|Gender / Feminismus,Undirected,10
+ort|Colditz,buzzword|Nachhaltigkeit / Umwelt,Undirected,10
+ort|Rot an der Rot,buzzword|Demokratie,Undirected,10
+ort|Neubeuern,buzzword|Migration / Flucht,Undirected,10
+ort|Plön,buzzword|Leistung / Meritokratie,Undirected,10
+ort|Plön,buzzword|Verantwortung / Ethik,Undirected,10
+ort|Springe,buzzword|Wirtschaft,Undirected,10
+ort|Wrocław,buzzword|Europa,Undirected,10
+ort|Brixen,buzzword|Bildung / Universität,Undirected,10
+ort|Roggenburg,buzzword|Klima,Undirected,10
+ort|Köln,buzzword|Bildung / Universität,Undirected,10
+ort|Roggenburg,buzzword|Digitalisierung,Undirected,10
+ort|Ljubljana,buzzword|Europa,Undirected,10
+ort|Ljubljana,buzzword|Wirtschaft,Undirected,10
+ort|Roggenburg,buzzword|Gender / Feminismus,Undirected,10
+ort|Plön,buzzword|Klima,Undirected,10
+ort|Hattingen,buzzword|Bildung / Universität,Undirected,10
+ort|La Colle-sur-Loup,buzzword|Bildung / Universität,Undirected,10
+ort|Wroclaw,buzzword|Arbeit / Arbeitswelt,Undirected,10
+ort|Wroclaw,buzzword|Kultur / Kunst,Undirected,10
+ort|Leysin,buzzword|Verantwortung / Ethik,Undirected,9
+ort|Leysin,buzzword|Energie,Undirected,9
+ort|Rot an der Rot,buzzword|Gesundheit / Medizin,Undirected,9
+ort|Colditz,buzzword|Krieg / Konflikt,Undirected,9
+ort|Annecy,buzzword|Krieg / Konflikt,Undirected,9
+ort|Colditz,buzzword|Wirtschaft,Undirected,9
+ort|Roggenburg,buzzword|Europa,Undirected,9
+ort|Rot an der Rot,buzzword|Krieg / Konflikt,Undirected,9
+ort|Düsseldorf,buzzword|Bildung / Universität,Undirected,9
+ort|Köln,buzzword|Arbeit / Arbeitswelt,Undirected,9
+ort|Disentis,buzzword|Gesundheit / Medizin,Undirected,9
+ort|Vilnius,buzzword|Krieg / Konflikt,Undirected,9
+ort|Berlin,buzzword|Digitalisierung,Undirected,9
+ort|Weimar,buzzword|Wirtschaft,Undirected,9
+ort|Olang,buzzword|Gesundheit / Medizin,Undirected,9
+ort|La Colle-sur-Loup,buzzword|Kultur / Kunst,Undirected,9
+ort|Berlin,buzzword|Klima,Undirected,9
+ort|Neubeuern,buzzword|Wirtschaft,Undirected,8
+ort|Leysin,buzzword|Recht / Justiz,Undirected,8
+ort|Colditz,buzzword|Demokratie,Undirected,8
+ort|Oxford,buzzword|Europa,Undirected,8
+ort|St. Johann im Ahrntal,buzzword|Europa,Undirected,8
+ort|Bad Staffelstein,buzzword|Europa,Undirected,8
+ort|Wien,buzzword|Europa,Undirected,8
+ort|Colditz,buzzword|Migration / Flucht,Undirected,8
+ort|Roggenburg,buzzword|Religion / Glaube,Undirected,8
+ort|Roggenburg,buzzword|Recht / Justiz,Undirected,8
+ort|Weimar,buzzword|Krieg / Konflikt,Undirected,8
+ort|Ljubljana,buzzword|Krieg / Konflikt,Undirected,8
+ort|Ljubljana,buzzword|Migration / Flucht,Undirected,8
+ort|Roggenburg,buzzword|KI / Künstl. Intelligenz,Undirected,8
+ort|Plön,buzzword|Europa,Undirected,8
+ort|Annecy,buzzword|Kultur / Kunst,Undirected,8
+ort|Hattingen,buzzword|Kultur / Kunst,Undirected,8
+ort|Saint Jorioz,buzzword|Arbeit / Arbeitswelt,Undirected,8
+ort|Online,buzzword|Recht / Justiz,Undirected,8
+ort|Weimar,buzzword|Gesundheit / Medizin,Undirected,8
+ort|Magliaso,buzzword|Bildung / Universität,Undirected,8
+ort|Magliaso,buzzword|Arbeit / Arbeitswelt,Undirected,8
+ort|Verschiedene Orte,buzzword|Kultur / Kunst,Undirected,8
+ort|Weimar,buzzword|Gender / Feminismus,Undirected,7
+ort|Neubeuern,buzzword|Nachhaltigkeit / Umwelt,Undirected,7
+ort|Wien,buzzword|Energie,Undirected,7
+ort|Olang,buzzword|Klima,Undirected,7
+ort|Olang,buzzword|Nachhaltigkeit / Umwelt,Undirected,7
+ort|Colditz,buzzword|Klima,Undirected,7
+ort|Colditz,buzzword|Gesundheit / Medizin,Undirected,7
+ort|St. Johann im Ahrntal,buzzword|Gender / Feminismus,Undirected,7
+ort|Bad Staffelstein,buzzword|Arbeit / Arbeitswelt,Undirected,7
+ort|Annecy,buzzword|Nachhaltigkeit / Umwelt,Undirected,7
+ort|Olang,buzzword|Krieg / Konflikt,Undirected,7
+ort|St. Johann im Ahrntal,buzzword|Religion / Glaube,Undirected,7
+ort|Düsseldorf,buzzword|Arbeit / Arbeitswelt,Undirected,7
+ort|Weimar,buzzword|Klima,Undirected,7
+ort|Berlin,buzzword|Migration / Flucht,Undirected,7
+ort|Tübingen,buzzword|Bildung / Universität,Undirected,7
+ort|Disentis,buzzword|KI / Künstl. Intelligenz,Undirected,7
+ort|Ljubljana,buzzword|Digitalisierung,Undirected,7
+ort|Ljubljana,buzzword|Gesundheit / Medizin,Undirected,7
+ort|Neubeuern,buzzword|Europa,Undirected,7
+ort|St. Johann im Ahrntal,buzzword|Nachhaltigkeit / Umwelt,Undirected,7
+ort|Weimar,buzzword|Verantwortung / Ethik,Undirected,7
+ort|Hattingen,buzzword|Digitalisierung,Undirected,7
+ort|Plön,buzzword|Energie,Undirected,7
+ort|La Colle-sur-Loup,buzzword|Wirtschaft,Undirected,7
+ort|St. Johann i. Ahrntal/Südtirol,buzzword|Arbeit / Arbeitswelt,Undirected,7
+ort|Heidelberg,buzzword|Gesundheit / Medizin,Undirected,7
+ort|Bonn,buzzword|Arbeit / Arbeitswelt,Undirected,7
+ort|Neubeuern,buzzword|Demokratie,Undirected,6
+ort|Oxford,buzzword|Digitalisierung,Undirected,6
+ort|St. Johann im Ahrntal,buzzword|Digitalisierung,Undirected,6
+ort|Annecy,buzzword|Klima,Undirected,6
+ort|Leysin,buzzword|Demokratie,Undirected,6
+ort|Rot an der Rot,buzzword|Wirtschaft,Undirected,6
+ort|Olang,buzzword|Recht / Justiz,Undirected,6
+ort|Olang,buzzword|Migration / Flucht,Undirected,6
+ort|St. Johann im Ahrntal,buzzword|Leistung / Meritokratie,Undirected,6
+ort|St. Johann im Ahrntal,buzzword|Recht / Justiz,Undirected,6
+ort|Plön,buzzword|Migration / Flucht,Undirected,6
+ort|Wrocław,buzzword|Klima,Undirected,6
+ort|Springe,buzzword|Klima,Undirected,6
+ort|Springe,buzzword|Krieg / Konflikt,Undirected,6
+ort|Düsseldorf,buzzword|Kultur / Kunst,Undirected,6
+ort|Nürnberg,buzzword|Arbeit / Arbeitswelt,Undirected,6
+ort|Weimar,buzzword|Nachhaltigkeit / Umwelt,Undirected,6
+ort|Weimar,buzzword|Leistung / Meritokratie,Undirected,6
+ort|Ljubljana,buzzword|KI / Künstl. Intelligenz,Undirected,6
+ort|Plön,buzzword|KI / Künstl. Intelligenz,Undirected,6
+ort|Weimar,buzzword|Demokratie,Undirected,6
+ort|Annecy,buzzword|Wirtschaft,Undirected,6
+ort|Berlin,buzzword|Nachhaltigkeit / Umwelt,Undirected,6
+ort|Driebergen / Utrecht,buzzword|KI / Künstl. Intelligenz,Undirected,6
+ort|Regenstauf,buzzword|Kultur / Kunst,Undirected,6
+ort|Springe,buzzword|Migration / Flucht,Undirected,6
+ort|Wroclaw,buzzword|Migration / Flucht,Undirected,6
+ort|Wroclaw,buzzword|Wirtschaft,Undirected,6
+ort|Weimar,buzzword|Religion / Glaube,Undirected,6
+ort|Disentis/Mustér,buzzword|Arbeit / Arbeitswelt,Undirected,6
+ort|München,buzzword|Kultur / Kunst,Undirected,6
+ort|St. Johann,buzzword|Arbeit / Arbeitswelt,Undirected,6
+ort|St. Johann,buzzword|Bildung / Universität,Undirected,6
+ort|Neubeuern,buzzword|Gesundheit / Medizin,Undirected,5
+ort|Wien,buzzword|Krieg / Konflikt,Undirected,5
+ort|Wien,buzzword|Recht / Justiz,Undirected,5
+ort|Vilnius,buzzword|Wirtschaft,Undirected,5
+ort|St. Johann im Ahrntal,buzzword|Klima,Undirected,5
+ort|Rot an der Rot,buzzword|Nachhaltigkeit / Umwelt,Undirected,5
+ort|Oxford,buzzword|Krieg / Konflikt,Undirected,5
+ort|St. Johann im Ahrntal,buzzword|KI / Künstl. Intelligenz,Undirected,5
+ort|Bad Staffelstein,buzzword|Demokratie,Undirected,5
+ort|Wrocław,buzzword|Wirtschaft,Undirected,5
+ort|Wrocław,buzzword|Nachhaltigkeit / Umwelt,Undirected,5
+ort|Bielefeld,buzzword|Kultur / Kunst,Undirected,5
+ort|Nürnberg,buzzword|Bildung / Universität,Undirected,5
+ort|Berlin,buzzword|KI / Künstl. Intelligenz,Undirected,5
+ort|Berlin,buzzword|Gesundheit / Medizin,Undirected,5
+ort|Roggenburg,buzzword|Energie,Undirected,5
+ort|Disentis,buzzword|Wirtschaft,Undirected,5
+ort|Wien,buzzword|Gender / Feminismus,Undirected,5
+ort|Neubeuern,buzzword|Religion / Glaube,Undirected,5
+ort|Zagreb,buzzword|Europa,Undirected,5
+ort|Plön,buzzword|Gender / Feminismus,Undirected,5
+ort|Valdaora di Mezzo,buzzword|Bildung / Universität,Undirected,5
+ort|Annecy,buzzword|Migration / Flucht,Undirected,5
+ort|Wrocław,buzzword|Krieg / Konflikt,Undirected,5
+ort|Disentis,buzzword|Digitalisierung,Undirected,5
+ort|Wien,buzzword|Migration / Flucht,Undirected,5
+ort|Driebergen / Utrecht,buzzword|Digitalisierung,Undirected,5
+ort|Hattingen,buzzword|Europa,Undirected,5
+ort|Hattingen,buzzword|Gesundheit / Medizin,Undirected,5
+ort|Flensburg,buzzword|Arbeit / Arbeitswelt,Undirected,5
+ort|Driebergen / Utrecht,buzzword|Kultur / Kunst,Undirected,5
+ort|Driebergen / Utrecht,buzzword|Arbeit / Arbeitswelt,Undirected,5
+ort|Plön,buzzword|Recht / Justiz,Undirected,5
+ort|Weimar,buzzword|Europa,Undirected,5
+ort|Regenstauf,buzzword|Bildung / Universität,Undirected,5
+ort|Regenstauf,buzzword|Arbeit / Arbeitswelt,Undirected,5
+ort|London,buzzword|Klima,Undirected,5
+ort|Wroclaw,buzzword|Krieg / Konflikt,Undirected,5
+ort|Wroclaw,buzzword|Gesundheit / Medizin,Undirected,5
+ort|Wroclaw,buzzword|KI / Künstl. Intelligenz,Undirected,5
+ort|Hattingen,buzzword|KI / Künstl. Intelligenz,Undirected,5
+ort|Wroclaw,buzzword|Europa,Undirected,5
+ort|Heidelberg,buzzword|Verantwortung / Ethik,Undirected,5
+ort|St. Johann i. Ahrntal/Südtirol,buzzword|Bildung / Universität,Undirected,5
+ort|St. Johann i. Ahrntal/Südtirol,buzzword|Kultur / Kunst,Undirected,5
+ort|Broadstairs,buzzword|Demokratie,Undirected,5
+ort|Obertauern,buzzword|Arbeit / Arbeitswelt,Undirected,5
+ort|Obertauern,buzzword|Europa,Undirected,5
+ort|online,buzzword|Arbeit / Arbeitswelt,Undirected,5
+ort|Venedig,buzzword|Kultur / Kunst,Undirected,5
+ort|Heidelberg,buzzword|Europa,Undirected,5
+ort|Verschiedene Orte,buzzword|Migration / Flucht,Undirected,5
+ort|Verschiedene Orte,buzzword|Krieg / Konflikt,Undirected,5
+ort|Oxford,buzzword|Kultur / Kunst,Undirected,4
+ort|St. Johann im Ahrntal,buzzword|Gesundheit / Medizin,Undirected,4
+ort|Wrocław,buzzword|KI / Künstl. Intelligenz,Undirected,4
+ort|Rot an der Rot,buzzword|Migration / Flucht,Undirected,4
+ort|Wien,buzzword|China,Undirected,4
+ort|Rot an der Rot,buzzword|KI / Künstl. Intelligenz,Undirected,4
+ort|Olang,buzzword|Europa,Undirected,4
+ort|Oxford,buzzword|Klima,Undirected,4
+ort|Wrocław,buzzword|Gesundheit / Medizin,Undirected,4
+ort|Bad Staffelstein,buzzword|Bildung / Universität,Undirected,4
+ort|Springe,buzzword|Energie,Undirected,4
+ort|Springe,buzzword|Gender / Feminismus,Undirected,4
+ort|Springe,buzzword|Nachhaltigkeit / Umwelt,Undirected,4
+ort|Springe,buzzword|Verantwortung / Ethik,Undirected,4
+ort|Mannheim,buzzword|China,Undirected,4
+ort|Berlin,buzzword|Energie,Undirected,4
+ort|Roggenburg,buzzword|China,Undirected,4
+ort|Disentis,buzzword|Klima,Undirected,4
+ort|Disentis,buzzword|Energie,Undirected,4
+ort|Wien,buzzword|Digitalisierung,Undirected,4
+ort|Neubeuern,buzzword|Digitalisierung,Undirected,4
+ort|Neubeuern,buzzword|Verantwortung / Ethik,Undirected,4
+ort|Zagreb,buzzword|Migration / Flucht,Undirected,4
+ort|Rot an der Rot,buzzword|Europa,Undirected,4
+ort|Rot an der Rot,buzzword|Gender / Feminismus,Undirected,4
+ort|Valdaora di Mezzo,buzzword|Arbeit / Arbeitswelt,Undirected,4
+ort|St. Johann im Ahrntal,buzzword|Verantwortung / Ethik,Undirected,4
+ort|Annecy,buzzword|KI / Künstl. Intelligenz,Undirected,4
+ort|Annecy,buzzword|Recht / Justiz,Undirected,4
+ort|Olang,buzzword|Religion / Glaube,Undirected,4
+ort|Ljubljana,buzzword|Energie,Undirected,4
+ort|Driebergen / Utrecht,buzzword|Bildung / Universität,Undirected,4
+ort|Driebergen / Utrecht,buzzword|Europa,Undirected,4
+ort|Saint Jorioz,buzzword|Bildung / Universität,Undirected,4
+ort|Unbekannt,buzzword|Arbeit / Arbeitswelt,Undirected,4
+ort|London,buzzword|Arbeit / Arbeitswelt,Undirected,4
+ort|Rot an der Rot,buzzword|Religion / Glaube,Undirected,4
+ort|Saint Jorioz,buzzword|Digitalisierung,Undirected,4
+ort|Saint Jorioz,buzzword|Krieg / Konflikt,Undirected,4
+ort|La Colle-sur-Loup,buzzword|Nachhaltigkeit / Umwelt,Undirected,4
+ort|London,buzzword|Kultur / Kunst,Undirected,4
+ort|London,buzzword|Bildung / Universität,Undirected,4
+ort|Saint Jorioz,buzzword|Klima,Undirected,4
+ort|Saint Jorioz,buzzword|Wirtschaft,Undirected,4
+ort|Saint Jorioz,buzzword|Migration / Flucht,Undirected,4
+ort|Hattingen,buzzword|Wirtschaft,Undirected,4
+ort|Heidelberg,buzzword|Migration / Flucht,Undirected,4
+ort|St. Johann i. Ahrntal/Südtirol,buzzword|Wirtschaft,Undirected,4
+ort|Obertauern,buzzword|Kultur / Kunst,Undirected,4
+ort|Obertauern,buzzword|Bildung / Universität,Undirected,4
+ort|online,buzzword|Krieg / Konflikt,Undirected,4
+ort|online,buzzword|Migration / Flucht,Undirected,4
+ort|Heidelberg,buzzword|Digitalisierung,Undirected,4
+ort|Neudietendorf,buzzword|Arbeit / Arbeitswelt,Undirected,4
+ort|Hamburg,buzzword|Bildung / Universität,Undirected,4
+ort|Bonn,buzzword|Kultur / Kunst,Undirected,4
+ort|Heidelberg,buzzword|Krieg / Konflikt,Undirected,4
+ort|Bad Staffelstein,buzzword|Kultur / Kunst,Undirected,4
+ort|Brüssel,buzzword|Klima,Undirected,4
+ort|Brüssel,buzzword|Europa,Undirected,4
+ort|Alfter,buzzword|Arbeit / Arbeitswelt,Undirected,4
+ort|Würzburg,buzzword|Verantwortung / Ethik,Undirected,4
+ort|Würzburg,buzzword|Arbeit / Arbeitswelt,Undirected,4
+ort|St. Johann,buzzword|Religion / Glaube,Undirected,4
+ort|St. Johann,buzzword|Kultur / Kunst,Undirected,4
+ort|Magliaso,buzzword|Kultur / Kunst,Undirected,4
+ort|Magliaso,buzzword|Nachhaltigkeit / Umwelt,Undirected,4
+ort|Verschiedene Orte,buzzword|Wirtschaft,Undirected,4
+ort|Verschiedene Orte,buzzword|Nachhaltigkeit / Umwelt,Undirected,4
+ort|Verschiedene Orte,buzzword|Gesundheit / Medizin,Undirected,4
+ort|Olang,buzzword|Energie,Undirected,3
+ort|Olang,buzzword|KI / Künstl. Intelligenz,Undirected,3
+ort|Rot an der Rot,buzzword|Leistung / Meritokratie,Undirected,3
+ort|Colditz,buzzword|Europa,Undirected,3
+ort|Neubeuern,buzzword|China,Undirected,3
+ort|Springe,buzzword|KI / Künstl. Intelligenz,Undirected,3
+ort|Bad Staffelstein,buzzword|KI / Künstl. Intelligenz,Undirected,3
+ort|Bad Staffelstein,buzzword|Digitalisierung,Undirected,3
+ort|Bad Staffelstein,buzzword|Klima,Undirected,3
+ort|Bad Staffelstein,buzzword|Wirtschaft,Undirected,3
+ort|Wrocław,buzzword|Energie,Undirected,3
+ort|Oxford,buzzword|Migration / Flucht,Undirected,3
+ort|Oxford,buzzword|Nachhaltigkeit / Umwelt,Undirected,3
+ort|Bad Staffelstein,buzzword|Recht / Justiz,Undirected,3
+ort|Colditz,buzzword|Gender / Feminismus,Undirected,3
+ort|St. Johann im Ahrntal,buzzword|Krieg / Konflikt,Undirected,3
+ort|Springe,buzzword|Demokratie,Undirected,3
+ort|Brixen,buzzword|Krieg / Konflikt,Undirected,3
+ort|Düsseldorf,buzzword|Wirtschaft,Undirected,3
+ort|Weimar,buzzword|Energie,Undirected,3
+ort|Berlin,buzzword|Religion / Glaube,Undirected,3
+ort|Tübingen,buzzword|Gesundheit / Medizin,Undirected,3
+ort|Tübingen,buzzword|Arbeit / Arbeitswelt,Undirected,3
+ort|Ljubljana,buzzword|Leistung / Meritokratie,Undirected,3
+ort|Ljubljana,buzzword|Verantwortung / Ethik,Undirected,3
+ort|Neubeuern,buzzword|Energie,Undirected,3
+ort|Neubeuern,buzzword|KI / Künstl. Intelligenz,Undirected,3
+ort|Vilnius,buzzword|KI / Künstl. Intelligenz,Undirected,3
+ort|Zagreb,buzzword|Religion / Glaube,Undirected,3
+ort|Colditz,buzzword|Energie,Undirected,3
+ort|Colditz,buzzword|Leistung / Meritokratie,Undirected,3
+ort|Leysin,buzzword|Digitalisierung,Undirected,3
+ort|St. Johann im Ahrntal,buzzword|Energie,Undirected,3
+ort|Annecy,buzzword|Digitalisierung,Undirected,3
+ort|Disentis,buzzword|Nachhaltigkeit / Umwelt,Undirected,3
+ort|Annecy,buzzword|Demokratie,Undirected,3
+ort|Annecy,buzzword|Gesundheit / Medizin,Undirected,3
+ort|Wrocław,buzzword|Migration / Flucht,Undirected,3
+ort|Flensburg,buzzword|Bildung / Universität,Undirected,3
+ort|Annecy,buzzword|Gender / Feminismus,Undirected,3
+ort|Olang,buzzword|Verantwortung / Ethik,Undirected,3
+ort|Flensburg,buzzword|Nachhaltigkeit / Umwelt,Undirected,3
+ort|Flensburg,buzzword|Wirtschaft,Undirected,3
+ort|Flensburg,buzzword|Kultur / Kunst,Undirected,3
+ort|Annecy,buzzword|Verantwortung / Ethik,Undirected,3
+ort|Neubeuern,buzzword|Gender / Feminismus,Undirected,3
+ort|Neubeuern,buzzword|Leistung / Meritokratie,Undirected,3
+ort|Springe,buzzword|Gesundheit / Medizin,Undirected,3
+ort|Ljubljana,buzzword|Gender / Feminismus,Undirected,3
+ort|London,buzzword|Europa,Undirected,3
+ort|Olang,buzzword|Gender / Feminismus,Undirected,3
+ort|Rot an der Rot,buzzword|Verantwortung / Ethik,Undirected,3
+ort|Wroclaw,buzzword|Klima,Undirected,3
+ort|Rot an der Rot,buzzword|Klima,Undirected,3
+ort|Wroclaw,buzzword|Demokratie,Undirected,3
+ort|La Colle-sur-Loup,buzzword|Klima,Undirected,3
+ort|La Colle-sur-Loup,buzzword|Recht / Justiz,Undirected,3
+ort|St. Johann im Ahrntal,buzzword|Demokratie,Undirected,3
+ort|London,buzzword|Migration / Flucht,Undirected,3
+ort|Saint Jorioz,buzzword|Recht / Justiz,Undirected,3
+ort|Hattingen,buzzword|Nachhaltigkeit / Umwelt,Undirected,3
+ort|Wroclaw,buzzword|Verantwortung / Ethik,Undirected,3
+ort|Bochum,buzzword|China,Undirected,3
+ort|Obertauern,buzzword|Klima,Undirected,3
+ort|Obertauern,buzzword|Wirtschaft,Undirected,3
+ort|Barcelona,buzzword|Demokratie,Undirected,3
+ort|Genf,buzzword|Arbeit / Arbeitswelt,Undirected,3
+ort|online,buzzword|Europa,Undirected,3
+ort|Valdaora di Mezzo,buzzword|KI / Künstl. Intelligenz,Undirected,3
+ort|Düsseldorf-Oberkassel,buzzword|Arbeit / Arbeitswelt,Undirected,3
+ort|Bonn,buzzword|Bildung / Universität,Undirected,3
+ort|Leipzig,buzzword|Demokratie,Undirected,3
+ort|Leipzig,buzzword|Bildung / Universität,Undirected,3
+ort|Freiburg,buzzword|Kultur / Kunst,Undirected,3
+ort|Neubeuern/Inn,buzzword|Bildung / Universität,Undirected,3
+ort|Neubeuern/Inn,buzzword|Arbeit / Arbeitswelt,Undirected,3
+ort|Disentis/Mustér,buzzword|Bildung / Universität,Undirected,3
+ort|Disentis/Mustér,buzzword|Kultur / Kunst,Undirected,3
+ort|Leipzig,buzzword|Arbeit / Arbeitswelt,Undirected,3
+ort|Köln,buzzword|Kultur / Kunst,Undirected,3
+ort|Stuttgart,buzzword|Bildung / Universität,Undirected,3
+ort|Stuttgart,buzzword|Arbeit / Arbeitswelt,Undirected,3
+ort|Aachen,buzzword|Arbeit / Arbeitswelt,Undirected,3
+ort|Berlin,buzzword|Recht / Justiz,Undirected,3
+ort|Pullach,buzzword|Wirtschaft,Undirected,3
+ort|Würzburg,buzzword|Gesundheit / Medizin,Undirected,3
+ort|Würzburg,buzzword|Kultur / Kunst,Undirected,3
+ort|St. Johann,buzzword|Wirtschaft,Undirected,3
+ort|Magliaso,buzzword|Klima,Undirected,3
+ort|Magliaso,buzzword|Demokratie,Undirected,3
+ort|Magliaso,buzzword|Europa,Undirected,3
+ort|Magliaso,buzzword|Recht / Justiz,Undirected,3
+ort|Verschiedene Orte,buzzword|Digitalisierung,Undirected,3
+ort|Verschiedene Orte,buzzword|Europa,Undirected,3
+ort|Heidelberg,buzzword|Gender / Feminismus,Undirected,2
+ort|Heidelberg,buzzword|Recht / Justiz,Undirected,2
+ort|St. Johann im Ahrntal,buzzword|Migration / Flucht,Undirected,2
+ort|Rot an der Rot,buzzword|Energie,Undirected,2
+ort|Rot an der Rot,buzzword|Digitalisierung,Undirected,2
+ort|Neubeuern,buzzword|Recht / Justiz,Undirected,2
+ort|Oxford,buzzword|Gender / Feminismus,Undirected,2
+ort|Neubeuern,buzzword|Klima,Undirected,2
+ort|Oxford,buzzword|Gesundheit / Medizin,Undirected,2
+ort|Wien,buzzword|KI / Künstl. Intelligenz,Undirected,2
+ort|Düsseldorf,buzzword|Klima,Undirected,2
+ort|Düsseldorf,buzzword|Nachhaltigkeit / Umwelt,Undirected,2
+ort|Düsseldorf,buzzword|Verantwortung / Ethik,Undirected,2
+ort|Düsseldorf,buzzword|Gesundheit / Medizin,Undirected,2
+ort|Nürnberg,buzzword|Migration / Flucht,Undirected,2
+ort|Nürnberg,buzzword|Klima,Undirected,2
+ort|Nürnberg,buzzword|Krieg / Konflikt,Undirected,2
+ort|Nürnberg,buzzword|Nachhaltigkeit / Umwelt,Undirected,2
+ort|Nürnberg,buzzword|Verantwortung / Ethik,Undirected,2
+ort|Nürnberg,buzzword|Kultur / Kunst,Undirected,2
+ort|Berlin,buzzword|Leistung / Meritokratie,Undirected,2
+ort|Köln,buzzword|Religion / Glaube,Undirected,2
+ort|Tübingen,buzzword|KI / Künstl. Intelligenz,Undirected,2
+ort|Tübingen,buzzword|Verantwortung / Ethik,Undirected,2
+ort|Tübingen,buzzword|Wirtschaft,Undirected,2
+ort|Tübingen,buzzword|Demokratie,Undirected,2
+ort|Tübingen,buzzword|Nachhaltigkeit / Umwelt,Undirected,2
+ort|Mannheim,buzzword|Demokratie,Undirected,2
+ort|Roggenburg,buzzword|Leistung / Meritokratie,Undirected,2
+ort|Disentis,buzzword|Recht / Justiz,Undirected,2
+ort|Ljubljana,buzzword|Klima,Undirected,2
+ort|Ljubljana,buzzword|Nachhaltigkeit / Umwelt,Undirected,2
+ort|Springe,buzzword|Kultur / Kunst,Undirected,2
+ort|Wien,buzzword|Leistung / Meritokratie,Undirected,2
+ort|Vilnius,buzzword|Digitalisierung,Undirected,2
+ort|Zagreb,buzzword|Gender / Feminismus,Undirected,2
+ort|Plön,buzzword|Religion / Glaube,Undirected,2
+ort|Leysin,buzzword|China,Undirected,2
+ort|Oxford,buzzword|Verantwortung / Ethik,Undirected,2
+ort|Oxford,buzzword|China,Undirected,2
+ort|Annecy,buzzword|China,Undirected,2
+ort|Wrocław,buzzword|Demokratie,Undirected,2
+ort|Wrocław,buzzword|Digitalisierung,Undirected,2
+ort|Frankfurt/Main,buzzword|Bildung / Universität,Undirected,2
+ort|Frankfurt/Main,buzzword|Kultur / Kunst,Undirected,2
+ort|Frankfurt/Main,buzzword|Arbeit / Arbeitswelt,Undirected,2
+ort|Disentis,buzzword|Krieg / Konflikt,Undirected,2
+ort|Disentis,buzzword|Demokratie,Undirected,2
+ort|Ljubljana,buzzword|Demokratie,Undirected,2
+ort|Wrocław,buzzword|Gender / Feminismus,Undirected,2
+ort|Leysin,buzzword|Leistung / Meritokratie,Undirected,2
+ort|Hattingen,buzzword|Leistung / Meritokratie,Undirected,2
+ort|Wien,buzzword|Demokratie,Undirected,2
+ort|Driebergen / Utrecht,buzzword|Klima,Undirected,2
+ort|Driebergen / Utrecht,buzzword|Demokratie,Undirected,2
+ort|Driebergen / Utrecht,buzzword|Recht / Justiz,Undirected,2
+ort|Driebergen / Utrecht,buzzword|Verantwortung / Ethik,Undirected,2
+ort|Flensburg,buzzword|Gender / Feminismus,Undirected,2
+ort|Flensburg,buzzword|Leistung / Meritokratie,Undirected,2
+ort|Saint Jorioz,buzzword|Energie,Undirected,2
+ort|Saint Jorioz,buzzword|Gesundheit / Medizin,Undirected,2
+ort|Saint Jorioz,buzzword|Kultur / Kunst,Undirected,2
+ort|Brixen,buzzword|Religion / Glaube,Undirected,2
+ort|La Colle-sur-Loup,buzzword|KI / Künstl. Intelligenz,Undirected,2
+ort|Stuttgart,buzzword|Wirtschaft,Undirected,2
+ort|Regenstauf,buzzword|Nachhaltigkeit / Umwelt,Undirected,2
+ort|Regenstauf,buzzword|Leistung / Meritokratie,Undirected,2
+ort|Regenstauf,buzzword|Gesundheit / Medizin,Undirected,2
+ort|Regenstauf,buzzword|Recht / Justiz,Undirected,2
+ort|Springe,buzzword|Religion / Glaube,Undirected,2
+ort|Disentis,buzzword|Verantwortung / Ethik,Undirected,2
+ort|London,buzzword|Krieg / Konflikt,Undirected,2
+ort|Hattingen,buzzword|Gender / Feminismus,Undirected,2
+ort|Wroclaw,buzzword|Energie,Undirected,2
+ort|Olang,buzzword|Leistung / Meritokratie,Undirected,2
+ort|Hattingen,buzzword|Energie,Undirected,2
+ort|Vilnius,buzzword|China,Undirected,2
+ort|Wroclaw,buzzword|Digitalisierung,Undirected,2
+ort|Rot an der Rot,buzzword|Recht / Justiz,Undirected,2
+ort|La Colle-sur-Loup,buzzword|Krieg / Konflikt,Undirected,2
+ort|London,buzzword|Nachhaltigkeit / Umwelt,Undirected,2
+ort|Olang,buzzword|Demokratie,Undirected,2
+ort|La Colle-sur-Loup,buzzword|Migration / Flucht,Undirected,2
+ort|La Colle-sur-Loup,buzzword|Gesundheit / Medizin,Undirected,2
+ort|Hattingen,buzzword|Krieg / Konflikt,Undirected,2
+ort|Köln,buzzword|Wirtschaft,Undirected,2
+ort|Heidelberg,buzzword|Energie,Undirected,2
+ort|Heidelberg,buzzword|Klima,Undirected,2
+ort|St. Johann i. Ahrntal/Südtirol,buzzword|Krieg / Konflikt,Undirected,2
+ort|St. Johann i. Ahrntal/Südtirol,buzzword|Verantwortung / Ethik,Undirected,2
+ort|St. Johann i. Ahrntal/Südtirol,buzzword|Recht / Justiz,Undirected,2
+ort|St. Johann i. Ahrntal/Südtirol,buzzword|Gesundheit / Medizin,Undirected,2
+ort|St. Johann i. Ahrntal/Südtirol,buzzword|Klima,Undirected,2
+ort|St. Johann i. Ahrntal/Südtirol,buzzword|KI / Künstl. Intelligenz,Undirected,2
+ort|Colditz,buzzword|KI / Künstl. Intelligenz,Undirected,2
+ort|Colditz,buzzword|Digitalisierung,Undirected,2
+ort|Obertauern,buzzword|KI / Künstl. Intelligenz,Undirected,2
+ort|Obertauern,buzzword|Verantwortung / Ethik,Undirected,2
+ort|Obertauern,buzzword|Gesundheit / Medizin,Undirected,2
+ort|Obertauern,buzzword|Recht / Justiz,Undirected,2
+ort|Barcelona,buzzword|Gesundheit / Medizin,Undirected,2
+ort|Valdaora di Mezzo,buzzword|Gesundheit / Medizin,Undirected,2
+ort|Valdaora di Mezzo,buzzword|Kultur / Kunst,Undirected,2
+ort|Papenburg,buzzword|Arbeit / Arbeitswelt,Undirected,2
+ort|Neudietendorf,buzzword|Bildung / Universität,Undirected,2
+ort|online,buzzword|Digitalisierung,Undirected,2
+ort|online,buzzword|Wirtschaft,Undirected,2
+ort|online,buzzword|Bildung / Universität,Undirected,2
+ort|online,buzzword|Kultur / Kunst,Undirected,2
+ort|Bonn,buzzword|Migration / Flucht,Undirected,2
+ort|Bonn,buzzword|Religion / Glaube,Undirected,2
+ort|Bonn,buzzword|Wirtschaft,Undirected,2
+ort|Tutzing,buzzword|Europa,Undirected,2
+ort|Zürich,buzzword|Bildung / Universität,Undirected,2
+ort|Zürich,buzzword|Arbeit / Arbeitswelt,Undirected,2
+ort|Hamburg,buzzword|Kultur / Kunst,Undirected,2
+ort|Hamburg,buzzword|Arbeit / Arbeitswelt,Undirected,2
+ort|Frankfurt am Main,buzzword|Bildung / Universität,Undirected,2
+ort|Frankfurt am Main,buzzword|Kultur / Kunst,Undirected,2
+ort|Frankfurt am Main,buzzword|Arbeit / Arbeitswelt,Undirected,2
+ort|Wroclaw,buzzword|Leistung / Meritokratie,Undirected,2
+ort|Neubeuern/Inn,buzzword|Europa,Undirected,2
+ort|Neubeuern/Inn,buzzword|Wirtschaft,Undirected,2
+ort|Neubeuern/Inn,buzzword|Klima,Undirected,2
+ort|Vilnius,buzzword|Arbeit / Arbeitswelt,Undirected,2
+ort|Barcelona,buzzword|Verantwortung / Ethik,Undirected,2
+ort|Leipzig,buzzword|Religion / Glaube,Undirected,2
+ort|München,buzzword|KI / Künstl. Intelligenz,Undirected,2
+ort|München,buzzword|Wirtschaft,Undirected,2
+ort|Bonn,buzzword|Gender / Feminismus,Undirected,2
+ort|München,buzzword|Arbeit / Arbeitswelt,Undirected,2
+ort|Hamburg,buzzword|Gesundheit / Medizin,Undirected,2
+ort|London,buzzword|Wirtschaft,Undirected,2
+ort|London,buzzword|Gesundheit / Medizin,Undirected,2
+ort|Bonn,buzzword|Krieg / Konflikt,Undirected,2
+ort|Bonn,buzzword|Verantwortung / Ethik,Undirected,2
+ort|Bielefeld,buzzword|KI / Künstl. Intelligenz,Undirected,2
+ort|Bielefeld,buzzword|Arbeit / Arbeitswelt,Undirected,2
+ort|Jena,buzzword|Kultur / Kunst,Undirected,2
+ort|Münster,buzzword|Bildung / Universität,Undirected,2
+ort|Bochum,buzzword|Bildung / Universität,Undirected,2
+ort|Frankfurt-Hanau,buzzword|Nachhaltigkeit / Umwelt,Undirected,2
+ort|Frankfurt-Hanau,buzzword|Arbeit / Arbeitswelt,Undirected,2
+ort|Palermo,buzzword|Europa,Undirected,2
+ort|Palermo,buzzword|Migration / Flucht,Undirected,2
+ort|Freiburg,buzzword|Arbeit / Arbeitswelt,Undirected,2
+ort|Potsdam,buzzword|Bildung / Universität,Undirected,2
+ort|Potsdam,buzzword|Arbeit / Arbeitswelt,Undirected,2
+ort|Paris,buzzword|Kultur / Kunst,Undirected,2
+ort|Wrocław,buzzword|Religion / Glaube,Undirected,2
+ort|Heidelberg,buzzword|KI / Künstl. Intelligenz,Undirected,2
+ort|Heidelberg,buzzword|Wirtschaft,Undirected,2
+ort|Bayreuth,buzzword|Kultur / Kunst,Undirected,2
+ort|Pullach,buzzword|Krieg / Konflikt,Undirected,2
+ort|Stuttgart,buzzword|Energie,Undirected,2
+ort|Aachen,buzzword|Gesundheit / Medizin,Undirected,2
+ort|Pullach,buzzword|Nachhaltigkeit / Umwelt,Undirected,2
+ort|Pullach,buzzword|Arbeit / Arbeitswelt,Undirected,2
+ort|Essen,buzzword|Bildung / Universität,Undirected,2
+ort|Dresden,buzzword|Migration / Flucht,Undirected,2
+ort|Dresden,buzzword|Bildung / Universität,Undirected,2
+ort|Hannover,buzzword|Kultur / Kunst,Undirected,2
+ort|Brüssel,buzzword|Nachhaltigkeit / Umwelt,Undirected,2
+ort|Bad Staffelstein,buzzword|Verantwortung / Ethik,Undirected,2
+ort|Zagreb,buzzword|Arbeit / Arbeitswelt,Undirected,2
+ort|Wittenberg,buzzword|Gender / Feminismus,Undirected,2
+ort|Genf,buzzword|Migration / Flucht,Undirected,2
+ort|Brüssel,buzzword|Arbeit / Arbeitswelt,Undirected,2
+ort|Hannover,buzzword|Arbeit / Arbeitswelt,Undirected,2
+ort|Regenstauf,buzzword|Religion / Glaube,Undirected,2
+ort|Verschiedene Orte,buzzword|Religion / Glaube,Undirected,2
+ort|Magliaso,buzzword|Migration / Flucht,Undirected,2
+ort|Magliaso,buzzword|Gender / Feminismus,Undirected,2
+ort|Magliaso,buzzword|Gesundheit / Medizin,Undirected,2
+ort|St. Johann,buzzword|Nachhaltigkeit / Umwelt,Undirected,2
+ort|St. Johann,buzzword|Gesundheit / Medizin,Undirected,2
+ort|St. Johann,buzzword|Klima,Undirected,2
+ort|St. Johann,buzzword|Verantwortung / Ethik,Undirected,2
+ort|Verschiedene Orte,buzzword|Demokratie,Undirected,2
+ort|Verschiedene Orte,buzzword|Energie,Undirected,2
+ort|Verschiedene Orte,buzzword|Klima,Undirected,2
+ort|Plön,buzzword|China,Undirected,1
+ort|Oxford,buzzword|Energie,Undirected,1
+ort|Oxford,buzzword|Wirtschaft,Undirected,1
+ort|Colditz,buzzword|Religion / Glaube,Undirected,1
+ort|Springe,buzzword|Europa,Undirected,1
+ort|Mannheim,buzzword|Europa,Undirected,1
+ort|Düsseldorf,buzzword|Krieg / Konflikt,Undirected,1
+ort|Düsseldorf,buzzword|Demokratie,Undirected,1
+ort|Düsseldorf,buzzword|Religion / Glaube,Undirected,1
+ort|Düsseldorf,buzzword|Recht / Justiz,Undirected,1
+ort|Nürnberg,buzzword|Energie,Undirected,1
+ort|Nürnberg,buzzword|Gesundheit / Medizin,Undirected,1
+ort|Mannheim,buzzword|Krieg / Konflikt,Undirected,1
+ort|Disentis,buzzword|Gender / Feminismus,Undirected,1
+ort|Springe,buzzword|Recht / Justiz,Undirected,1
+ort|Vilnius,buzzword|Demokratie,Undirected,1
+ort|Valdaora di Mezzo,buzzword|Wirtschaft,Undirected,1
+ort|Wrocław,buzzword|Verantwortung / Ethik,Undirected,1
+ort|Mannheim,buzzword|Bildung / Universität,Undirected,1
+ort|Frankfurt/Main,buzzword|Krieg / Konflikt,Undirected,1
+ort|Frankfurt/Main,buzzword|Digitalisierung,Undirected,1
+ort|Disentis,buzzword|Europa,Undirected,1
+ort|Ljubljana,buzzword|Recht / Justiz,Undirected,1
+ort|Driebergen / Utrecht,buzzword|Nachhaltigkeit / Umwelt,Undirected,1
+ort|Driebergen / Utrecht,buzzword|Wirtschaft,Undirected,1
+ort|Flensburg,buzzword|Klima,Undirected,1
+ort|Flensburg,buzzword|Verantwortung / Ethik,Undirected,1
+ort|Wien,buzzword|Religion / Glaube,Undirected,1
+ort|La Colle-sur-Loup,buzzword|Leistung / Meritokratie,Undirected,1
+ort|Unbekannt,buzzword|Klima,Undirected,1
+ort|Unbekannt,buzzword|Digitalisierung,Undirected,1
+ort|Unbekannt,buzzword|Nachhaltigkeit / Umwelt,Undirected,1
+ort|Unbekannt,buzzword|Gesundheit / Medizin,Undirected,1
+ort|Regenstauf,buzzword|Migration / Flucht,Undirected,1
+ort|Regenstauf,buzzword|Gender / Feminismus,Undirected,1
+ort|Saint Jorioz,buzzword|Verantwortung / Ethik,Undirected,1
+ort|Saint Jorioz,buzzword|Europa,Undirected,1
+ort|Hattingen,buzzword|China,Undirected,1
+ort|Leysin,buzzword|Religion / Glaube,Undirected,1
+ort|London,buzzword|KI / Künstl. Intelligenz,Undirected,1
+ort|Hattingen,buzzword|Klima,Undirected,1
+ort|Hattingen,buzzword|Verantwortung / Ethik,Undirected,1
+ort|Wroclaw,buzzword|Recht / Justiz,Undirected,1
+ort|La Colle-sur-Loup,buzzword|Energie,Undirected,1
+ort|Köln,buzzword|Migration / Flucht,Undirected,1
+ort|Mannheim,buzzword|Digitalisierung,Undirected,1
+ort|Uppsala,buzzword|Demokratie,Undirected,1
+ort|St. Johann i. Ahrntal/Südtirol,buzzword|Nachhaltigkeit / Umwelt,Undirected,1
+ort|St. Johann i. Ahrntal/Südtirol,buzzword|Demokratie,Undirected,1
+ort|St. Johann i. Ahrntal/Südtirol,buzzword|Europa,Undirected,1
+ort|St. Johann i. Ahrntal/Südtirol,buzzword|Migration / Flucht,Undirected,1
+ort|St. Johann i. Ahrntal/Südtirol,buzzword|Gender / Feminismus,Undirected,1
+ort|Flensburg,buzzword|Gesundheit / Medizin,Undirected,1
+ort|Colditz,buzzword|Verantwortung / Ethik,Undirected,1
+ort|Neu-Delhi,buzzword|Demokratie,Undirected,1
+ort|Saint Jorioz,buzzword|Nachhaltigkeit / Umwelt,Undirected,1
+ort|Saint Jorioz,buzzword|KI / Künstl. Intelligenz,Undirected,1
+ort|Saint Jorioz,buzzword|Gender / Feminismus,Undirected,1
+ort|Saint Jorioz,buzzword|Demokratie,Undirected,1
+ort|Obertauern,buzzword|Energie,Undirected,1
+ort|Obertauern,buzzword|Nachhaltigkeit / Umwelt,Undirected,1
+ort|Obertauern,buzzword|Gender / Feminismus,Undirected,1
+ort|Obertauern,buzzword|Religion / Glaube,Undirected,1
+ort|Obertauern,buzzword|China,Undirected,1
+ort|Zinnowitz auf Usedom,buzzword|Migration / Flucht,Undirected,1
+ort|Zinnowitz auf Usedom,buzzword|Verantwortung / Ethik,Undirected,1
+ort|Zinnowitz auf Usedom,buzzword|Bildung / Universität,Undirected,1
+ort|Zinnowitz auf Usedom,buzzword|Arbeit / Arbeitswelt,Undirected,1
+ort|Seoul,buzzword|Demokratie,Undirected,1
+ort|Genf,buzzword|Europa,Undirected,1
+ort|Heiligenkreuz im Wienerwald,buzzword|Religion / Glaube,Undirected,1
+ort|Valdaora di Mezzo,buzzword|Verantwortung / Ethik,Undirected,1
+ort|Papenburg,buzzword|Energie,Undirected,1
+ort|Papenburg,buzzword|Bildung / Universität,Undirected,1
+ort|Düsseldorf-Oberkassel,buzzword|Nachhaltigkeit / Umwelt,Undirected,1
+ort|Addis Abeba und Region Kaffa,buzzword|Klima,Undirected,1
+ort|Addis Abeba und Region Kaffa,buzzword|Krieg / Konflikt,Undirected,1
+ort|Addis Abeba und Region Kaffa,buzzword|Demokratie,Undirected,1
+ort|Addis Abeba und Region Kaffa,buzzword|Religion / Glaube,Undirected,1
+ort|Addis Abeba und Region Kaffa,buzzword|Recht / Justiz,Undirected,1
+ort|Johanngeorgenstadt (Erzgebirge),buzzword|Migration / Flucht,Undirected,1
+ort|Johanngeorgenstadt (Erzgebirge),buzzword|Leistung / Meritokratie,Undirected,1
+ort|Johanngeorgenstadt (Erzgebirge),buzzword|Gesundheit / Medizin,Undirected,1
+ort|Johanngeorgenstadt (Erzgebirge),buzzword|Kultur / Kunst,Undirected,1
+ort|Weimar,buzzword|Recht / Justiz,Undirected,1
+ort|Venedig,buzzword|Klima,Undirected,1
+ort|Venedig,buzzword|Nachhaltigkeit / Umwelt,Undirected,1
+ort|Venedig,buzzword|Wirtschaft,Undirected,1
+ort|Venedig,buzzword|Arbeit / Arbeitswelt,Undirected,1
+"ort|Boston, MA",buzzword|Kultur / Kunst,Undirected,1
+ort|Den Haag,buzzword|KI / Künstl. Intelligenz,Undirected,1
+ort|Den Haag,buzzword|Krieg / Konflikt,Undirected,1
+ort|Den Haag,buzzword|Europa,Undirected,1
+ort|Den Haag,buzzword|Wirtschaft,Undirected,1
+ort|online,buzzword|Demokratie,Undirected,1
+ort|Bonn,buzzword|Klima,Undirected,1
+ort|Bonn,buzzword|Nachhaltigkeit / Umwelt,Undirected,1
+ort|Beilngrieß,buzzword|Gender / Feminismus,Undirected,1
+ort|Beilngrieß,buzzword|Verantwortung / Ethik,Undirected,1
+ort|Beilngrieß,buzzword|Arbeit / Arbeitswelt,Undirected,1
+ort|online,buzzword|KI / Künstl. Intelligenz,Undirected,1
+ort|online,buzzword|Nachhaltigkeit / Umwelt,Undirected,1
+ort|online,buzzword|Verantwortung / Ethik,Undirected,1
+ort|Bonn,buzzword|Gesundheit / Medizin,Undirected,1
+ort|Helsinki,buzzword|Bildung / Universität,Undirected,1
+ort|Darmstadt,buzzword|Arbeit / Arbeitswelt,Undirected,1
+ort|Kopenhagen,buzzword|Europa,Undirected,1
+ort|Kopenhagen,buzzword|Gesundheit / Medizin,Undirected,1
+ort|Tutzing,buzzword|Demokratie,Undirected,1
+ort|Tutzing,buzzword|Digitalisierung,Undirected,1
+ort|Tutzing,buzzword|Klima,Undirected,1
+ort|Zürich,buzzword|Religion / Glaube,Undirected,1
+ort|Zürich,buzzword|Gesundheit / Medizin,Undirected,1
+ort|Unbekannt,buzzword|Migration / Flucht,Undirected,1
+ort|Unbekannt,buzzword|Gender / Feminismus,Undirected,1
+ort|San Francisco,buzzword|Bildung / Universität,Undirected,1
+ort|Neudietendorf,buzzword|Gender / Feminismus,Undirected,1
+ort|Frankfurt am Main,buzzword|Europa,Undirected,1
+ort|Karlsruhe,buzzword|Kultur / Kunst,Undirected,1
+ort|Gießen,buzzword|KI / Künstl. Intelligenz,Undirected,1
+ort|Gießen,buzzword|Gender / Feminismus,Undirected,1
+ort|Gießen,buzzword|Nachhaltigkeit / Umwelt,Undirected,1
+ort|Gießen,buzzword|Bildung / Universität,Undirected,1
+ort|Gießen,buzzword|Gesundheit / Medizin,Undirected,1
+ort|Gießen,buzzword|Kultur / Kunst,Undirected,1
+ort|St. Gallen,buzzword|Bildung / Universität,Undirected,1
+ort|Oxford,buzzword|Arbeit / Arbeitswelt,Undirected,1
+ort|Oxford,buzzword|KI / Künstl. Intelligenz,Undirected,1
+ort|Oxford,buzzword|Demokratie,Undirected,1
+ort|Oxford,buzzword|Religion / Glaube,Undirected,1
+ort|Vilnius (LT-Vilniaus apskritis),buzzword|Krieg / Konflikt,Undirected,1
+ort|Vilnius (LT-Vilniaus apskritis),buzzword|Demokratie,Undirected,1
+ort|Vilnius (LT-Vilniaus apskritis),buzzword|Europa,Undirected,1
+ort|Wroclaw,buzzword|Religion / Glaube,Undirected,1
+ort|Neubeuern/Inn,buzzword|Religion / Glaube,Undirected,1
+ort|Neubeuern/Inn,buzzword|Kultur / Kunst,Undirected,1
+ort|Neubeuern/Inn,buzzword|Energie,Undirected,1
+ort|Neubeuern/Inn,buzzword|Migration / Flucht,Undirected,1
+ort|Neubeuern/Inn,buzzword|Verantwortung / Ethik,Undirected,1
+ort|Neubeuern/Inn,buzzword|Gesundheit / Medizin,Undirected,1
+ort|Neubeuern/Inn,buzzword|KI / Künstl. Intelligenz,Undirected,1
+ort|Eindhoven,buzzword|Demokratie,Undirected,1
+ort|Disentis/Mustér,buzzword|Gesundheit / Medizin,Undirected,1
+ort|Disentis/Mustér,buzzword|KI / Künstl. Intelligenz,Undirected,1
+ort|Disentis/Mustér,buzzword|Wirtschaft,Undirected,1
+ort|Disentis/Mustér,buzzword|Demokratie,Undirected,1
+ort|Disentis/Mustér,buzzword|Digitalisierung,Undirected,1
+ort|Disentis/Mustér,buzzword|Krieg / Konflikt,Undirected,1
+ort|Disentis/Mustér,buzzword|Migration / Flucht,Undirected,1
+ort|Köln,buzzword|Demokratie,Undirected,1
+ort|Köln,buzzword|Europa,Undirected,1
+ort|Barcelona,buzzword|KI / Künstl. Intelligenz,Undirected,1
+ort|Barcelona,buzzword|Digitalisierung,Undirected,1
+ort|online,buzzword|Energie,Undirected,1
+ort|Frankfurt am Main,buzzword|Digitalisierung,Undirected,1
+ort|Frankfurt am Main,buzzword|Wirtschaft,Undirected,1
+ort|Bonn,buzzword|Digitalisierung,Undirected,1
+ort|Togo,buzzword|Demokratie,Undirected,1
+ort|Togo,buzzword|Bildung / Universität,Undirected,1
+ort|Togo,buzzword|Kultur / Kunst,Undirected,1
+ort|Togo,buzzword|Arbeit / Arbeitswelt,Undirected,1
+ort|Barcelona,buzzword|Europa,Undirected,1
+ort|Unbekannt,buzzword|KI / Künstl. Intelligenz,Undirected,1
+ort|Unbekannt,buzzword|Kultur / Kunst,Undirected,1
+ort|Neckarzimmern,buzzword|Gender / Feminismus,Undirected,1
+ort|Neckarzimmern,buzzword|Bildung / Universität,Undirected,1
+ort|Leipzig,buzzword|Digitalisierung,Undirected,1
+ort|Berlin und Potsdam,buzzword|Verantwortung / Ethik,Undirected,1
+ort|Berlin und Potsdam,buzzword|Bildung / Universität,Undirected,1
+ort|Berlin und Potsdam,buzzword|Gesundheit / Medizin,Undirected,1
+ort|Berlin und Potsdam,buzzword|Arbeit / Arbeitswelt,Undirected,1
+ort|Bonn,buzzword|Demokratie,Undirected,1
+ort|Brüssel,buzzword|Energie,Undirected,1
+ort|Düsseldorf-Oberkassel,buzzword|Energie,Undirected,1
+ort|Düsseldorf-Oberkassel,buzzword|Bildung / Universität,Undirected,1
+ort|Düsseldorf-Oberkassel,buzzword|Gesundheit / Medizin,Undirected,1
+ort|Tunis,buzzword|Europa,Undirected,1
+ort|Tunis,buzzword|Migration / Flucht,Undirected,1
+"ort|Belgrad, Timișoara, Bukarest",buzzword|Demokratie,Undirected,1
+"ort|Belgrad, Timișoara, Bukarest",buzzword|Europa,Undirected,1
+"ort|Belgrad, Timișoara, Bukarest",buzzword|Kultur / Kunst,Undirected,1
+ort|Bad Honnef,buzzword|Arbeit / Arbeitswelt,Undirected,1
+ort|Springe,buzzword|Digitalisierung,Undirected,1
+ort|Neustrelitz,buzzword|Gender / Feminismus,Undirected,1
+ort|Neustrelitz,buzzword|Leistung / Meritokratie,Undirected,1
+ort|Neustrelitz,buzzword|Religion / Glaube,Undirected,1
+ort|Neustrelitz,buzzword|Bildung / Universität,Undirected,1
+ort|Bielefeld,buzzword|Digitalisierung,Undirected,1
+ort|Bielefeld,buzzword|Nachhaltigkeit / Umwelt,Undirected,1
+ort|Genf,buzzword|KI / Künstl. Intelligenz,Undirected,1
+ort|Genf,buzzword|Wirtschaft,Undirected,1
+ort|Genf,buzzword|Kultur / Kunst,Undirected,1
+ort|Stuttgart,buzzword|Verantwortung / Ethik,Undirected,1
+"ort|Luxor, Kairo",buzzword|Krieg / Konflikt,Undirected,1
+"ort|Luxor, Kairo",buzzword|Wirtschaft,Undirected,1
+"ort|Luxor, Kairo",buzzword|Religion / Glaube,Undirected,1
+"ort|Luxor, Kairo",buzzword|Kultur / Kunst,Undirected,1
+ort|New York,buzzword|Gesundheit / Medizin,Undirected,1
+ort|New York,buzzword|Arbeit / Arbeitswelt,Undirected,1
+ort|Jena,buzzword|Wirtschaft,Undirected,1
+ort|Freiburg,buzzword|Bildung / Universität,Undirected,1
+ort|Münster,buzzword|Arbeit / Arbeitswelt,Undirected,1
+ort|Boston,buzzword|Demokratie,Undirected,1
+ort|Boston,buzzword|Europa,Undirected,1
+ort|Münster,buzzword|Kultur / Kunst,Undirected,1
+ort|Duisburg,buzzword|Bildung / Universität,Undirected,1
+ort|Osnabrück,buzzword|KI / Künstl. Intelligenz,Undirected,1
+ort|Osnabrück,buzzword|Arbeit / Arbeitswelt,Undirected,1
+ort|Palermo,buzzword|Kultur / Kunst,Undirected,1
+ort|Paderborn,buzzword|Energie,Undirected,1
+ort|Paderborn,buzzword|Bildung / Universität,Undirected,1
+ort|Hamburg,buzzword|Europa,Undirected,1
+ort|Würzburg,buzzword|Energie,Undirected,1
+ort|Worms,buzzword|Religion / Glaube,Undirected,1
+ort|Erfurt,buzzword|Kultur / Kunst,Undirected,1
+ort|Dortmund,buzzword|Arbeit / Arbeitswelt,Undirected,1
+ort|Halle/Saale,buzzword|Migration / Flucht,Undirected,1
+ort|Halle/Saale,buzzword|Arbeit / Arbeitswelt,Undirected,1
+ort|Paris,buzzword|Europa,Undirected,1
+ort|Rostock,buzzword|Krieg / Konflikt,Undirected,1
+ort|Rostock,buzzword|Europa,Undirected,1
+"ort|Marrakesch, Casablanca, Rabat",buzzword|Demokratie,Undirected,1
+"ort|Marrakesch, Casablanca, Rabat",buzzword|Wirtschaft,Undirected,1
+"ort|Marrakesch, Casablanca, Rabat",buzzword|Kultur / Kunst,Undirected,1
+ort|Boston,buzzword|Kultur / Kunst,Undirected,1
+ort|Stockholm,buzzword|Energie,Undirected,1
+"ort|Doonybrook, Dublin",buzzword|Bildung / Universität,Undirected,1
+"ort|Doonybrook, Dublin",buzzword|Arbeit / Arbeitswelt,Undirected,1
+ort|Lauterbach/Thüringen,buzzword|Gender / Feminismus,Undirected,1
+ort|Lauterbach/Thüringen,buzzword|Arbeit / Arbeitswelt,Undirected,1
+ort|Braunschweig,buzzword|Klima,Undirected,1
+ort|Braunschweig,buzzword|Nachhaltigkeit / Umwelt,Undirected,1
+ort|Braunschweig,buzzword|Verantwortung / Ethik,Undirected,1
+ort|Braunschweig,buzzword|Wirtschaft,Undirected,1
+ort|Braunschweig,buzzword|Arbeit / Arbeitswelt,Undirected,1
+ort|Düsseldorf,buzzword|Migration / Flucht,Undirected,1
+ort|St. Johann,buzzword|Krieg / Konflikt,Undirected,1
+ort|Heidelberg,buzzword|Religion / Glaube,Undirected,1
+ort|Heidelberg,buzzword|Leistung / Meritokratie,Undirected,1
+ort|New York,buzzword|Krieg / Konflikt,Undirected,1
+ort|New York,buzzword|Europa,Undirected,1
+ort|New York,buzzword|China,Undirected,1
+ort|New York,buzzword|Wirtschaft,Undirected,1
+"ort|Auschwitz, Oświęcim, Krakau",buzzword|Migration / Flucht,Undirected,1
+"ort|Auschwitz, Oświęcim, Krakau",buzzword|Verantwortung / Ethik,Undirected,1
+"ort|Auschwitz, Oświęcim, Krakau",buzzword|Kultur / Kunst,Undirected,1
+"ort|Auschwitz, Oświęcim, Krakau",buzzword|Arbeit / Arbeitswelt,Undirected,1
+ort|Bruneck / Südtirol,buzzword|Kultur / Kunst,Undirected,1
+ort|Bruneck / Südtirol,buzzword|Arbeit / Arbeitswelt,Undirected,1
+ort|Bad Staffelstein,buzzword|Krieg / Konflikt,Undirected,1
+ort|Berlin Weißensee,buzzword|Bildung / Universität,Undirected,1
+ort|Berlin Weißensee,buzzword|Kultur / Kunst,Undirected,1
+ort|Berlin Weißensee,buzzword|Arbeit / Arbeitswelt,Undirected,1
+ort|Labenbachhof,buzzword|Arbeit / Arbeitswelt,Undirected,1
+ort|Zinzendorfhaus in Neudietendorf,buzzword|KI / Künstl. Intelligenz,Undirected,1
+ort|Zinzendorfhaus in Neudietendorf,buzzword|Kultur / Kunst,Undirected,1
+ort|Zinzendorfhaus in Neudietendorf,buzzword|Arbeit / Arbeitswelt,Undirected,1
+ort|Stuttgart,buzzword|Kultur / Kunst,Undirected,1
+ort|Pullach,buzzword|Europa,Undirected,1
+ort|Kassel,buzzword|Leistung / Meritokratie,Undirected,1
+ort|Kassel,buzzword|Bildung / Universität,Undirected,1
+ort|Kassel,buzzword|Arbeit / Arbeitswelt,Undirected,1
+ort|Stuttgart,buzzword|Europa,Undirected,1
+ort|Bayreuth,buzzword|Bildung / Universität,Undirected,1
+ort|Konstanz,buzzword|Wirtschaft,Undirected,1
+ort|Konstanz,buzzword|Bildung / Universität,Undirected,1
+ort|Konstanz,buzzword|Kultur / Kunst,Undirected,1
+ort|Aachen,buzzword|KI / Künstl. Intelligenz,Undirected,1
+ort|Aachen,buzzword|Wirtschaft,Undirected,1
+ort|Kiel,buzzword|Bildung / Universität,Undirected,1
+ort|Kiel,buzzword|Kultur / Kunst,Undirected,1
+ort|München,buzzword|Migration / Flucht,Undirected,1
+ort|München,buzzword|Bildung / Universität,Undirected,1
+ort|Greifswald,buzzword|Demokratie,Undirected,1
+ort|Greifswald,buzzword|China,Undirected,1
+ort|Greifswald,buzzword|Kultur / Kunst,Undirected,1
+ort|Garching bei München,buzzword|Bildung / Universität,Undirected,1
+ort|Saarbrücken,buzzword|Kultur / Kunst,Undirected,1
+ort|Göttingen,buzzword|Migration / Flucht,Undirected,1
+ort|Göttingen,buzzword|Religion / Glaube,Undirected,1
+ort|Göttingen,buzzword|Bildung / Universität,Undirected,1
+ort|Passau,buzzword|Verantwortung / Ethik,Undirected,1
+ort|Passau,buzzword|Bildung / Universität,Undirected,1
+ort|Bochum,buzzword|Kultur / Kunst,Undirected,1
+ort|Heppenheim,buzzword|Wirtschaft,Undirected,1
+ort|Heppenheim,buzzword|Bildung / Universität,Undirected,1
+ort|Heppenheim,buzzword|Kultur / Kunst,Undirected,1
+ort|Bamberg - Coburg,buzzword|Bildung / Universität,Undirected,1
+ort|Trier,buzzword|KI / Künstl. Intelligenz,Undirected,1
+ort|Trier,buzzword|Kultur / Kunst,Undirected,1
+ort|Tübingen,buzzword|Leistung / Meritokratie,Undirected,1
+ort|Pullach,buzzword|Migration / Flucht,Undirected,1
+ort|Bielefeld,buzzword|Bildung / Universität,Undirected,1
+ort|Bielefeld,buzzword|Gesundheit / Medizin,Undirected,1
+ort|Essen,buzzword|Kultur / Kunst,Undirected,1
+ort|Braunschweig,buzzword|Kultur / Kunst,Undirected,1
+ort|Marburg,buzzword|Bildung / Universität,Undirected,1
+ort|Marburg,buzzword|Gesundheit / Medizin,Undirected,1
+ort|Dresden,buzzword|KI / Künstl. Intelligenz,Undirected,1
+ort|Dresden,buzzword|Verantwortung / Ethik,Undirected,1
+ort|Dresden,buzzword|Kultur / Kunst,Undirected,1
+ort|Würzburg,buzzword|Leistung / Meritokratie,Undirected,1
+ort|Würzburg,buzzword|Bildung / Universität,Undirected,1
+ort|Lüneburg,buzzword|Demokratie,Undirected,1
+ort|Lüneburg,buzzword|Verantwortung / Ethik,Undirected,1
+ort|Lüneburg,buzzword|Bildung / Universität,Undirected,1
+ort|Lüneburg,buzzword|Arbeit / Arbeitswelt,Undirected,1
+ort|Bremen,buzzword|KI / Künstl. Intelligenz,Undirected,1
+ort|Bremen,buzzword|Migration / Flucht,Undirected,1
+ort|Bremen,buzzword|Digitalisierung,Undirected,1
+ort|Bremen,buzzword|Verantwortung / Ethik,Undirected,1
+ort|Bremen,buzzword|Bildung / Universität,Undirected,1
+ort|Bremen,buzzword|Kultur / Kunst,Undirected,1
+ort|Bremen,buzzword|Arbeit / Arbeitswelt,Undirected,1
+ort|Magdeburg,buzzword|Gesundheit / Medizin,Undirected,1
+ort|Magdeburg,buzzword|Kultur / Kunst,Undirected,1
+ort|Homburg,buzzword|Bildung / Universität,Undirected,1
+ort|Ulm + Online,buzzword|Verantwortung / Ethik,Undirected,1
+ort|Ulm + Online,buzzword|Bildung / Universität,Undirected,1
+ort|Ulm + Online,buzzword|Gesundheit / Medizin,Undirected,1
+ort|Ulm + Online,buzzword|Kultur / Kunst,Undirected,1
+ort|Cambridge,buzzword|Klima,Undirected,1
+ort|Cambridge,buzzword|Demokratie,Undirected,1
+ort|Hannover,buzzword|Leistung / Meritokratie,Undirected,1
+ort|Hannover,buzzword|Verantwortung / Ethik,Undirected,1
+ort|Amsterdam,buzzword|Bildung / Universität,Undirected,1
+ort|Amsterdam,buzzword|Kultur / Kunst,Undirected,1
+ort|Regensburg,buzzword|Energie,Undirected,1
+ort|Regensburg,buzzword|Leistung / Meritokratie,Undirected,1
+ort|Regensburg,buzzword|Verantwortung / Ethik,Undirected,1
+ort|Regensburg,buzzword|Bildung / Universität,Undirected,1
+ort|Koblenz,buzzword|Nachhaltigkeit / Umwelt,Undirected,1
+ort|Koblenz,buzzword|Verantwortung / Ethik,Undirected,1
+ort|Koblenz,buzzword|Arbeit / Arbeitswelt,Undirected,1
+ort|Köln,buzzword|Verantwortung / Ethik,Undirected,1
+ort|Köln,buzzword|Gesundheit / Medizin,Undirected,1
+ort|Erlangen,buzzword|Leistung / Meritokratie,Undirected,1
+ort|Erlangen,buzzword|Verantwortung / Ethik,Undirected,1
+ort|Erlangen,buzzword|Kultur / Kunst,Undirected,1
+ort|Berlin/Potsdam,buzzword|Verantwortung / Ethik,Undirected,1
+ort|Berlin/Potsdam,buzzword|Gesundheit / Medizin,Undirected,1
+ort|Kaiserslautern,buzzword|KI / Künstl. Intelligenz,Undirected,1
+ort|Kaiserslautern,buzzword|Bildung / Universität,Undirected,1
+ort|Kaiserslautern,buzzword|Kultur / Kunst,Undirected,1
+ort|Sarajevo / Banja Luka,buzzword|Krieg / Konflikt,Undirected,1
+ort|Sarajevo / Banja Luka,buzzword|Religion / Glaube,Undirected,1
+ort|Sarajevo / Banja Luka,buzzword|Bildung / Universität,Undirected,1
+ort|Taipeh,buzzword|Gender / Feminismus,Undirected,1
+ort|Taipeh,buzzword|Wirtschaft,Undirected,1
+ort|Taipeh,buzzword|Kultur / Kunst,Undirected,1
+ort|Gambia,buzzword|Demokratie,Undirected,1
+ort|Gambia,buzzword|Europa,Undirected,1
+ort|Gambia,buzzword|Migration / Flucht,Undirected,1
+ort|Brüssel,buzzword|Gender / Feminismus,Undirected,1
+ort|Brüssel,buzzword|Wirtschaft,Undirected,1
+ort|Freiburg,buzzword|Wirtschaft,Undirected,1
+ort|Freiburg,buzzword|Gesundheit / Medizin,Undirected,1
+ort|Rom,buzzword|Europa,Undirected,1
+ort|Rom,buzzword|Arbeit / Arbeitswelt,Undirected,1
+ort|Halle (Saale),buzzword|Bildung / Universität,Undirected,1
+ort|Nürnberg,buzzword|Digitalisierung,Undirected,1
+ort|Köln-Deutz,buzzword|Demokratie,Undirected,1
+ort|Würzburg,buzzword|Migration / Flucht,Undirected,1
+ort|Zürich,buzzword|Kultur / Kunst,Undirected,1
+ort|Heiligenkreuz,buzzword|Demokratie,Undirected,1
+ort|Heiligenkreuz,buzzword|Europa,Undirected,1
+ort|Heiligenkreuz,buzzword|Religion / Glaube,Undirected,1
+ort|Heiligenkreuz,buzzword|Bildung / Universität,Undirected,1
+ort|Heiligenkreuz,buzzword|Kultur / Kunst,Undirected,1
+ort|Athen,buzzword|Klima,Undirected,1
+ort|Athen,buzzword|Krieg / Konflikt,Undirected,1
+ort|Athen,buzzword|Europa,Undirected,1
+ort|Athen,buzzword|Migration / Flucht,Undirected,1
+ort|Athen,buzzword|Wirtschaft,Undirected,1
+ort|Athen,buzzword|Kultur / Kunst,Undirected,1
+ort|Olang,buzzword|Digitalisierung,Undirected,1
+ort|Palermo,buzzword|Verantwortung / Ethik,Undirected,1
+ort|Palermo,buzzword|Arbeit / Arbeitswelt,Undirected,1
+ort|Basel,buzzword|Kultur / Kunst,Undirected,1
+ort|Berlin,buzzword|Verantwortung / Ethik,Undirected,1
+ort|Usedom,buzzword|Migration / Flucht,Undirected,1
+ort|Usedom,buzzword|Verantwortung / Ethik,Undirected,1
+ort|Usedom,buzzword|Arbeit / Arbeitswelt,Undirected,1
+ort|Annecy,buzzword|Religion / Glaube,Undirected,1
+ort|St. Johann im Ahrntal,buzzword|China,Undirected,1
+ort|Bad Staffelstein,buzzword|Religion / Glaube,Undirected,1
+ort|Zagreb,buzzword|Krieg / Konflikt,Undirected,1
+ort|Zagreb,buzzword|Kultur / Kunst,Undirected,1
+ort|Zagreb,buzzword|Klima,Undirected,1
+ort|Zagreb,buzzword|Nachhaltigkeit / Umwelt,Undirected,1
+ort|Zagreb,buzzword|Bildung / Universität,Undirected,1
+ort|Disentis,buzzword|Migration / Flucht,Undirected,1
+ort|Disentis,buzzword|Religion / Glaube,Undirected,1
+ort|Rostock,buzzword|Bildung / Universität,Undirected,1
+ort|Rostock,buzzword|Arbeit / Arbeitswelt,Undirected,1
+ort|Wittenberg,buzzword|Arbeit / Arbeitswelt,Undirected,1
+ort|Neudietendorf,buzzword|Nachhaltigkeit / Umwelt,Undirected,1
+ort|Neudietendorf,buzzword|Religion / Glaube,Undirected,1
+ort|Windhoek,buzzword|Klima,Undirected,1
+ort|Windhoek,buzzword|Demokratie,Undirected,1
+ort|Windhoek,buzzword|Nachhaltigkeit / Umwelt,Undirected,1
+ort|Windhoek,buzzword|Leistung / Meritokratie,Undirected,1
+ort|Windhoek,buzzword|Verantwortung / Ethik,Undirected,1
+ort|Windhoek,buzzword|Wirtschaft,Undirected,1
+ort|Windhoek,buzzword|Gesundheit / Medizin,Undirected,1
+ort|Windhoek,buzzword|Arbeit / Arbeitswelt,Undirected,1
+ort|Herrsching am Ammersee,buzzword|Klima,Undirected,1
+ort|Herrsching am Ammersee,buzzword|Leistung / Meritokratie,Undirected,1
+ort|Herrsching am Ammersee,buzzword|Verantwortung / Ethik,Undirected,1
+ort|Herrsching am Ammersee,buzzword|Arbeit / Arbeitswelt,Undirected,1
+ort|Venedig,buzzword|Demokratie,Undirected,1
+ort|Augsburg,buzzword|Bildung / Universität,Undirected,1
+ort|Dresden,buzzword|Arbeit / Arbeitswelt,Undirected,1
+ort|Aachen,buzzword|Gender / Feminismus,Undirected,1
+"ort|Ludwigshafen, Gießen, Bochum/Dortmund",buzzword|Bildung / Universität,Undirected,1
+ort|Königstein im Taunus,buzzword|Gender / Feminismus,Undirected,1
+ort|Königstein im Taunus,buzzword|Nachhaltigkeit / Umwelt,Undirected,1
+ort|Königstein im Taunus,buzzword|Verantwortung / Ethik,Undirected,1
+ort|Lauterbach bei Frankfurt/M.,buzzword|Klima,Undirected,1
+ort|Lauterbach bei Frankfurt/M.,buzzword|Demokratie,Undirected,1
+ort|Lauterbach bei Frankfurt/M.,buzzword|Europa,Undirected,1
+ort|Lauterbach bei Frankfurt/M.,buzzword|Migration / Flucht,Undirected,1
+ort|Lauterbach bei Frankfurt/M.,buzzword|Gender / Feminismus,Undirected,1
+ort|Lauterbach bei Frankfurt/M.,buzzword|Bildung / Universität,Undirected,1
+ort|Bad Honnef,buzzword|Kultur / Kunst,Undirected,1
+ort|Braunlage,buzzword|Klima,Undirected,1
+ort|Braunlage,buzzword|Energie,Undirected,1
+ort|Braunlage,buzzword|Arbeit / Arbeitswelt,Undirected,1
+ort|Erfurt,buzzword|Bildung / Universität,Undirected,1
+ort|Erfurt,buzzword|Arbeit / Arbeitswelt,Undirected,1
+ort|Frankfurt/Main,buzzword|Wirtschaft,Undirected,1
+ort|Essen,buzzword|Arbeit / Arbeitswelt,Undirected,1
+ort|Düsseldorf,buzzword|Digitalisierung,Undirected,1
+ort|Bukarest,buzzword|Demokratie,Undirected,1
+ort|Bukarest,buzzword|Europa,Undirected,1
+ort|Bukarest,buzzword|Wirtschaft,Undirected,1
+ort|Nairobi,buzzword|Krieg / Konflikt,Undirected,1
+ort|Nairobi,buzzword|Arbeit / Arbeitswelt,Undirected,1
+ort|Dresden,buzzword|Krieg / Konflikt,Undirected,1
+ort|Dresden,buzzword|Demokratie,Undirected,1
+ort|Dresden,buzzword|Europa,Undirected,1
+ort|Lyon,buzzword|Migration / Flucht,Undirected,1
+ort|Lyon,buzzword|Kultur / Kunst,Undirected,1
+ort|Lyon,buzzword|Arbeit / Arbeitswelt,Undirected,1
+ort|Bayreuth,buzzword|KI / Künstl. Intelligenz,Undirected,1
+ort|Bayreuth,buzzword|Klima,Undirected,1
+ort|Bayreuth,buzzword|Gesundheit / Medizin,Undirected,1
+ort|Bayreuth,buzzword|Arbeit / Arbeitswelt,Undirected,1
+ort|Würzburg,buzzword|KI / Künstl. Intelligenz,Undirected,1
+ort|Marl,buzzword|Klima,Undirected,1
+ort|Marl,buzzword|Krieg / Konflikt,Undirected,1
+ort|Marl,buzzword|Wirtschaft,Undirected,1
+ort|Marl,buzzword|Gesundheit / Medizin,Undirected,1
+ort|Marl,buzzword|Arbeit / Arbeitswelt,Undirected,1
+ort|Regenstauf,buzzword|Digitalisierung,Undirected,1
+ort|Weimar,buzzword|China,Undirected,1
+ort|Dresden/Freiberg,buzzword|Nachhaltigkeit / Umwelt,Undirected,1
+ort|Dresden/Freiberg,buzzword|Arbeit / Arbeitswelt,Undirected,1
+ort|Schwerte-Villigst,buzzword|Krieg / Konflikt,Undirected,1
+ort|Schwerte-Villigst,buzzword|Demokratie,Undirected,1
+ort|Schwerte-Villigst,buzzword|Europa,Undirected,1
+ort|Schwerte-Villigst,buzzword|Religion / Glaube,Undirected,1
+ort|Schwerte-Villigst,buzzword|Bildung / Universität,Undirected,1
+ort|Schwerte-Villigst,buzzword|Arbeit / Arbeitswelt,Undirected,1
+ort|Driebergen / Utrecht,buzzword|Migration / Flucht,Undirected,1
+ort|Sofia,buzzword|Europa,Undirected,1
+ort|Sofia,buzzword|Gender / Feminismus,Undirected,1
+ort|Sofia,buzzword|Bildung / Universität,Undirected,1
+ort|Sofia,buzzword|Kultur / Kunst,Undirected,1
+ort|Sofia,buzzword|Arbeit / Arbeitswelt,Undirected,1
+ort|Magdeburg,buzzword|Bildung / Universität,Undirected,1
+ort|Magdeburg,buzzword|Arbeit / Arbeitswelt,Undirected,1
+ort|Althütte,buzzword|Gender / Feminismus,Undirected,1
+ort|Althütte,buzzword|Kultur / Kunst,Undirected,1
+ort|Tifilis,buzzword|Krieg / Konflikt,Undirected,1
+ort|Tifilis,buzzword|Demokratie,Undirected,1
+ort|Tifilis,buzzword|Europa,Undirected,1
+ort|Tifilis,buzzword|Kultur / Kunst,Undirected,1
+ort|Ulm,buzzword|Gender / Feminismus,Undirected,1
+ort|Ulm,buzzword|Verantwortung / Ethik,Undirected,1
+ort|Ulm,buzzword|Bildung / Universität,Undirected,1
+ort|Ulm,buzzword|Gesundheit / Medizin,Undirected,1
+ort|Ulm,buzzword|Arbeit / Arbeitswelt,Undirected,1
+ort|Izmir,buzzword|Demokratie,Undirected,1
+ort|Hannover,buzzword|Bildung / Universität,Undirected,1
+ort|Frankfurt am Main,buzzword|Verantwortung / Ethik,Undirected,1
+ort|Stuttgart,buzzword|Klima,Undirected,1
+ort|Stuttgart,buzzword|Krieg / Konflikt,Undirected,1
+ort|Stuttgart,buzzword|Digitalisierung,Undirected,1
+ort|Halle an der Saale,buzzword|Demokratie,Undirected,1
+ort|Halle an der Saale,buzzword|Bildung / Universität,Undirected,1
+ort|Oberelsbach,buzzword|Gender / Feminismus,Undirected,1
+ort|Oberelsbach,buzzword|Kultur / Kunst,Undirected,1
+ort|Oberelsbach,buzzword|Arbeit / Arbeitswelt,Undirected,1
+ort|Bologna,buzzword|Klima,Undirected,1
+ort|Bologna,buzzword|Demokratie,Undirected,1
+ort|Bologna,buzzword|Europa,Undirected,1
+ort|Bologna,buzzword|Bildung / Universität,Undirected,1
+ort|Bologna,buzzword|Arbeit / Arbeitswelt,Undirected,1
+ort|London,buzzword|Digitalisierung,Undirected,1
+ort|La Colle-sur-Loup,buzzword|Verantwortung / Ethik,Undirected,1
+ort|Magliaso,buzzword|Digitalisierung,Undirected,1
+ort|Bamberg,buzzword|Kultur / Kunst,Undirected,1
+ort|Bamberg,buzzword|Arbeit / Arbeitswelt,Undirected,1
+ort|Wittenberg,buzzword|Migration / Flucht,Undirected,1
+ort|Halle (Saale),buzzword|Kultur / Kunst,Undirected,1
+ort|Halle (Saale),buzzword|Arbeit / Arbeitswelt,Undirected,1
+ort|Lissabon,buzzword|Demokratie,Undirected,1
+ort|Kobe,buzzword|Demokratie,Undirected,1
+ort|Weiskirchen,buzzword|Klima,Undirected,1
+ort|Weiskirchen,buzzword|Nachhaltigkeit / Umwelt,Undirected,1
+ort|Weiskirchen,buzzword|Wirtschaft,Undirected,1
+ort|Weiskirchen,buzzword|Bildung / Universität,Undirected,1
+ort|Weiskirchen,buzzword|Arbeit / Arbeitswelt,Undirected,1
+ort|Paris,buzzword|Digitalisierung,Undirected,1
+ort|Paris,buzzword|Nachhaltigkeit / Umwelt,Undirected,1
+ort|Rot an der Rot,buzzword|China,Undirected,1
+ort|Kassel,buzzword|Kultur / Kunst,Undirected,1
+ort|Homburg (Saar),buzzword|Demokratie,Undirected,1
+ort|Homburg (Saar),buzzword|Gender / Feminismus,Undirected,1
+ort|Schweiz,buzzword|Demokratie,Undirected,1
+ort|Schweiz,buzzword|Wirtschaft,Undirected,1
+ort|Schweiz,buzzword|Kultur / Kunst,Undirected,1
+ort|Schweiz,buzzword|Arbeit / Arbeitswelt,Undirected,1
+ort|Bern,buzzword|Klima,Undirected,1
+ort|Bern,buzzword|Energie,Undirected,1
+ort|Bern,buzzword|Gender / Feminismus,Undirected,1
+ort|Bern,buzzword|Nachhaltigkeit / Umwelt,Undirected,1
+ort|Bern,buzzword|Wirtschaft,Undirected,1
+ort|Bern,buzzword|Kultur / Kunst,Undirected,1
+ort|Bern,buzzword|Arbeit / Arbeitswelt,Undirected,1
+ort|Magliaso,buzzword|KI / Künstl. Intelligenz,Undirected,1
+ort|Magliaso,buzzword|Energie,Undirected,1
+ort|Bautzen,buzzword|Energie,Undirected,1
+ort|Bautzen,buzzword|Gender / Feminismus,Undirected,1
+ort|Bautzen,buzzword|Nachhaltigkeit / Umwelt,Undirected,1
+ort|Bautzen,buzzword|Wirtschaft,Undirected,1
+ort|Bautzen,buzzword|Bildung / Universität,Undirected,1
+ort|Bautzen,buzzword|Arbeit / Arbeitswelt,Undirected,1
+ort|Aachen,buzzword|Klima,Undirected,1
+ort|Aachen,buzzword|Energie,Undirected,1
+ort|Florenz,buzzword|Krieg / Konflikt,Undirected,1
+ort|Florenz,buzzword|Kultur / Kunst,Undirected,1
+ort|Florenz,buzzword|Arbeit / Arbeitswelt,Undirected,1
+ort|Tübingen,buzzword|Krieg / Konflikt,Undirected,1
+ort|Tübingen,buzzword|Kultur / Kunst,Undirected,1
+ort|Neumünster,buzzword|Gender / Feminismus,Undirected,1
+ort|Frankfurt/M.,buzzword|Kultur / Kunst,Undirected,1
+ort|Aachen,buzzword|Bildung / Universität,Undirected,1
+ort|Jena,buzzword|Leistung / Meritokratie,Undirected,1
+ort|Pullach,buzzword|Digitalisierung,Undirected,1
+ort|Heidelberg,buzzword|Nachhaltigkeit / Umwelt,Undirected,1
+ort|Halle,buzzword|Digitalisierung,Undirected,1
+ort|Halle,buzzword|Bildung / Universität,Undirected,1
+ort|Halle,buzzword|Arbeit / Arbeitswelt,Undirected,1
+ort|Bonn / Online,buzzword|Migration / Flucht,Undirected,1
+ort|Bonn / Online,buzzword|Gender / Feminismus,Undirected,1
+ort|Bonn / Online,buzzword|Religion / Glaube,Undirected,1
+ort|Bonn / Online,buzzword|Kultur / Kunst,Undirected,1
+ort|Hattingen,buzzword|Demokratie,Undirected,1
+ort|Magliaso,buzzword|Verantwortung / Ethik,Undirected,1
+ort|St. Johann,buzzword|KI / Künstl. Intelligenz,Undirected,1
+ort|Westernhohe,buzzword|Gender / Feminismus,Undirected,1
+ort|St. Johann,buzzword|Europa,Undirected,1
+ort|St. Johann,buzzword|Leistung / Meritokratie,Undirected,1
+ort|Bad Staffelstein,buzzword|Migration / Flucht,Undirected,1
+ort|Bad Staffelstein,buzzword|Nachhaltigkeit / Umwelt,Undirected,1
+ort|Bad Staffelstein,buzzword|Gesundheit / Medizin,Undirected,1
+ort|Magliaso,buzzword|Krieg / Konflikt,Undirected,1
+ort|Magliaso,buzzword|Wirtschaft,Undirected,1
+ort|Schmitten (Hochtaunus),buzzword|Migration / Flucht,Undirected,1
+ort|Schmitten (Hochtaunus),buzzword|Bildung / Universität,Undirected,1
+ort|Schmitten (Hochtaunus),buzzword|Kultur / Kunst,Undirected,1
+ort|Schmitten (Hochtaunus),buzzword|Arbeit / Arbeitswelt,Undirected,1
+ort|verschiedene Orte / Online,buzzword|Digitalisierung,Undirected,1
+ort|verschiedene Orte / Online,buzzword|Arbeit / Arbeitswelt,Undirected,1
+ort|Luzern und Alto Ticino,buzzword|Leistung / Meritokratie,Undirected,1
+ort|Luzern und Alto Ticino,buzzword|Wirtschaft,Undirected,1
+ort|Luzern und Alto Ticino,buzzword|Bildung / Universität,Undirected,1
+ort|Luzern und Alto Ticino,buzzword|Gesundheit / Medizin,Undirected,1
+ort|Luzern und Alto Ticino,buzzword|Kultur / Kunst,Undirected,1
+ort|Luzern und Alto Ticino,buzzword|Arbeit / Arbeitswelt,Undirected,1
+ort|Verschiedene Orte,buzzword|Leistung / Meritokratie,Undirected,1
+ort|Verschiedene Orte,buzzword|KI / Künstl. Intelligenz,Undirected,1
+ort|Verschiedene Orte,buzzword|Gender / Feminismus,Undirected,1
+ort|Verschiedene Orte,buzzword|Verantwortung / Ethik,Undirected,1

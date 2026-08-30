@@ -1,0 +1,125 @@
+[
+  {
+    "title": "SMP (SmP/gemeinsam)",
+    "events": 211,
+    "n_topics": 9,
+    "noise": 0.0806,
+    "top_topics": [
+      {
+        "topic": 0,
+        "name": "0_Program events announcements",
+        "count": 21
+      },
+      {
+        "topic": 1,
+        "name": "1_Queer academic events",
+        "count": 14
+      },
+      {
+        "topic": 2,
+        "name": "2_Democracy and geopolitical crises",
+        "count": 46
+      },
+      {
+        "topic": 3,
+        "name": "3_Sustainable future events",
+        "count": 49
+      },
+      {
+        "topic": 4,
+        "name": "4_Medical ethics & data",
+        "count": 10
+      },
+      {
+        "topic": 5,
+        "name": "5_Europe's digital future",
+        "count": 16
+      },
+      {
+        "topic": 6,
+        "name": "6_Physics meets Politics",
+        "count": 5
+      },
+      {
+        "topic": 7,
+        "name": "7_Art, culture, and digital aesthetics",
+        "count": 11
+      },
+      {
+        "topic": 8,
+        "name": "8_Science and society events",
+        "count": 22
+      }
+    ],
+    "folder": "stusti-smp"
+  },
+  {
+    "title": "Sonstige Programme (Akademie, Kolleg, ...)",
+    "events": 1476,
+    "n_topics": 14,
+    "noise": 0.1551,
+    "top_topics": [
+      {
+        "topic": 0,
+        "name": "0_Academic events and workshops",
+        "count": 417
+      },
+      {
+        "topic": 1,
+        "name": "1_Global governance challenges",
+        "count": 261
+      },
+      {
+        "topic": 2,
+        "name": "2_Health sciences and biology",
+        "count": 126
+      },
+      {
+        "topic": 3,
+        "name": "3_Music and arts workshops",
+        "count": 112
+      },
+      {
+        "topic": 4,
+        "name": "4_Language and cultural training",
+        "count": 81
+      },
+      {
+        "topic": 5,
+        "name": "5_Jewish history in Lithuania",
+        "count": 70
+      },
+      {
+        "topic": 6,
+        "name": "6_China's global role",
+        "count": 64
+      },
+      {
+        "topic": 7,
+        "name": "7_Advanced physics and mathematics",
+        "count": 38
+      },
+      {
+        "topic": 8,
+        "name": "8_Legal theory and human rights",
+        "count": 27
+      },
+      {
+        "topic": 9,
+        "name": "9_Jewish history and conflicts",
+        "count": 18
+      },
+      {
+        "topic": 10,
+        "name": "10_Journalismus und Medienwandel",
+        "count": 14
+      },
+      {
+        "topic": 11,
+        "name": "11_Ethical representations of death",
+        "count": 7
+      }
+    ],
+    "folder": "stusti-sonstige"
+  }
+]

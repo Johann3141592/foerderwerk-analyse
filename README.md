@@ -1,141 +1,85 @@
-# Unsupervised Topic Analysis (from scratch)
+# Topic- & Netzwerk-Analyse der Förderwerk-Veranstaltungen
 
-Two notebooks on the same dataset:
+Analyse der Veranstaltungen der deutschen **Begabtenförderungswerke** (Studienstiftung,
+Heinrich-Böll, Friedrich-Naumann, Friedrich-Ebert, Rosa-Luxemburg, Villigst, ELES,
+Avicenna u. a.) — auf **denselben Rohdaten** in zwei Strängen:
 
-| notebook | what it is |
-|----------|------------|
-| `topic_analysis.ipynb` | the pipeline built **by hand**, step by step — the main one |
-| `topic_analysis_bertopic.ipynb` | the same job in ~5 cells via **BERTopic**, for comparison |
+1. **Topic-Analysis** (BERTopic): Welche Themen behandeln die Veranstaltungen der Werke?
+2. **Netzwerk-Analyse** (Gephi): Wie hängen Werke, Orte, Themen und Buzzwords zusammen?
 
-## The hand-built pipeline
-
-`topic_analysis.ipynb` builds a topic-modeling pipeline for social-media data
-**by hand** — no BERTopic — so every step is explicit and controllable:
+## Repository-Layout
 
 ```
-load & clean  →  embeddings  →  UMAP  →  HDBSCAN  →  c-TF-IDF + LLM labeling  →  viz  →  evaluation
+data/                    Rohdaten (events.csv, events.db, Anreicherung, Caches)  [data/README.md]
+scripts/                 Daten-Pipeline: scrape/ + process/ + export/            [scripts/README.md]
+  scrape/                Web-Scraper (Live, Wayback, PDF)
+  process/               bereinigen (Duplikate, Enrichment, Stusti-Netz)
+  export/                Gephi-CSVs + Buzzword-Plots
+output/gephi/            Gephi-Exporte (Netzwerke + je README)                    [output/gephi/README.md]
+output/plots/            Buzzword-Diagramme
+results/                 BERTopic-Ergebnisse (je Förderwerk)                      [results/README.md]
+artifacts/               Caches (Embeddings etc.)
+
+topic_analysis_bertopic.ipynb   BERTopic-Pipeline im Notebook (Filter: Jahr/Werk)
+run_all_werke.py                BERTopic je Förderwerk + aggregate.html
+run_stusti_smp.py               StuSti: SmP vs. sonstige Programme
+fetch_stusti_categories.py      StuSti-Kategorien aus der Kalender-API ziehen
+
+paths.py                 zentrale Pfad-Auflösung (von allen Scripten importiert)
+buzzwords.py / topics.py Buzzword-/Themen-Definitionen (Regex)
 ```
 
-- **Embeddings:** `all-MiniLM-L6-v2` via `sentence-transformers`, MPS-accelerated on Apple Silicon.
-- **Clustering:** UMAP (5D for clustering, 2D for viz) + HDBSCAN.
-- **Labeling:** class-based TF-IDF (c-TF-IDF) for keywords, then a local **Ollama** LLM
-  (`gemma3:12b`) turns keywords + representative tweets into a human label via structured JSON output.
-- **Caching:** expensive steps (embeddings, UMAP) are written to `artifacts/` so a kernel
-  restart doesn't recompute them.
+Die Daten stammen aus den Websites/APIs der Förderwerke (teils über die Wayback Machine
+rekonstruiert). Herkunft, Dateiformate und **wie weitergescraped wird**, steht in
+`data/README.md` und `scripts/README.md`.
 
-## Setup
-
-Requires [`uv`](https://docs.astral.sh/uv/) and a running [Ollama](https://ollama.com).
+## Schnellstart — Topic-Analysis
 
 ```bash
-# 1. Install dependencies (creates .venv with Python 3.12)
-uv sync
-
-# 2. Pull the LLM used for topic labeling
-ollama pull gemma3:12b
-
-# 3. Launch Jupyter
-uv run jupyter lab topic_analysis.ipynb
-```
-
-Then **Run All**. Thanks to `artifacts/` caching, only the first run pays the full
-embedding + UMAP cost; subsequent runs after a kernel restart are fast.
-
-## Running on a JupyterHub
-
-For hubs that clone this repo and install with plain pip (no `uv`), use `requirements.txt`:
-
-```bash
-pip install -r requirements.txt
-```
-
-It targets **Python 3.12** and pins **CPU-only torch**, which is what keeps the image
-buildable. A plain `torch` requirement resolves to the CUDA build on Linux and drags in
-~2 GB of `nvidia-*` runtime packages that a GPU-less hub never uses:
-
-| | packages | download |
-|---|---:|---:|
-| plain `torch` | 104 | ~2975 MB |
-| `torch==2.13.0+cpu` | 85 | **~444 MB** |
-
-The `+cpu` tag is load-bearing — a bare `torch` alongside `--extra-index-url` lets pip take
-the CUDA wheel from PyPI anyway. See the comments in `requirements.txt` for the details and
-for the numpy/Python-version caveat.
-
-Three things behave differently there than on a local machine:
-
-- **No Ollama.** `topic_analysis.ipynb` §5 falls back to the committed
-  `artifacts/cluster_labels.json` and never calls the LLM, so it runs fine.
-  `topic_analysis_bertopic.ipynb` needs no LLM at all — prefer it on a hub.
-- **Precomputed embeddings.** `topic_analysis_bertopic.ipynb` ships with its embeddings,
-  its 2-D projection and the corpus itself (~19 MB in `artifacts/`), so a hub run does no
-  encoding and no dataset download. Only the UMAP inside BERTopic still fits, which takes
-  seconds. The hand-built notebook's caches are *not* committed — run that one locally.
-- **Thread oversubscription.** torch and OpenBLAS size their thread pools from the host's
-  core count, not the container's cgroup quota, so dozens of threads end up fighting over a
-  fraction of a core. Measured effect: ~3 documents/second on a hub against ~96 on a single
-  laptop core. Both notebooks now detect the real limit and cap the pools — the setup cell
-  prints `usable cores: N`, which is worth a glance if anything still runs slowly.
-
-### Troubleshooting: `LookupError: ContextVar 'shell_parent'`
-
-If a cell dies mid-download with a `LookupError` on `shell_parent` or `parent_header`, that is
-not a download failure — it is the progress bar crashing. `huggingface_hub`'s Xet transfer
-reports progress from a background thread; `tqdm`'s widget bars try to send a comm message from
-there, and ipykernel's context variables are only bound on the main thread.
-
-Both notebooks now set these at the top of the setup cell, before any HF import:
-
-```python
-os.environ.setdefault("HF_HUB_DISABLE_PROGRESS_BARS", "1")
-os.environ.setdefault("HF_HUB_DISABLE_XET", "1")
-```
-
-If you hit the same crash from another library's bars, `TQDM_DISABLE=1` in the kernel
-environment turns off all of them.
-
-> ⚠️ `cluster_labels.json` maps **cluster ids** to labels, with nothing tying it to the run that
-> produced them. UMAP and HDBSCAN are only deterministic for a fixed platform and library set, so
-> after a cold recompute on different hardware the ids may not line up and labels can silently
-> attach to the wrong clusters. If §5's labels look implausible, delete the file and either
-> relabel with Ollama or read the c-TF-IDF terms directly. The BERTopic notebook is immune —
-> it derives its names from the keywords of the run in front of you.
-
-## The BERTopic comparison
-
-`topic_analysis_bertopic.ipynb` runs the identical dataset through BERTopic, which packages
-exactly the same steps (embeddings → UMAP → HDBSCAN → c-TF-IDF) behind one `fit_transform`.
-It exists to show the trade-off — and for its four built-in Plotly views, which would each be
-an afternoon of hand-written charting:
-
-```python
-model.visualize_documents()   # every tweet as a point, colored by topic
-model.visualize_barchart()    # top c-TF-IDF terms per topic
-model.visualize_hierarchy()   # dendrogram over topic embeddings
-model.visualize_heatmap()     # topic-to-topic similarity matrix
-```
-
-No Ollama needed — BERTopic names topics from their keywords instead of via an LLM.
-
-```bash
+uv sync                                     # oder: pip install -r requirements.txt
 uv run jupyter lab topic_analysis_bertopic.ipynb
 ```
 
-## Notes
+Oder als Script (ein Lauf pro Förderwerk, aggregiert über alle Jahre):
 
-- **Hardware:** tuned for a Mac M1 (32 GB). `sentence-transformers` uses the MPS backend
-  automatically when available; falls back to CPU otherwise.
-- **Model swap:** the Ollama model is a variable (`OLLAMA_MODEL`) at the top of the notebook.
-- **Clearing the cache:** delete `artifacts/` to force a full recompute.
-
-## Layout
-
-```
-pyproject.toml                   # uv-managed project + deps
-topic_analysis.ipynb             # the hand-built pipeline (sectioned by Markdown headers)
-topic_analysis_bertopic.ipynb    # the same job via BERTopic + its four visualizations
-artifacts/                       # cached embeddings (*.npy) and intermediate frames (*.parquet)
+```bash
+python run_all_werke.py
+# öffne results/aggregate.html (am besten via: python -m http.server)
 ```
 
-Both notebooks share `artifacts/raw.parquet`; their embedding caches are separate files
-(different models), so neither invalidates the other.
+Topic-Labels sind per Default c-TF-IDF-Keywords (kein Key nötig). Für **menschenlesbare
+Labels** setzt du einen **eigenen** LLM-Key — es ist bewusst kein Anbieter festgelegt,
+jede OpenAI-kompatible API geht (auch ein lokal gehostetes Open-Weight-LLM):
+
+```bash
+# DeepSeek (Default für base_url/model)
+export LLM_API_KEY=sk-...
+
+# OpenAI
+export LLM_API_KEY=sk-... LLM_BASE_URL=https://api.openai.com/v1 LLM_MODEL=gpt-4o-mini
+
+# lokales Open-Weight-LLM via Ollama (OpenAI-kompatibler Endpoint)
+export LLM_API_KEY=ollama LLM_BASE_URL=http://localhost:11434/v1 LLM_MODEL=llama3.1
+```
+
+Dafür ist zusätzlich das Paket `openai` nötig: `pip install openai`.
+
+## Schnellstart — Netzwerk-Analyse (Gephi)
+
+Die fertigen Netze liegen in `output/gephi/` (Import-Anleitung je Unterordner-`README.md`).
+Nach neuem Scrapen neu erzeugen:
+
+```bash
+python scripts/process/consolidate.py
+python scripts/process/enrich.py
+python scripts/export/export_gephi.py
+python scripts/export/build_analysis_networks.py
+```
+
+Pipeline-Abhängigkeiten sind in `pyproject.toml` / `requirements.txt` enthalten
+(`uv sync` bzw. `pip install -r requirements.txt` installiert alles).
+
+## Mitmachen / Konventionen
+
+Siehe `AGENTS.md` (Projektübersicht + Workflow für Agenten) und die `README.md` in den
+Unterordnern.

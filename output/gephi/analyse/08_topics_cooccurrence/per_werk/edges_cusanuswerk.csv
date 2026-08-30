@@ -1,0 +1,172 @@
+﻿Source,Target,Type,Weight,n_cooccur,jaccard
+topic|Arbeit & Arbeitsmarkt,topic|Daten & Datenschutz,Undirected,1.0,2,1.0
+topic|Arbeit & Arbeitsmarkt,topic|Europa & EU,Undirected,1.0,2,1.0
+topic|Arbeit & Arbeitsmarkt,topic|Geschichte & Erinnerung,Undirected,1.0,2,1.0
+topic|Arbeit & Arbeitsmarkt,topic|Hochschule & Wissenschaft,Undirected,1.0,2,1.0
+topic|Arbeit & Arbeitsmarkt,topic|Musik,Undirected,1.0,2,1.0
+topic|Daten & Datenschutz,topic|Europa & EU,Undirected,1.0,2,1.0
+topic|Daten & Datenschutz,topic|Geschichte & Erinnerung,Undirected,1.0,2,1.0
+topic|Daten & Datenschutz,topic|Hochschule & Wissenschaft,Undirected,1.0,2,1.0
+topic|Daten & Datenschutz,topic|Musik,Undirected,1.0,2,1.0
+topic|Europa & EU,topic|Geschichte & Erinnerung,Undirected,1.0,2,1.0
+topic|Europa & EU,topic|Hochschule & Wissenschaft,Undirected,1.0,2,1.0
+topic|Europa & EU,topic|Musik,Undirected,1.0,2,1.0
+topic|Geschichte & Erinnerung,topic|Hochschule & Wissenschaft,Undirected,1.0,2,1.0
+topic|Geschichte & Erinnerung,topic|Musik,Undirected,1.0,2,1.0
+topic|Hochschule & Wissenschaft,topic|Musik,Undirected,1.0,2,1.0
+topic|Arbeit & Arbeitsmarkt,topic|Armut & Ungleichheit,Undirected,0.5,1,0.5
+topic|Arbeit & Arbeitsmarkt,topic|Digitalisierung,Undirected,0.5,1,0.5
+topic|Arbeit & Arbeitsmarkt,topic|Ethik & Werte,Undirected,0.5,1,0.5
+topic|Arbeit & Arbeitsmarkt,topic|Gender & Feminismus,Undirected,0.5,1,0.5
+topic|Arbeit & Arbeitsmarkt,topic|Gesundheit & Pflege,Undirected,0.5,1,0.5
+topic|Arbeit & Arbeitsmarkt,topic|Globaler Süden,Undirected,0.5,1,0.5
+topic|Arbeit & Arbeitsmarkt,topic|Kultur & Kunst,Undirected,0.5,1,0.5
+topic|Arbeit & Arbeitsmarkt,topic|Psychische Gesundheit,Undirected,0.5,1,0.5
+topic|Arbeit & Arbeitsmarkt,topic|Religion & Glaube,Undirected,0.5,1,0.5
+topic|Arbeit & Arbeitsmarkt,topic|Schule & Bildung,Undirected,0.5,1,0.5
+topic|Arbeit & Arbeitsmarkt,topic|Weiterbildung,Undirected,0.5,1,0.5
+topic|Arbeit & Arbeitsmarkt,topic|Wohnen & Stadt,Undirected,0.5,1,0.5
+topic|Arbeit & Arbeitsmarkt,topic|Zivilgesellschaft & Protest,Undirected,0.5,1,0.5
+topic|Armut & Ungleichheit,topic|Daten & Datenschutz,Undirected,0.5,1,0.5
+topic|Armut & Ungleichheit,topic|Digitalisierung,Undirected,0.5,1,1.0
+topic|Armut & Ungleichheit,topic|Ethik & Werte,Undirected,0.5,1,1.0
+topic|Armut & Ungleichheit,topic|Europa & EU,Undirected,0.5,1,0.5
+topic|Armut & Ungleichheit,topic|Gender & Feminismus,Undirected,0.5,1,1.0
+topic|Armut & Ungleichheit,topic|Geschichte & Erinnerung,Undirected,0.5,1,0.5
+topic|Armut & Ungleichheit,topic|Gesundheit & Pflege,Undirected,0.5,1,1.0
+topic|Armut & Ungleichheit,topic|Globaler Süden,Undirected,0.5,1,1.0
+topic|Armut & Ungleichheit,topic|Hochschule & Wissenschaft,Undirected,0.5,1,0.5
+topic|Armut & Ungleichheit,topic|Kultur & Kunst,Undirected,0.5,1,1.0
+topic|Armut & Ungleichheit,topic|Musik,Undirected,0.5,1,0.5
+topic|Armut & Ungleichheit,topic|Psychische Gesundheit,Undirected,0.5,1,1.0
+topic|Armut & Ungleichheit,topic|Religion & Glaube,Undirected,0.5,1,1.0
+topic|Armut & Ungleichheit,topic|Schule & Bildung,Undirected,0.5,1,1.0
+topic|Armut & Ungleichheit,topic|Weiterbildung,Undirected,0.5,1,1.0
+topic|Armut & Ungleichheit,topic|Wohnen & Stadt,Undirected,0.5,1,1.0
+topic|Armut & Ungleichheit,topic|Zivilgesellschaft & Protest,Undirected,0.5,1,1.0
+topic|Daten & Datenschutz,topic|Digitalisierung,Undirected,0.5,1,0.5
+topic|Daten & Datenschutz,topic|Ethik & Werte,Undirected,0.5,1,0.5
+topic|Daten & Datenschutz,topic|Gender & Feminismus,Undirected,0.5,1,0.5
+topic|Daten & Datenschutz,topic|Gesundheit & Pflege,Undirected,0.5,1,0.5
+topic|Daten & Datenschutz,topic|Globaler Süden,Undirected,0.5,1,0.5
+topic|Daten & Datenschutz,topic|Kultur & Kunst,Undirected,0.5,1,0.5
+topic|Daten & Datenschutz,topic|Psychische Gesundheit,Undirected,0.5,1,0.5
+topic|Daten & Datenschutz,topic|Religion & Glaube,Undirected,0.5,1,0.5
+topic|Daten & Datenschutz,topic|Schule & Bildung,Undirected,0.5,1,0.5
+topic|Daten & Datenschutz,topic|Weiterbildung,Undirected,0.5,1,0.5
+topic|Daten & Datenschutz,topic|Wohnen & Stadt,Undirected,0.5,1,0.5
+topic|Daten & Datenschutz,topic|Zivilgesellschaft & Protest,Undirected,0.5,1,0.5
+topic|Digitalisierung,topic|Ethik & Werte,Undirected,0.5,1,1.0
+topic|Digitalisierung,topic|Europa & EU,Undirected,0.5,1,0.5
+topic|Digitalisierung,topic|Gender & Feminismus,Undirected,0.5,1,1.0
+topic|Digitalisierung,topic|Geschichte & Erinnerung,Undirected,0.5,1,0.5
+topic|Digitalisierung,topic|Gesundheit & Pflege,Undirected,0.5,1,1.0
+topic|Digitalisierung,topic|Globaler Süden,Undirected,0.5,1,1.0
+topic|Digitalisierung,topic|Hochschule & Wissenschaft,Undirected,0.5,1,0.5
+topic|Digitalisierung,topic|Kultur & Kunst,Undirected,0.5,1,1.0
+topic|Digitalisierung,topic|Musik,Undirected,0.5,1,0.5
+topic|Digitalisierung,topic|Psychische Gesundheit,Undirected,0.5,1,1.0
+topic|Digitalisierung,topic|Religion & Glaube,Undirected,0.5,1,1.0
+topic|Digitalisierung,topic|Schule & Bildung,Undirected,0.5,1,1.0
+topic|Digitalisierung,topic|Weiterbildung,Undirected,0.5,1,1.0
+topic|Digitalisierung,topic|Wohnen & Stadt,Undirected,0.5,1,1.0
+topic|Digitalisierung,topic|Zivilgesellschaft & Protest,Undirected,0.5,1,1.0
+topic|Ethik & Werte,topic|Europa & EU,Undirected,0.5,1,0.5
+topic|Ethik & Werte,topic|Gender & Feminismus,Undirected,0.5,1,1.0
+topic|Ethik & Werte,topic|Geschichte & Erinnerung,Undirected,0.5,1,0.5
+topic|Ethik & Werte,topic|Gesundheit & Pflege,Undirected,0.5,1,1.0
+topic|Ethik & Werte,topic|Globaler Süden,Undirected,0.5,1,1.0
+topic|Ethik & Werte,topic|Hochschule & Wissenschaft,Undirected,0.5,1,0.5
+topic|Ethik & Werte,topic|Kultur & Kunst,Undirected,0.5,1,1.0
+topic|Ethik & Werte,topic|Musik,Undirected,0.5,1,0.5
+topic|Ethik & Werte,topic|Psychische Gesundheit,Undirected,0.5,1,1.0
+topic|Ethik & Werte,topic|Religion & Glaube,Undirected,0.5,1,1.0
+topic|Ethik & Werte,topic|Schule & Bildung,Undirected,0.5,1,1.0
+topic|Ethik & Werte,topic|Weiterbildung,Undirected,0.5,1,1.0
+topic|Ethik & Werte,topic|Wohnen & Stadt,Undirected,0.5,1,1.0
+topic|Ethik & Werte,topic|Zivilgesellschaft & Protest,Undirected,0.5,1,1.0
+topic|Europa & EU,topic|Gender & Feminismus,Undirected,0.5,1,0.5
+topic|Europa & EU,topic|Gesundheit & Pflege,Undirected,0.5,1,0.5
+topic|Europa & EU,topic|Globaler Süden,Undirected,0.5,1,0.5
+topic|Europa & EU,topic|Kultur & Kunst,Undirected,0.5,1,0.5
+topic|Europa & EU,topic|Psychische Gesundheit,Undirected,0.5,1,0.5
+topic|Europa & EU,topic|Religion & Glaube,Undirected,0.5,1,0.5
+topic|Europa & EU,topic|Schule & Bildung,Undirected,0.5,1,0.5
+topic|Europa & EU,topic|Weiterbildung,Undirected,0.5,1,0.5
+topic|Europa & EU,topic|Wohnen & Stadt,Undirected,0.5,1,0.5
+topic|Europa & EU,topic|Zivilgesellschaft & Protest,Undirected,0.5,1,0.5
+topic|Gender & Feminismus,topic|Geschichte & Erinnerung,Undirected,0.5,1,0.5
+topic|Gender & Feminismus,topic|Gesundheit & Pflege,Undirected,0.5,1,1.0
+topic|Gender & Feminismus,topic|Globaler Süden,Undirected,0.5,1,1.0
+topic|Gender & Feminismus,topic|Hochschule & Wissenschaft,Undirected,0.5,1,0.5
+topic|Gender & Feminismus,topic|Kultur & Kunst,Undirected,0.5,1,1.0
+topic|Gender & Feminismus,topic|Musik,Undirected,0.5,1,0.5
+topic|Gender & Feminismus,topic|Psychische Gesundheit,Undirected,0.5,1,1.0
+topic|Gender & Feminismus,topic|Religion & Glaube,Undirected,0.5,1,1.0
+topic|Gender & Feminismus,topic|Schule & Bildung,Undirected,0.5,1,1.0
+topic|Gender & Feminismus,topic|Weiterbildung,Undirected,0.5,1,1.0
+topic|Gender & Feminismus,topic|Wohnen & Stadt,Undirected,0.5,1,1.0
+topic|Gender & Feminismus,topic|Zivilgesellschaft & Protest,Undirected,0.5,1,1.0
+topic|Geschichte & Erinnerung,topic|Gesundheit & Pflege,Undirected,0.5,1,0.5
+topic|Geschichte & Erinnerung,topic|Globaler Süden,Undirected,0.5,1,0.5
+topic|Geschichte & Erinnerung,topic|Kultur & Kunst,Undirected,0.5,1,0.5
+topic|Geschichte & Erinnerung,topic|Psychische Gesundheit,Undirected,0.5,1,0.5
+topic|Geschichte & Erinnerung,topic|Religion & Glaube,Undirected,0.5,1,0.5
+topic|Geschichte & Erinnerung,topic|Schule & Bildung,Undirected,0.5,1,0.5
+topic|Geschichte & Erinnerung,topic|Weiterbildung,Undirected,0.5,1,0.5
+topic|Geschichte & Erinnerung,topic|Wohnen & Stadt,Undirected,0.5,1,0.5
+topic|Geschichte & Erinnerung,topic|Zivilgesellschaft & Protest,Undirected,0.5,1,0.5
+topic|Gesundheit & Pflege,topic|Globaler Süden,Undirected,0.5,1,1.0
+topic|Gesundheit & Pflege,topic|Hochschule & Wissenschaft,Undirected,0.5,1,0.5
+topic|Gesundheit & Pflege,topic|Kultur & Kunst,Undirected,0.5,1,1.0
+topic|Gesundheit & Pflege,topic|Musik,Undirected,0.5,1,0.5
+topic|Gesundheit & Pflege,topic|Psychische Gesundheit,Undirected,0.5,1,1.0
+topic|Gesundheit & Pflege,topic|Religion & Glaube,Undirected,0.5,1,1.0
+topic|Gesundheit & Pflege,topic|Schule & Bildung,Undirected,0.5,1,1.0
+topic|Gesundheit & Pflege,topic|Weiterbildung,Undirected,0.5,1,1.0
+topic|Gesundheit & Pflege,topic|Wohnen & Stadt,Undirected,0.5,1,1.0
+topic|Gesundheit & Pflege,topic|Zivilgesellschaft & Protest,Undirected,0.5,1,1.0
+topic|Globaler Süden,topic|Hochschule & Wissenschaft,Undirected,0.5,1,0.5
+topic|Globaler Süden,topic|Kultur & Kunst,Undirected,0.5,1,1.0
+topic|Globaler Süden,topic|Musik,Undirected,0.5,1,0.5
+topic|Globaler Süden,topic|Psychische Gesundheit,Undirected,0.5,1,1.0
+topic|Globaler Süden,topic|Religion & Glaube,Undirected,0.5,1,1.0
+topic|Globaler Süden,topic|Schule & Bildung,Undirected,0.5,1,1.0
+topic|Globaler Süden,topic|Weiterbildung,Undirected,0.5,1,1.0
+topic|Globaler Süden,topic|Wohnen & Stadt,Undirected,0.5,1,1.0
+topic|Globaler Süden,topic|Zivilgesellschaft & Protest,Undirected,0.5,1,1.0
+topic|Hochschule & Wissenschaft,topic|Kultur & Kunst,Undirected,0.5,1,0.5
+topic|Hochschule & Wissenschaft,topic|Psychische Gesundheit,Undirected,0.5,1,0.5
+topic|Hochschule & Wissenschaft,topic|Religion & Glaube,Undirected,0.5,1,0.5
+topic|Hochschule & Wissenschaft,topic|Schule & Bildung,Undirected,0.5,1,0.5
+topic|Hochschule & Wissenschaft,topic|Weiterbildung,Undirected,0.5,1,0.5
+topic|Hochschule & Wissenschaft,topic|Wohnen & Stadt,Undirected,0.5,1,0.5
+topic|Hochschule & Wissenschaft,topic|Zivilgesellschaft & Protest,Undirected,0.5,1,0.5
+topic|Kultur & Kunst,topic|Musik,Undirected,0.5,1,0.5
+topic|Kultur & Kunst,topic|Psychische Gesundheit,Undirected,0.5,1,1.0
+topic|Kultur & Kunst,topic|Religion & Glaube,Undirected,0.5,1,1.0
+topic|Kultur & Kunst,topic|Schule & Bildung,Undirected,0.5,1,1.0
+topic|Kultur & Kunst,topic|Weiterbildung,Undirected,0.5,1,1.0
+topic|Kultur & Kunst,topic|Wohnen & Stadt,Undirected,0.5,1,1.0
+topic|Kultur & Kunst,topic|Zivilgesellschaft & Protest,Undirected,0.5,1,1.0
+topic|Musik,topic|Psychische Gesundheit,Undirected,0.5,1,0.5
+topic|Musik,topic|Religion & Glaube,Undirected,0.5,1,0.5
+topic|Musik,topic|Schule & Bildung,Undirected,0.5,1,0.5
+topic|Musik,topic|Weiterbildung,Undirected,0.5,1,0.5
+topic|Musik,topic|Wohnen & Stadt,Undirected,0.5,1,0.5
+topic|Musik,topic|Zivilgesellschaft & Protest,Undirected,0.5,1,0.5
+topic|Psychische Gesundheit,topic|Religion & Glaube,Undirected,0.5,1,1.0
+topic|Psychische Gesundheit,topic|Schule & Bildung,Undirected,0.5,1,1.0
+topic|Psychische Gesundheit,topic|Weiterbildung,Undirected,0.5,1,1.0
+topic|Psychische Gesundheit,topic|Wohnen & Stadt,Undirected,0.5,1,1.0
+topic|Psychische Gesundheit,topic|Zivilgesellschaft & Protest,Undirected,0.5,1,1.0
+topic|Religion & Glaube,topic|Schule & Bildung,Undirected,0.5,1,1.0
+topic|Religion & Glaube,topic|Weiterbildung,Undirected,0.5,1,1.0
+topic|Religion & Glaube,topic|Wohnen & Stadt,Undirected,0.5,1,1.0
+topic|Religion & Glaube,topic|Zivilgesellschaft & Protest,Undirected,0.5,1,1.0
+topic|Schule & Bildung,topic|Weiterbildung,Undirected,0.5,1,1.0
+topic|Schule & Bildung,topic|Wohnen & Stadt,Undirected,0.5,1,1.0
+topic|Schule & Bildung,topic|Zivilgesellschaft & Protest,Undirected,0.5,1,1.0
+topic|Weiterbildung,topic|Wohnen & Stadt,Undirected,0.5,1,1.0
+topic|Weiterbildung,topic|Zivilgesellschaft & Protest,Undirected,0.5,1,1.0
+topic|Wohnen & Stadt,topic|Zivilgesellschaft & Protest,Undirected,0.5,1,1.0

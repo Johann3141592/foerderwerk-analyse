@@ -1,0 +1,12 @@
+﻿Id,Label,type,color,n_events,n_buzzwords,start_jahr,end_jahr
+werk|Avicenna-Studienwerk,Avicenna-Studienwerk,werk,#7F7F7F,219,20,2015,2022
+werk|Cusanuswerk,Cusanuswerk,werk,#9C755F,2,10,,
+werk|Ernst-Ludwig-Ehrlich-Studienwerk (ELES),Ernst-Ludwig-Ehrlich-Studienwerk (ELES),werk,#17BECF,8,4,2025,2027
+werk|Evangelisches Studienwerk Villigst,Evangelisches Studienwerk Villigst,werk,#BCBD22,203,20,2024,2026
+werk|Friedrich-Ebert-Stiftung,Friedrich-Ebert-Stiftung,werk,#9467BD,249,20,2022,2027
+werk|Friedrich-Naumann-Stiftung,Friedrich-Naumann-Stiftung,werk,#2CA02C,2546,20,2020,2026
+werk|Hanns-Seidel-Stiftung,Hanns-Seidel-Stiftung,werk,#8C564B,10,9,2026,2026
+werk|Hans-Böckler-Stiftung,Hans-Böckler-Stiftung,werk,#E377C2,9,16,2026,2026
+werk|Heinrich-Böll-Stiftung,Heinrich-Böll-Stiftung,werk,#FF7F0E,1132,20,2015,2026
+werk|Rosa-Luxemburg-Stiftung,Rosa-Luxemburg-Stiftung,werk,#D62728,802,20,2017,2026
+werk|Studienstiftung des deutschen Volkes,Studienstiftung des deutschen Volkes,werk,#1F77B4,1846,20,2020,2027

@@ -1,0 +1,1232 @@
+﻿Source,Target,werk,Type,Weight,n_cooccur,jaccard
+buzzword|Arbeit / Arbeitswelt,buzzword|Bildung / Universität,Studienstiftung des deutschen Volkes,Undirected,0.3597,664,0.476
+buzzword|Arbeit / Arbeitswelt,buzzword|Kultur / Kunst,Studienstiftung des deutschen Volkes,Undirected,0.2427,448,0.3336
+buzzword|Bildung / Universität,buzzword|Kultur / Kunst,Studienstiftung des deutschen Volkes,Undirected,0.2021,373,0.304
+buzzword|Arbeit / Arbeitswelt,buzzword|Wirtschaft,Studienstiftung des deutschen Volkes,Undirected,0.1566,289,0.2286
+buzzword|Europa,buzzword|Krieg / Konflikt,Friedrich-Naumann-Stiftung,Undirected,0.097,247,0.2791
+buzzword|Bildung / Universität,buzzword|Wirtschaft,Studienstiftung des deutschen Volkes,Undirected,0.1311,242,0.2161
+buzzword|Arbeit / Arbeitswelt,buzzword|Bildung / Universität,Friedrich-Naumann-Stiftung,Undirected,0.0899,229,0.2009
+buzzword|Arbeit / Arbeitswelt,buzzword|Wirtschaft,Friedrich-Naumann-Stiftung,Undirected,0.0896,228,0.1929
+buzzword|Arbeit / Arbeitswelt,buzzword|Bildung / Universität,Rosa-Luxemburg-Stiftung,Undirected,0.2569,206,0.4087
+buzzword|Arbeit / Arbeitswelt,buzzword|Gesundheit / Medizin,Studienstiftung des deutschen Volkes,Undirected,0.1073,198,0.1679
+buzzword|Arbeit / Arbeitswelt,buzzword|Krieg / Konflikt,Friedrich-Naumann-Stiftung,Undirected,0.0754,192,0.1542
+buzzword|Arbeit / Arbeitswelt,buzzword|Digitalisierung,Studienstiftung des deutschen Volkes,Undirected,0.1018,188,0.151
+buzzword|Krieg / Konflikt,buzzword|Wirtschaft,Friedrich-Naumann-Stiftung,Undirected,0.0723,184,0.1834
+buzzword|Europa,buzzword|Wirtschaft,Friedrich-Naumann-Stiftung,Undirected,0.0719,183,0.1985
+buzzword|Demokratie,buzzword|Krieg / Konflikt,Friedrich-Naumann-Stiftung,Undirected,0.0715,182,0.185
+buzzword|Arbeit / Arbeitswelt,buzzword|Krieg / Konflikt,Studienstiftung des deutschen Volkes,Undirected,0.0964,178,0.1475
+buzzword|Bildung / Universität,buzzword|Europa,Studienstiftung des deutschen Volkes,Undirected,0.0948,175,0.1613
+buzzword|Arbeit / Arbeitswelt,buzzword|Klima,Studienstiftung des deutschen Volkes,Undirected,0.0932,172,0.1449
+buzzword|Bildung / Universität,buzzword|Gesundheit / Medizin,Studienstiftung des deutschen Volkes,Undirected,0.0926,171,0.1685
+buzzword|Arbeit / Arbeitswelt,buzzword|Europa,Studienstiftung des deutschen Volkes,Undirected,0.0926,171,0.1336
+buzzword|Kultur / Kunst,buzzword|Wirtschaft,Studienstiftung des deutschen Volkes,Undirected,0.0905,167,0.1802
+buzzword|Arbeit / Arbeitswelt,buzzword|Nachhaltigkeit / Umwelt,Studienstiftung des deutschen Volkes,Undirected,0.0894,165,0.1385
+buzzword|Arbeit / Arbeitswelt,buzzword|Migration / Flucht,Studienstiftung des deutschen Volkes,Undirected,0.0883,163,0.1363
+buzzword|Bildung / Universität,buzzword|Wirtschaft,Friedrich-Naumann-Stiftung,Undirected,0.0632,161,0.1681
+buzzword|Bildung / Universität,buzzword|Digitalisierung,Studienstiftung des deutschen Volkes,Undirected,0.0872,161,0.1489
+buzzword|Arbeit / Arbeitswelt,buzzword|Demokratie,Friedrich-Naumann-Stiftung,Undirected,0.0605,154,0.1247
+buzzword|Arbeit / Arbeitswelt,buzzword|Kultur / Kunst,Friedrich-Naumann-Stiftung,Undirected,0.0585,149,0.1321
+buzzword|Demokratie,buzzword|Europa,Friedrich-Naumann-Stiftung,Undirected,0.0585,149,0.1594
+buzzword|Demokratie,buzzword|Wirtschaft,Friedrich-Naumann-Stiftung,Undirected,0.057,145,0.1459
+buzzword|Arbeit / Arbeitswelt,buzzword|Europa,Friedrich-Naumann-Stiftung,Undirected,0.0566,144,0.1189
+buzzword|Arbeit / Arbeitswelt,buzzword|Verantwortung / Ethik,Studienstiftung des deutschen Volkes,Undirected,0.078,144,0.1218
+buzzword|Bildung / Universität,buzzword|Krieg / Konflikt,Friedrich-Naumann-Stiftung,Undirected,0.0562,143,0.1426
+buzzword|Bildung / Universität,buzzword|Demokratie,Friedrich-Naumann-Stiftung,Undirected,0.055,140,0.1461
+buzzword|Bildung / Universität,buzzword|Europa,Friedrich-Naumann-Stiftung,Undirected,0.0526,134,0.1441
+buzzword|Bildung / Universität,buzzword|Nachhaltigkeit / Umwelt,Studienstiftung des deutschen Volkes,Undirected,0.0726,134,0.13
+buzzword|Bildung / Universität,buzzword|Krieg / Konflikt,Studienstiftung des deutschen Volkes,Undirected,0.072,133,0.1254
+buzzword|Bildung / Universität,buzzword|Migration / Flucht,Studienstiftung des deutschen Volkes,Undirected,0.071,131,0.1263
+buzzword|Arbeit / Arbeitswelt,buzzword|Krieg / Konflikt,Rosa-Luxemburg-Stiftung,Undirected,0.1571,126,0.2515
+buzzword|Demokratie,buzzword|Recht / Justiz,Friedrich-Naumann-Stiftung,Undirected,0.0487,124,0.184
+buzzword|Bildung / Universität,buzzword|Kultur / Kunst,Friedrich-Naumann-Stiftung,Undirected,0.0487,124,0.1439
+buzzword|Bildung / Universität,buzzword|Klima,Studienstiftung des deutschen Volkes,Undirected,0.0666,123,0.1177
+buzzword|Arbeit / Arbeitswelt,buzzword|Gender / Feminismus,Studienstiftung des deutschen Volkes,Undirected,0.0661,122,0.104
+buzzword|Arbeit / Arbeitswelt,buzzword|Kultur / Kunst,Rosa-Luxemburg-Stiftung,Undirected,0.1509,121,0.2331
+buzzword|Arbeit / Arbeitswelt,buzzword|Demokratie,Rosa-Luxemburg-Stiftung,Undirected,0.1509,121,0.2597
+buzzword|Europa,buzzword|Wirtschaft,Studienstiftung des deutschen Volkes,Undirected,0.0639,118,0.1855
+buzzword|Arbeit / Arbeitswelt,buzzword|KI / Künstl. Intelligenz,Studienstiftung des deutschen Volkes,Undirected,0.0628,116,0.0984
+buzzword|Arbeit / Arbeitswelt,buzzword|Demokratie,Studienstiftung des deutschen Volkes,Undirected,0.0623,115,0.0924
+buzzword|Europa,buzzword|Migration / Flucht,Friedrich-Naumann-Stiftung,Undirected,0.0448,114,0.1624
+buzzword|Kultur / Kunst,buzzword|Wirtschaft,Friedrich-Naumann-Stiftung,Undirected,0.0448,114,0.1249
+buzzword|Arbeit / Arbeitswelt,buzzword|Wirtschaft,Rosa-Luxemburg-Stiftung,Undirected,0.1384,111,0.244
+buzzword|Klima,buzzword|Nachhaltigkeit / Umwelt,Studienstiftung des deutschen Volkes,Undirected,0.0601,111,0.3136
+buzzword|Arbeit / Arbeitswelt,buzzword|Gender / Feminismus,Friedrich-Naumann-Stiftung,Undirected,0.0432,110,0.1152
+buzzword|Arbeit / Arbeitswelt,buzzword|Recht / Justiz,Friedrich-Naumann-Stiftung,Undirected,0.0428,109,0.1135
+buzzword|Krieg / Konflikt,buzzword|Migration / Flucht,Friedrich-Naumann-Stiftung,Undirected,0.0424,108,0.1367
+buzzword|Krieg / Konflikt,buzzword|Kultur / Kunst,Friedrich-Naumann-Stiftung,Undirected,0.0416,106,0.1118
+buzzword|Krieg / Konflikt,buzzword|Recht / Justiz,Friedrich-Naumann-Stiftung,Undirected,0.0416,106,0.1432
+buzzword|Bildung / Universität,buzzword|Demokratie,Studienstiftung des deutschen Volkes,Undirected,0.0574,106,0.0997
+buzzword|Europa,buzzword|Kultur / Kunst,Friedrich-Naumann-Stiftung,Undirected,0.0412,105,0.1211
+buzzword|Arbeit / Arbeitswelt,buzzword|Gender / Feminismus,Rosa-Luxemburg-Stiftung,Undirected,0.1309,105,0.2192
+buzzword|Klima,buzzword|Wirtschaft,Studienstiftung des deutschen Volkes,Undirected,0.0569,105,0.1885
+buzzword|KI / Künstl. Intelligenz,buzzword|Kultur / Kunst,Studienstiftung des deutschen Volkes,Undirected,0.0558,103,0.1405
+buzzword|Bildung / Universität,buzzword|Kultur / Kunst,Rosa-Luxemburg-Stiftung,Undirected,0.1272,102,0.2227
+buzzword|Digitalisierung,buzzword|Kultur / Kunst,Studienstiftung des deutschen Volkes,Undirected,0.0553,102,0.117
+buzzword|Nachhaltigkeit / Umwelt,buzzword|Wirtschaft,Studienstiftung des deutschen Volkes,Undirected,0.0553,102,0.1831
+buzzword|Europa,buzzword|Kultur / Kunst,Studienstiftung des deutschen Volkes,Undirected,0.0553,102,0.1146
+buzzword|Arbeit / Arbeitswelt,buzzword|Digitalisierung,Friedrich-Naumann-Stiftung,Undirected,0.0397,101,0.1025
+buzzword|Arbeit / Arbeitswelt,buzzword|Migration / Flucht,Friedrich-Naumann-Stiftung,Undirected,0.0397,101,0.099
+buzzword|Kultur / Kunst,buzzword|Verantwortung / Ethik,Studienstiftung des deutschen Volkes,Undirected,0.0547,101,0.1319
+buzzword|Bildung / Universität,buzzword|Verantwortung / Ethik,Studienstiftung des deutschen Volkes,Undirected,0.0536,99,0.0956
+buzzword|Arbeit / Arbeitswelt,buzzword|Gesundheit / Medizin,Friedrich-Naumann-Stiftung,Undirected,0.0381,97,0.1043
+buzzword|Recht / Justiz,buzzword|Wirtschaft,Friedrich-Naumann-Stiftung,Undirected,0.0377,96,0.1328
+buzzword|Bildung / Universität,buzzword|KI / Künstl. Intelligenz,Studienstiftung des deutschen Volkes,Undirected,0.052,96,0.0952
+buzzword|Europa,buzzword|Krieg / Konflikt,Studienstiftung des deutschen Volkes,Undirected,0.052,96,0.1959
+buzzword|Energie,buzzword|Wirtschaft,Friedrich-Naumann-Stiftung,Undirected,0.0369,94,0.1405
+buzzword|Bildung / Universität,buzzword|Gender / Feminismus,Studienstiftung des deutschen Volkes,Undirected,0.0504,93,0.092
+buzzword|Bildung / Universität,buzzword|Krieg / Konflikt,Rosa-Luxemburg-Stiftung,Undirected,0.1147,92,0.2022
+buzzword|Bildung / Universität,buzzword|Demokratie,Rosa-Luxemburg-Stiftung,Undirected,0.1135,91,0.2188
+buzzword|Bildung / Universität,buzzword|Wirtschaft,Rosa-Luxemburg-Stiftung,Undirected,0.1097,88,0.2211
+buzzword|Kultur / Kunst,buzzword|Migration / Flucht,Studienstiftung des deutschen Volkes,Undirected,0.0477,88,0.1084
+buzzword|Europa,buzzword|Recht / Justiz,Friedrich-Naumann-Stiftung,Undirected,0.0342,87,0.1285
+buzzword|Digitalisierung,buzzword|Wirtschaft,Friedrich-Naumann-Stiftung,Undirected,0.0342,87,0.1162
+buzzword|Demokratie,buzzword|Migration / Flucht,Friedrich-Naumann-Stiftung,Undirected,0.0338,86,0.1126
+buzzword|Krieg / Konflikt,buzzword|Kultur / Kunst,Rosa-Luxemburg-Stiftung,Undirected,0.1072,86,0.2199
+buzzword|Krieg / Konflikt,buzzword|Wirtschaft,Studienstiftung des deutschen Volkes,Undirected,0.0466,86,0.1429
+buzzword|Arbeit / Arbeitswelt,buzzword|Migration / Flucht,Rosa-Luxemburg-Stiftung,Undirected,0.106,85,0.1893
+buzzword|Digitalisierung,buzzword|Wirtschaft,Studienstiftung des deutschen Volkes,Undirected,0.0455,84,0.1288
+buzzword|Arbeit / Arbeitswelt,buzzword|Energie,Studienstiftung des deutschen Volkes,Undirected,0.0455,84,0.0725
+buzzword|Krieg / Konflikt,buzzword|Kultur / Kunst,Studienstiftung des deutschen Volkes,Undirected,0.045,83,0.0985
+buzzword|Verantwortung / Ethik,buzzword|Wirtschaft,Studienstiftung des deutschen Volkes,Undirected,0.0444,82,0.1499
+buzzword|Bildung / Universität,buzzword|Migration / Flucht,Friedrich-Naumann-Stiftung,Undirected,0.0318,81,0.1081
+buzzword|Demokratie,buzzword|Krieg / Konflikt,Rosa-Luxemburg-Stiftung,Undirected,0.101,81,0.2362
+buzzword|Bildung / Universität,buzzword|Gender / Feminismus,Rosa-Luxemburg-Stiftung,Undirected,0.0985,79,0.1859
+buzzword|Gender / Feminismus,buzzword|Kultur / Kunst,Studienstiftung des deutschen Volkes,Undirected,0.0423,78,0.1029
+buzzword|Gesundheit / Medizin,buzzword|Kultur / Kunst,Studienstiftung des deutschen Volkes,Undirected,0.0423,78,0.0929
+buzzword|Demokratie,buzzword|Kultur / Kunst,Studienstiftung des deutschen Volkes,Undirected,0.0406,75,0.0908
+buzzword|Digitalisierung,buzzword|Europa,Studienstiftung des deutschen Volkes,Undirected,0.0401,74,0.1321
+buzzword|Gender / Feminismus,buzzword|Kultur / Kunst,Rosa-Luxemburg-Stiftung,Undirected,0.091,73,0.2022
+buzzword|Migration / Flucht,buzzword|Wirtschaft,Friedrich-Naumann-Stiftung,Undirected,0.0283,72,0.0901
+buzzword|Klima,buzzword|Wirtschaft,Friedrich-Naumann-Stiftung,Undirected,0.0283,72,0.1091
+buzzword|Arbeit / Arbeitswelt,buzzword|Recht / Justiz,Studienstiftung des deutschen Volkes,Undirected,0.039,72,0.0632
+buzzword|Demokratie,buzzword|Kultur / Kunst,Friedrich-Naumann-Stiftung,Undirected,0.0279,71,0.0759
+buzzword|Bildung / Universität,buzzword|Digitalisierung,Friedrich-Naumann-Stiftung,Undirected,0.0275,70,0.0966
+buzzword|Arbeit / Arbeitswelt,buzzword|Europa,Rosa-Luxemburg-Stiftung,Undirected,0.0873,70,0.1522
+buzzword|Energie,buzzword|Krieg / Konflikt,Friedrich-Naumann-Stiftung,Undirected,0.0271,69,0.0957
+buzzword|Europa,buzzword|Krieg / Konflikt,Rosa-Luxemburg-Stiftung,Undirected,0.086,69,0.2315
+buzzword|Bildung / Universität,buzzword|Energie,Studienstiftung des deutschen Volkes,Undirected,0.0374,69,0.0702
+buzzword|Gender / Feminismus,buzzword|Kultur / Kunst,Friedrich-Naumann-Stiftung,Undirected,0.0267,68,0.1107
+buzzword|Bildung / Universität,buzzword|Recht / Justiz,Friedrich-Naumann-Stiftung,Undirected,0.0263,67,0.0942
+buzzword|Kultur / Kunst,buzzword|Migration / Flucht,Friedrich-Naumann-Stiftung,Undirected,0.0263,67,0.0999
+buzzword|Nachhaltigkeit / Umwelt,buzzword|Wirtschaft,Friedrich-Naumann-Stiftung,Undirected,0.0259,66,0.1048
+buzzword|Arbeit / Arbeitswelt,buzzword|Energie,Friedrich-Naumann-Stiftung,Undirected,0.0255,65,0.0686
+buzzword|Gesundheit / Medizin,buzzword|Wirtschaft,Studienstiftung des deutschen Volkes,Undirected,0.0352,65,0.1057
+buzzword|Arbeit / Arbeitswelt,buzzword|Religion / Glaube,Studienstiftung des deutschen Volkes,Undirected,0.0352,65,0.0558
+buzzword|Energie,buzzword|Europa,Friedrich-Naumann-Stiftung,Undirected,0.0251,64,0.0994
+buzzword|Kultur / Kunst,buzzword|Nachhaltigkeit / Umwelt,Studienstiftung des deutschen Volkes,Undirected,0.0347,64,0.0768
+buzzword|Migration / Flucht,buzzword|Wirtschaft,Studienstiftung des deutschen Volkes,Undirected,0.0347,64,0.107
+buzzword|Arbeit / Arbeitswelt,buzzword|Leistung / Meritokratie,Studienstiftung des deutschen Volkes,Undirected,0.0347,64,0.0561
+buzzword|Gender / Feminismus,buzzword|Krieg / Konflikt,Rosa-Luxemburg-Stiftung,Undirected,0.0773,62,0.1727
+buzzword|Gender / Feminismus,buzzword|Wirtschaft,Friedrich-Naumann-Stiftung,Undirected,0.024,61,0.0809
+buzzword|Bildung / Universität,buzzword|Migration / Flucht,Rosa-Luxemburg-Stiftung,Undirected,0.0748,60,0.1523
+buzzword|Krieg / Konflikt,buzzword|Verantwortung / Ethik,Friedrich-Naumann-Stiftung,Undirected,0.0228,58,0.0815
+buzzword|China,buzzword|Wirtschaft,Friedrich-Naumann-Stiftung,Undirected,0.0228,58,0.0924
+buzzword|Energie,buzzword|Wirtschaft,Studienstiftung des deutschen Volkes,Undirected,0.0314,58,0.1189
+buzzword|Bildung / Universität,buzzword|Europa,Rosa-Luxemburg-Stiftung,Undirected,0.0711,57,0.145
+buzzword|Demokratie,buzzword|Kultur / Kunst,Rosa-Luxemburg-Stiftung,Undirected,0.0711,57,0.15
+buzzword|Demokratie,buzzword|Wirtschaft,Studienstiftung des deutschen Volkes,Undirected,0.0309,57,0.0941
+buzzword|Bildung / Universität,buzzword|China,Studienstiftung des deutschen Volkes,Undirected,0.0309,57,0.0579
+buzzword|Demokratie,buzzword|Europa,Studienstiftung des deutschen Volkes,Undirected,0.0309,57,0.1131
+buzzword|Energie,buzzword|Klima,Friedrich-Naumann-Stiftung,Undirected,0.022,56,0.2007
+buzzword|Gesundheit / Medizin,buzzword|Verantwortung / Ethik,Studienstiftung des deutschen Volkes,Undirected,0.0303,56,0.1411
+buzzword|Europa,buzzword|Migration / Flucht,Studienstiftung des deutschen Volkes,Undirected,0.0303,56,0.1111
+buzzword|Klima,buzzword|Krieg / Konflikt,Studienstiftung des deutschen Volkes,Undirected,0.0303,56,0.1279
+buzzword|Bildung / Universität,buzzword|Religion / Glaube,Studienstiftung des deutschen Volkes,Undirected,0.0303,56,0.057
+buzzword|Bildung / Universität,buzzword|Energie,Friedrich-Naumann-Stiftung,Undirected,0.0216,55,0.0825
+buzzword|Krieg / Konflikt,buzzword|Migration / Flucht,Rosa-Luxemburg-Stiftung,Undirected,0.0686,55,0.1741
+buzzword|Demokratie,buzzword|Gender / Feminismus,Rosa-Luxemburg-Stiftung,Undirected,0.0673,54,0.1651
+buzzword|Bildung / Universität,buzzword|Leistung / Meritokratie,Studienstiftung des deutschen Volkes,Undirected,0.0293,54,0.0563
+buzzword|Demokratie,buzzword|Krieg / Konflikt,Studienstiftung des deutschen Volkes,Undirected,0.0293,54,0.1224
+buzzword|Demokratie,buzzword|Digitalisierung,Friedrich-Naumann-Stiftung,Undirected,0.0208,53,0.0696
+buzzword|Digitalisierung,buzzword|Europa,Friedrich-Naumann-Stiftung,Undirected,0.0208,53,0.0728
+buzzword|Gesundheit / Medizin,buzzword|Wirtschaft,Friedrich-Naumann-Stiftung,Undirected,0.0208,53,0.0732
+buzzword|Krieg / Konflikt,buzzword|Wirtschaft,Rosa-Luxemburg-Stiftung,Undirected,0.0661,53,0.1514
+buzzword|Energie,buzzword|Klima,Studienstiftung des deutschen Volkes,Undirected,0.0287,53,0.1773
+buzzword|Europa,buzzword|Klima,Studienstiftung des deutschen Volkes,Undirected,0.0287,53,0.1045
+buzzword|Demokratie,buzzword|Verantwortung / Ethik,Friedrich-Naumann-Stiftung,Undirected,0.0204,52,0.0776
+buzzword|Arbeit / Arbeitswelt,buzzword|Leistung / Meritokratie,Friedrich-Naumann-Stiftung,Undirected,0.0204,52,0.0601
+buzzword|Demokratie,buzzword|Wirtschaft,Rosa-Luxemburg-Stiftung,Undirected,0.0648,52,0.1672
+buzzword|Klima,buzzword|Kultur / Kunst,Studienstiftung des deutschen Volkes,Undirected,0.0282,52,0.0613
+buzzword|Arbeit / Arbeitswelt,buzzword|Verantwortung / Ethik,Friedrich-Naumann-Stiftung,Undirected,0.02,51,0.0541
+buzzword|Demokratie,buzzword|Gender / Feminismus,Friedrich-Naumann-Stiftung,Undirected,0.02,51,0.0686
+buzzword|Gesundheit / Medizin,buzzword|Krieg / Konflikt,Friedrich-Naumann-Stiftung,Undirected,0.02,51,0.0677
+buzzword|China,buzzword|Europa,Friedrich-Naumann-Stiftung,Undirected,0.0196,50,0.0861
+buzzword|Gender / Feminismus,buzzword|Wirtschaft,Rosa-Luxemburg-Stiftung,Undirected,0.0623,50,0.1613
+buzzword|KI / Künstl. Intelligenz,buzzword|Wirtschaft,Studienstiftung des deutschen Volkes,Undirected,0.0271,50,0.0912
+buzzword|China,buzzword|Wirtschaft,Studienstiftung des deutschen Volkes,Undirected,0.0271,50,0.1031
+buzzword|Bildung / Universität,buzzword|Klima,Friedrich-Naumann-Stiftung,Undirected,0.0192,49,0.0763
+buzzword|Bildung / Universität,buzzword|Gesundheit / Medizin,Friedrich-Naumann-Stiftung,Undirected,0.0192,49,0.0713
+buzzword|Bildung / Universität,buzzword|Recht / Justiz,Studienstiftung des deutschen Volkes,Undirected,0.0265,49,0.0504
+buzzword|Krieg / Konflikt,buzzword|Migration / Flucht,Studienstiftung des deutschen Volkes,Undirected,0.0265,49,0.1101
+buzzword|Bildung / Universität,buzzword|Religion / Glaube,Avicenna-Studienwerk,Undirected,0.2192,48,0.3609
+buzzword|Europa,buzzword|Klima,Friedrich-Naumann-Stiftung,Undirected,0.0189,48,0.0763
+buzzword|Digitalisierung,buzzword|Kultur / Kunst,Friedrich-Naumann-Stiftung,Undirected,0.0189,48,0.0733
+buzzword|Arbeit / Arbeitswelt,buzzword|Nachhaltigkeit / Umwelt,Rosa-Luxemburg-Stiftung,Undirected,0.0599,48,0.1132
+buzzword|Digitalisierung,buzzword|KI / Künstl. Intelligenz,Studienstiftung des deutschen Volkes,Undirected,0.026,48,0.1116
+buzzword|Arbeit / Arbeitswelt,buzzword|Bildung / Universität,Friedrich-Ebert-Stiftung,Undirected,0.1888,47,0.2883
+buzzword|Klima,buzzword|Krieg / Konflikt,Friedrich-Naumann-Stiftung,Undirected,0.0185,47,0.066
+buzzword|Kultur / Kunst,buzzword|Religion / Glaube,Friedrich-Naumann-Stiftung,Undirected,0.0185,47,0.0841
+buzzword|Europa,buzzword|Kultur / Kunst,Rosa-Luxemburg-Stiftung,Undirected,0.0586,47,0.1411
+buzzword|Kultur / Kunst,buzzword|Migration / Flucht,Rosa-Luxemburg-Stiftung,Undirected,0.0586,47,0.1395
+buzzword|Arbeit / Arbeitswelt,buzzword|Religion / Glaube,Avicenna-Studienwerk,Undirected,0.21,46,0.3172
+buzzword|Bildung / Universität,buzzword|Demokratie,Friedrich-Ebert-Stiftung,Undirected,0.1847,46,0.3286
+buzzword|Bildung / Universität,buzzword|Religion / Glaube,Friedrich-Naumann-Stiftung,Undirected,0.0181,46,0.0706
+buzzword|Verantwortung / Ethik,buzzword|Wirtschaft,Friedrich-Naumann-Stiftung,Undirected,0.0181,46,0.066
+buzzword|Demokratie,buzzword|Europa,Rosa-Luxemburg-Stiftung,Undirected,0.0574,46,0.1637
+buzzword|Europa,buzzword|Nachhaltigkeit / Umwelt,Studienstiftung des deutschen Volkes,Undirected,0.0249,46,0.09
+buzzword|China,buzzword|Krieg / Konflikt,Friedrich-Naumann-Stiftung,Undirected,0.0177,45,0.0674
+buzzword|Gesundheit / Medizin,buzzword|Migration / Flucht,Studienstiftung des deutschen Volkes,Undirected,0.0244,45,0.102
+buzzword|Digitalisierung,buzzword|Krieg / Konflikt,Friedrich-Naumann-Stiftung,Undirected,0.0173,44,0.0537
+buzzword|Energie,buzzword|Nachhaltigkeit / Umwelt,Friedrich-Naumann-Stiftung,Undirected,0.0173,44,0.1725
+buzzword|Europa,buzzword|Migration / Flucht,Rosa-Luxemburg-Stiftung,Undirected,0.0549,44,0.1913
+buzzword|Klima,buzzword|Migration / Flucht,Studienstiftung des deutschen Volkes,Undirected,0.0238,44,0.1038
+buzzword|Arbeit / Arbeitswelt,buzzword|Bildung / Universität,Evangelisches Studienwerk Villigst,Undirected,0.2118,43,0.2925
+buzzword|Leistung / Meritokratie,buzzword|Wirtschaft,Friedrich-Naumann-Stiftung,Undirected,0.0169,43,0.0689
+buzzword|Demokratie,buzzword|Migration / Flucht,Rosa-Luxemburg-Stiftung,Undirected,0.0536,43,0.1493
+buzzword|Digitalisierung,buzzword|Gesundheit / Medizin,Studienstiftung des deutschen Volkes,Undirected,0.0233,43,0.0832
+buzzword|Arbeit / Arbeitswelt,buzzword|Bildung / Universität,Avicenna-Studienwerk,Undirected,0.1918,42,0.3281
+buzzword|KI / Künstl. Intelligenz,buzzword|Kultur / Kunst,Friedrich-Naumann-Stiftung,Undirected,0.0165,42,0.0905
+buzzword|Nachhaltigkeit / Umwelt,buzzword|Wirtschaft,Rosa-Luxemburg-Stiftung,Undirected,0.0524,42,0.2039
+buzzword|Gesundheit / Medizin,buzzword|Nachhaltigkeit / Umwelt,Studienstiftung des deutschen Volkes,Undirected,0.0228,42,0.0952
+buzzword|Digitalisierung,buzzword|Migration / Flucht,Studienstiftung des deutschen Volkes,Undirected,0.0228,42,0.084
+buzzword|KI / Künstl. Intelligenz,buzzword|Verantwortung / Ethik,Studienstiftung des deutschen Volkes,Undirected,0.0228,42,0.1277
+buzzword|Gesundheit / Medizin,buzzword|KI / Künstl. Intelligenz,Studienstiftung des deutschen Volkes,Undirected,0.0222,41,0.1076
+buzzword|Kultur / Kunst,buzzword|Religion / Glaube,Studienstiftung des deutschen Volkes,Undirected,0.0222,41,0.0562
+buzzword|China,buzzword|Demokratie,Friedrich-Naumann-Stiftung,Undirected,0.0157,40,0.064
+buzzword|Gender / Feminismus,buzzword|Krieg / Konflikt,Friedrich-Naumann-Stiftung,Undirected,0.0157,40,0.0499
+buzzword|Gesundheit / Medizin,buzzword|Klima,Studienstiftung des deutschen Volkes,Undirected,0.0217,40,0.0897
+buzzword|Gesundheit / Medizin,buzzword|Krieg / Konflikt,Studienstiftung des deutschen Volkes,Undirected,0.0217,40,0.0847
+buzzword|Krieg / Konflikt,buzzword|Nachhaltigkeit / Umwelt,Studienstiftung des deutschen Volkes,Undirected,0.0217,40,0.0887
+buzzword|Bildung / Universität,buzzword|Verantwortung / Ethik,Friedrich-Naumann-Stiftung,Undirected,0.0153,39,0.0588
+buzzword|Gesundheit / Medizin,buzzword|Kultur / Kunst,Friedrich-Naumann-Stiftung,Undirected,0.0153,39,0.0645
+buzzword|Europa,buzzword|Wirtschaft,Rosa-Luxemburg-Stiftung,Undirected,0.0486,39,0.1461
+buzzword|Demokratie,buzzword|Digitalisierung,Studienstiftung des deutschen Volkes,Undirected,0.0211,39,0.0774
+buzzword|China,buzzword|Digitalisierung,Studienstiftung des deutschen Volkes,Undirected,0.0211,39,0.1037
+buzzword|Arbeit / Arbeitswelt,buzzword|Klima,Friedrich-Naumann-Stiftung,Undirected,0.0149,38,0.0403
+buzzword|Arbeit / Arbeitswelt,buzzword|Nachhaltigkeit / Umwelt,Friedrich-Naumann-Stiftung,Undirected,0.0149,38,0.0419
+buzzword|Krieg / Konflikt,buzzword|Religion / Glaube,Friedrich-Naumann-Stiftung,Undirected,0.0149,38,0.0522
+buzzword|Arbeit / Arbeitswelt,buzzword|Religion / Glaube,Friedrich-Naumann-Stiftung,Undirected,0.0149,38,0.04
+buzzword|Demokratie,buzzword|Gesundheit / Medizin,Friedrich-Naumann-Stiftung,Undirected,0.0149,38,0.0529
+buzzword|Gender / Feminismus,buzzword|Wirtschaft,Studienstiftung des deutschen Volkes,Undirected,0.0206,38,0.0679
+buzzword|Arbeit / Arbeitswelt,buzzword|China,Studienstiftung des deutschen Volkes,Undirected,0.0206,38,0.0318
+buzzword|Bildung / Universität,buzzword|Digitalisierung,Friedrich-Ebert-Stiftung,Undirected,0.1486,37,0.3246
+buzzword|Europa,buzzword|Nachhaltigkeit / Umwelt,Friedrich-Naumann-Stiftung,Undirected,0.0145,37,0.0613
+buzzword|Arbeit / Arbeitswelt,buzzword|Recht / Justiz,Rosa-Luxemburg-Stiftung,Undirected,0.0461,37,0.0883
+buzzword|Digitalisierung,buzzword|Krieg / Konflikt,Studienstiftung des deutschen Volkes,Undirected,0.02,37,0.0697
+buzzword|Demokratie,buzzword|Religion / Glaube,Friedrich-Naumann-Stiftung,Undirected,0.0141,36,0.0528
+buzzword|Migration / Flucht,buzzword|Recht / Justiz,Friedrich-Naumann-Stiftung,Undirected,0.0141,36,0.0729
+buzzword|Kultur / Kunst,buzzword|Verantwortung / Ethik,Friedrich-Naumann-Stiftung,Undirected,0.0141,36,0.0627
+buzzword|Gender / Feminismus,buzzword|Migration / Flucht,Rosa-Luxemburg-Stiftung,Undirected,0.0449,36,0.1233
+buzzword|Europa,buzzword|KI / Künstl. Intelligenz,Studienstiftung des deutschen Volkes,Undirected,0.0195,36,0.0783
+buzzword|Demokratie,buzzword|Klima,Studienstiftung des deutschen Volkes,Undirected,0.0195,36,0.0831
+buzzword|Gender / Feminismus,buzzword|Migration / Flucht,Studienstiftung des deutschen Volkes,Undirected,0.0195,36,0.0978
+buzzword|Kultur / Kunst,buzzword|Migration / Flucht,Avicenna-Studienwerk,Undirected,0.1598,35,0.3043
+buzzword|Arbeit / Arbeitswelt,buzzword|Kultur / Kunst,Evangelisches Studienwerk Villigst,Undirected,0.1724,35,0.2482
+buzzword|Arbeit / Arbeitswelt,buzzword|Demokratie,Friedrich-Ebert-Stiftung,Undirected,0.1406,35,0.2201
+buzzword|Europa,buzzword|Gesundheit / Medizin,Friedrich-Naumann-Stiftung,Undirected,0.0137,35,0.0509
+buzzword|Europa,buzzword|Gender / Feminismus,Friedrich-Naumann-Stiftung,Undirected,0.0137,35,0.0483
+buzzword|China,buzzword|Europa,Studienstiftung des deutschen Volkes,Undirected,0.019,35,0.0879
+buzzword|Bildung / Universität,buzzword|Nachhaltigkeit / Umwelt,Friedrich-Naumann-Stiftung,Undirected,0.0134,34,0.0548
+buzzword|Bildung / Universität,buzzword|Nachhaltigkeit / Umwelt,Rosa-Luxemburg-Stiftung,Undirected,0.0424,34,0.095
+buzzword|Migration / Flucht,buzzword|Wirtschaft,Rosa-Luxemburg-Stiftung,Undirected,0.0424,34,0.1232
+buzzword|Kultur / Kunst,buzzword|Recht / Justiz,Studienstiftung des deutschen Volkes,Undirected,0.0184,34,0.0473
+buzzword|Kultur / Kunst,buzzword|Religion / Glaube,Avicenna-Studienwerk,Undirected,0.1507,33,0.2391
+buzzword|Kultur / Kunst,buzzword|Recht / Justiz,Friedrich-Naumann-Stiftung,Undirected,0.013,33,0.0505
+buzzword|Demokratie,buzzword|Klima,Friedrich-Naumann-Stiftung,Undirected,0.013,33,0.0487
+buzzword|Arbeit / Arbeitswelt,buzzword|Klima,Rosa-Luxemburg-Stiftung,Undirected,0.0411,33,0.0795
+buzzword|Kultur / Kunst,buzzword|Wirtschaft,Rosa-Luxemburg-Stiftung,Undirected,0.0411,33,0.0862
+buzzword|Europa,buzzword|Gender / Feminismus,Studienstiftung des deutschen Volkes,Undirected,0.0179,33,0.0713
+buzzword|Digitalisierung,buzzword|Nachhaltigkeit / Umwelt,Studienstiftung des deutschen Volkes,Undirected,0.0179,33,0.0652
+buzzword|Gender / Feminismus,buzzword|Krieg / Konflikt,Studienstiftung des deutschen Volkes,Undirected,0.0179,33,0.0831
+buzzword|Klima,buzzword|Nachhaltigkeit / Umwelt,Friedrich-Naumann-Stiftung,Undirected,0.0126,32,0.1356
+buzzword|Arbeit / Arbeitswelt,buzzword|Gesundheit / Medizin,Rosa-Luxemburg-Stiftung,Undirected,0.0399,32,0.0755
+buzzword|Arbeit / Arbeitswelt,buzzword|Digitalisierung,Rosa-Luxemburg-Stiftung,Undirected,0.0399,32,0.0794
+buzzword|Arbeit / Arbeitswelt,buzzword|Kultur / Kunst,Friedrich-Ebert-Stiftung,Undirected,0.1245,31,0.2138
+buzzword|Bildung / Universität,buzzword|Kultur / Kunst,Friedrich-Ebert-Stiftung,Undirected,0.1245,31,0.2263
+buzzword|Bildung / Universität,buzzword|Leistung / Meritokratie,Friedrich-Naumann-Stiftung,Undirected,0.0122,31,0.0521
+buzzword|Bildung / Universität,buzzword|Gesundheit / Medizin,Rosa-Luxemburg-Stiftung,Undirected,0.0387,31,0.0899
+buzzword|Klima,buzzword|Nachhaltigkeit / Umwelt,Rosa-Luxemburg-Stiftung,Undirected,0.0387,31,0.3131
+buzzword|Migration / Flucht,buzzword|Verantwortung / Ethik,Studienstiftung des deutschen Volkes,Undirected,0.0168,31,0.0767
+buzzword|Energie,buzzword|Europa,Studienstiftung des deutschen Volkes,Undirected,0.0168,31,0.0751
+buzzword|Energie,buzzword|Kultur / Kunst,Studienstiftung des deutschen Volkes,Undirected,0.0168,31,0.0412
+buzzword|Gender / Feminismus,buzzword|Nachhaltigkeit / Umwelt,Studienstiftung des deutschen Volkes,Undirected,0.0168,31,0.0838
+buzzword|China,buzzword|Kultur / Kunst,Studienstiftung des deutschen Volkes,Undirected,0.0168,31,0.0418
+buzzword|Digitalisierung,buzzword|Klima,Studienstiftung des deutschen Volkes,Undirected,0.0168,31,0.0607
+buzzword|Nachhaltigkeit / Umwelt,buzzword|Verantwortung / Ethik,Studienstiftung des deutschen Volkes,Undirected,0.0168,31,0.0773
+buzzword|Arbeit / Arbeitswelt,buzzword|Digitalisierung,Evangelisches Studienwerk Villigst,Undirected,0.1478,30,0.2069
+buzzword|Digitalisierung,buzzword|Energie,Friedrich-Naumann-Stiftung,Undirected,0.0118,30,0.0733
+buzzword|Arbeit / Arbeitswelt,buzzword|Bildung / Universität,Heinrich-Böll-Stiftung,Undirected,0.0265,30,0.163
+buzzword|Demokratie,buzzword|Recht / Justiz,Studienstiftung des deutschen Volkes,Undirected,0.0163,30,0.1027
+buzzword|Demokratie,buzzword|Migration / Flucht,Studienstiftung des deutschen Volkes,Undirected,0.0163,30,0.0683
+buzzword|Digitalisierung,buzzword|Verantwortung / Ethik,Studienstiftung des deutschen Volkes,Undirected,0.0163,30,0.0626
+buzzword|Arbeit / Arbeitswelt,buzzword|Migration / Flucht,Avicenna-Studienwerk,Undirected,0.1324,29,0.2057
+buzzword|Arbeit / Arbeitswelt,buzzword|Migration / Flucht,Friedrich-Ebert-Stiftung,Undirected,0.1165,29,0.2248
+buzzword|Digitalisierung,buzzword|Gesundheit / Medizin,Friedrich-Naumann-Stiftung,Undirected,0.0114,29,0.0684
+buzzword|Demokratie,buzzword|Energie,Friedrich-Naumann-Stiftung,Undirected,0.0114,29,0.0407
+buzzword|Krieg / Konflikt,buzzword|Recht / Justiz,Rosa-Luxemburg-Stiftung,Undirected,0.0362,29,0.1098
+buzzword|Gesundheit / Medizin,buzzword|Leistung / Meritokratie,Studienstiftung des deutschen Volkes,Undirected,0.0157,29,0.096
+buzzword|Migration / Flucht,buzzword|Nachhaltigkeit / Umwelt,Studienstiftung des deutschen Volkes,Undirected,0.0157,29,0.0665
+buzzword|Bildung / Universität,buzzword|Kultur / Kunst,Avicenna-Studienwerk,Undirected,0.1279,28,0.2295
+buzzword|Arbeit / Arbeitswelt,buzzword|Digitalisierung,Friedrich-Ebert-Stiftung,Undirected,0.1124,28,0.2137
+buzzword|Migration / Flucht,buzzword|Religion / Glaube,Friedrich-Naumann-Stiftung,Undirected,0.011,28,0.0664
+buzzword|Bildung / Universität,buzzword|Gender / Feminismus,Friedrich-Naumann-Stiftung,Undirected,0.011,28,0.0375
+buzzword|Gender / Feminismus,buzzword|Migration / Flucht,Friedrich-Naumann-Stiftung,Undirected,0.011,28,0.0562
+buzzword|Gender / Feminismus,buzzword|Gesundheit / Medizin,Friedrich-Naumann-Stiftung,Undirected,0.011,28,0.0693
+buzzword|Klima,buzzword|Wirtschaft,Rosa-Luxemburg-Stiftung,Undirected,0.0349,28,0.1429
+buzzword|Europa,buzzword|Gesundheit / Medizin,Studienstiftung des deutschen Volkes,Undirected,0.0152,28,0.0509
+buzzword|Energie,buzzword|Nachhaltigkeit / Umwelt,Studienstiftung des deutschen Volkes,Undirected,0.0152,28,0.0872
+buzzword|Bildung / Universität,buzzword|Migration / Flucht,Avicenna-Studienwerk,Undirected,0.1233,27,0.203
+buzzword|Digitalisierung,buzzword|KI / Künstl. Intelligenz,Friedrich-Naumann-Stiftung,Undirected,0.0106,27,0.0938
+buzzword|Krieg / Konflikt,buzzword|Nachhaltigkeit / Umwelt,Friedrich-Naumann-Stiftung,Undirected,0.0106,27,0.0388
+buzzword|Gender / Feminismus,buzzword|Religion / Glaube,Friedrich-Naumann-Stiftung,Undirected,0.0106,27,0.0736
+buzzword|Europa,buzzword|Gender / Feminismus,Rosa-Luxemburg-Stiftung,Undirected,0.0337,27,0.0909
+buzzword|Krieg / Konflikt,buzzword|Verantwortung / Ethik,Studienstiftung des deutschen Volkes,Undirected,0.0146,27,0.0622
+buzzword|Europa,buzzword|Recht / Justiz,Studienstiftung des deutschen Volkes,Undirected,0.0146,27,0.0699
+buzzword|Recht / Justiz,buzzword|Wirtschaft,Studienstiftung des deutschen Volkes,Undirected,0.0146,27,0.0553
+buzzword|Kultur / Kunst,buzzword|Leistung / Meritokratie,Studienstiftung des deutschen Volkes,Undirected,0.0146,27,0.0376
+buzzword|China,buzzword|Krieg / Konflikt,Studienstiftung des deutschen Volkes,Undirected,0.0146,27,0.0794
+buzzword|Demokratie,buzzword|Kultur / Kunst,Friedrich-Ebert-Stiftung,Undirected,0.1044,26,0.2063
+buzzword|Europa,buzzword|Verantwortung / Ethik,Friedrich-Naumann-Stiftung,Undirected,0.0102,26,0.0393
+buzzword|Migration / Flucht,buzzword|Verantwortung / Ethik,Friedrich-Naumann-Stiftung,Undirected,0.0102,26,0.0607
+buzzword|Digitalisierung,buzzword|Recht / Justiz,Friedrich-Naumann-Stiftung,Undirected,0.0102,26,0.0554
+buzzword|Digitalisierung,buzzword|Klima,Friedrich-Naumann-Stiftung,Undirected,0.0102,26,0.0681
+buzzword|Gender / Feminismus,buzzword|Recht / Justiz,Friedrich-Naumann-Stiftung,Undirected,0.0102,26,0.058
+buzzword|Klima,buzzword|Nachhaltigkeit / Umwelt,Heinrich-Böll-Stiftung,Undirected,0.023,26,0.2203
+buzzword|Bildung / Universität,buzzword|Religion / Glaube,Rosa-Luxemburg-Stiftung,Undirected,0.0324,26,0.076
+buzzword|Krieg / Konflikt,buzzword|Religion / Glaube,Rosa-Luxemburg-Stiftung,Undirected,0.0324,26,0.1004
+buzzword|Bildung / Universität,buzzword|Recht / Justiz,Rosa-Luxemburg-Stiftung,Undirected,0.0324,26,0.0743
+buzzword|Arbeit / Arbeitswelt,buzzword|Kultur / Kunst,Avicenna-Studienwerk,Undirected,0.1142,25,0.1852
+buzzword|Demokratie,buzzword|Krieg / Konflikt,Friedrich-Ebert-Stiftung,Undirected,0.1004,25,0.2381
+buzzword|Arbeit / Arbeitswelt,buzzword|China,Friedrich-Naumann-Stiftung,Undirected,0.0098,25,0.0274
+buzzword|Religion / Glaube,buzzword|Wirtschaft,Friedrich-Naumann-Stiftung,Undirected,0.0098,25,0.035
+buzzword|Arbeit / Arbeitswelt,buzzword|KI / Künstl. Intelligenz,Friedrich-Naumann-Stiftung,Undirected,0.0098,25,0.0289
+buzzword|Digitalisierung,buzzword|Nachhaltigkeit / Umwelt,Friedrich-Naumann-Stiftung,Undirected,0.0098,25,0.072
+buzzword|Demokratie,buzzword|Recht / Justiz,Rosa-Luxemburg-Stiftung,Undirected,0.0312,25,0.1096
+buzzword|Arbeit / Arbeitswelt,buzzword|Religion / Glaube,Rosa-Luxemburg-Stiftung,Undirected,0.0312,25,0.0591
+buzzword|Demokratie,buzzword|Nachhaltigkeit / Umwelt,Studienstiftung des deutschen Volkes,Undirected,0.0135,25,0.0567
+buzzword|Recht / Justiz,buzzword|Verantwortung / Ethik,Friedrich-Naumann-Stiftung,Undirected,0.0094,24,0.0635
+buzzword|Energie,buzzword|Kultur / Kunst,Friedrich-Naumann-Stiftung,Undirected,0.0094,24,0.0396
+buzzword|Krieg / Konflikt,buzzword|Nachhaltigkeit / Umwelt,Rosa-Luxemburg-Stiftung,Undirected,0.0299,24,0.0842
+buzzword|Arbeit / Arbeitswelt,buzzword|Verantwortung / Ethik,Rosa-Luxemburg-Stiftung,Undirected,0.0299,24,0.0588
+buzzword|Europa,buzzword|Verantwortung / Ethik,Studienstiftung des deutschen Volkes,Undirected,0.013,24,0.0477
+buzzword|KI / Künstl. Intelligenz,buzzword|Migration / Flucht,Studienstiftung des deutschen Volkes,Undirected,0.013,24,0.0632
+buzzword|Gender / Feminismus,buzzword|Verantwortung / Ethik,Studienstiftung des deutschen Volkes,Undirected,0.013,24,0.0692
+buzzword|Bildung / Universität,buzzword|Digitalisierung,Evangelisches Studienwerk Villigst,Undirected,0.1133,23,0.2738
+buzzword|Energie,buzzword|Migration / Flucht,Friedrich-Naumann-Stiftung,Undirected,0.009,23,0.051
+buzzword|Nachhaltigkeit / Umwelt,buzzword|Wirtschaft,Heinrich-Böll-Stiftung,Undirected,0.0203,23,0.1983
+buzzword|Gender / Feminismus,buzzword|Gesundheit / Medizin,Rosa-Luxemburg-Stiftung,Undirected,0.0287,23,0.1013
+buzzword|Demokratie,buzzword|KI / Künstl. Intelligenz,Studienstiftung des deutschen Volkes,Undirected,0.0125,23,0.0602
+buzzword|Energie,buzzword|Krieg / Konflikt,Studienstiftung des deutschen Volkes,Undirected,0.0125,23,0.0648
+buzzword|Europa,buzzword|Religion / Glaube,Studienstiftung des deutschen Volkes,Undirected,0.0125,23,0.0565
+buzzword|Arbeit / Arbeitswelt,buzzword|Religion / Glaube,Evangelisches Studienwerk Villigst,Undirected,0.1084,22,0.1538
+buzzword|Demokratie,buzzword|Digitalisierung,Friedrich-Ebert-Stiftung,Undirected,0.0884,22,0.1947
+buzzword|Bildung / Universität,buzzword|China,Friedrich-Naumann-Stiftung,Undirected,0.0086,22,0.0353
+buzzword|Europa,buzzword|Religion / Glaube,Friedrich-Naumann-Stiftung,Undirected,0.0086,22,0.0332
+buzzword|Gesundheit / Medizin,buzzword|Recht / Justiz,Friedrich-Naumann-Stiftung,Undirected,0.0086,22,0.0531
+buzzword|Bildung / Universität,buzzword|Digitalisierung,Rosa-Luxemburg-Stiftung,Undirected,0.0274,22,0.0661
+buzzword|Bildung / Universität,buzzword|Energie,Rosa-Luxemburg-Stiftung,Undirected,0.0274,22,0.0659
+buzzword|Migration / Flucht,buzzword|Nachhaltigkeit / Umwelt,Rosa-Luxemburg-Stiftung,Undirected,0.0274,22,0.1134
+buzzword|Krieg / Konflikt,buzzword|Religion / Glaube,Studienstiftung des deutschen Volkes,Undirected,0.0119,22,0.0643
+buzzword|Demokratie,buzzword|Verantwortung / Ethik,Studienstiftung des deutschen Volkes,Undirected,0.0119,22,0.0531
+buzzword|Arbeit / Arbeitswelt,buzzword|Gender / Feminismus,Evangelisches Studienwerk Villigst,Undirected,0.1034,21,0.1511
+buzzword|Bildung / Universität,buzzword|Klima,Rosa-Luxemburg-Stiftung,Undirected,0.0262,21,0.0605
+buzzword|Klima,buzzword|Verantwortung / Ethik,Studienstiftung des deutschen Volkes,Undirected,0.0114,21,0.0507
+buzzword|Gender / Feminismus,buzzword|Klima,Studienstiftung des deutschen Volkes,Undirected,0.0114,21,0.0548
+buzzword|Digitalisierung,buzzword|Gender / Feminismus,Studienstiftung des deutschen Volkes,Undirected,0.0114,21,0.046
+buzzword|Gender / Feminismus,buzzword|Verantwortung / Ethik,Friedrich-Naumann-Stiftung,Undirected,0.0079,20,0.0529
+buzzword|KI / Künstl. Intelligenz,buzzword|Wirtschaft,Friedrich-Naumann-Stiftung,Undirected,0.0079,20,0.0323
+buzzword|Klima,buzzword|Migration / Flucht,Friedrich-Naumann-Stiftung,Undirected,0.0079,20,0.0473
+buzzword|China,buzzword|Kultur / Kunst,Friedrich-Naumann-Stiftung,Undirected,0.0079,20,0.0375
+buzzword|Energie,buzzword|Recht / Justiz,Friedrich-Naumann-Stiftung,Undirected,0.0079,20,0.0498
+buzzword|Energie,buzzword|Leistung / Meritokratie,Friedrich-Naumann-Stiftung,Undirected,0.0079,20,0.08
+buzzword|China,buzzword|Migration / Flucht,Friedrich-Naumann-Stiftung,Undirected,0.0079,20,0.0531
+buzzword|Recht / Justiz,buzzword|Religion / Glaube,Friedrich-Naumann-Stiftung,Undirected,0.0079,20,0.0529
+buzzword|Kultur / Kunst,buzzword|Nachhaltigkeit / Umwelt,Friedrich-Naumann-Stiftung,Undirected,0.0079,20,0.0368
+buzzword|Klima,buzzword|Wirtschaft,Heinrich-Böll-Stiftung,Undirected,0.0177,20,0.1504
+buzzword|Europa,buzzword|Krieg / Konflikt,Heinrich-Böll-Stiftung,Undirected,0.0177,20,0.137
+buzzword|Arbeit / Arbeitswelt,buzzword|Energie,Rosa-Luxemburg-Stiftung,Undirected,0.0249,20,0.0481
+buzzword|Europa,buzzword|Nachhaltigkeit / Umwelt,Rosa-Luxemburg-Stiftung,Undirected,0.0249,20,0.1042
+buzzword|Kultur / Kunst,buzzword|Nachhaltigkeit / Umwelt,Rosa-Luxemburg-Stiftung,Undirected,0.0249,20,0.0662
+buzzword|Gender / Feminismus,buzzword|Gesundheit / Medizin,Studienstiftung des deutschen Volkes,Undirected,0.0108,20,0.0498
+buzzword|Digitalisierung,buzzword|Verantwortung / Ethik,Friedrich-Naumann-Stiftung,Undirected,0.0075,19,0.0475
+buzzword|China,buzzword|Digitalisierung,Friedrich-Naumann-Stiftung,Undirected,0.0075,19,0.0554
+buzzword|Bildung / Universität,buzzword|KI / Künstl. Intelligenz,Friedrich-Naumann-Stiftung,Undirected,0.0075,19,0.0328
+buzzword|Digitalisierung,buzzword|Leistung / Meritokratie,Friedrich-Naumann-Stiftung,Undirected,0.0075,19,0.0586
+buzzword|Demokratie,buzzword|Nachhaltigkeit / Umwelt,Friedrich-Naumann-Stiftung,Undirected,0.0075,19,0.029
+buzzword|Arbeit / Arbeitswelt,buzzword|Gender / Feminismus,Heinrich-Böll-Stiftung,Undirected,0.0168,19,0.0674
+buzzword|Migration / Flucht,buzzword|Recht / Justiz,Rosa-Luxemburg-Stiftung,Undirected,0.0237,19,0.105
+buzzword|Demokratie,buzzword|Nachhaltigkeit / Umwelt,Rosa-Luxemburg-Stiftung,Undirected,0.0237,19,0.076
+buzzword|Migration / Flucht,buzzword|Religion / Glaube,Rosa-Luxemburg-Stiftung,Undirected,0.0237,19,0.1098
+buzzword|Energie,buzzword|Wirtschaft,Rosa-Luxemburg-Stiftung,Undirected,0.0237,19,0.0984
+buzzword|Bildung / Universität,buzzword|Verantwortung / Ethik,Rosa-Luxemburg-Stiftung,Undirected,0.0237,19,0.0571
+buzzword|Leistung / Meritokratie,buzzword|Wirtschaft,Studienstiftung des deutschen Volkes,Undirected,0.0103,19,0.0389
+buzzword|Gender / Feminismus,buzzword|Religion / Glaube,Studienstiftung des deutschen Volkes,Undirected,0.0103,19,0.0745
+buzzword|Energie,buzzword|Migration / Flucht,Studienstiftung des deutschen Volkes,Undirected,0.0103,19,0.0571
+buzzword|China,buzzword|Demokratie,Studienstiftung des deutschen Volkes,Undirected,0.0103,19,0.0588
+buzzword|Arbeit / Arbeitswelt,buzzword|Demokratie,Evangelisches Studienwerk Villigst,Undirected,0.0887,18,0.12
+buzzword|Demokratie,buzzword|Europa,Friedrich-Ebert-Stiftung,Undirected,0.0723,18,0.1782
+buzzword|Bildung / Universität,buzzword|Krieg / Konflikt,Friedrich-Ebert-Stiftung,Undirected,0.0723,18,0.1406
+buzzword|Bildung / Universität,buzzword|Migration / Flucht,Friedrich-Ebert-Stiftung,Undirected,0.0723,18,0.1364
+buzzword|Arbeit / Arbeitswelt,buzzword|Wirtschaft,Friedrich-Ebert-Stiftung,Undirected,0.0723,18,0.1475
+buzzword|Digitalisierung,buzzword|Gender / Feminismus,Friedrich-Naumann-Stiftung,Undirected,0.0071,18,0.0381
+buzzword|Klima,buzzword|Kultur / Kunst,Friedrich-Naumann-Stiftung,Undirected,0.0071,18,0.031
+buzzword|Gesundheit / Medizin,buzzword|Migration / Flucht,Friedrich-Naumann-Stiftung,Undirected,0.0071,18,0.0383
+buzzword|Demokratie,buzzword|Gender / Feminismus,Heinrich-Böll-Stiftung,Undirected,0.0159,18,0.069
+buzzword|Digitalisierung,buzzword|Wirtschaft,Rosa-Luxemburg-Stiftung,Undirected,0.0224,18,0.0933
+buzzword|Gender / Feminismus,buzzword|Religion / Glaube,Rosa-Luxemburg-Stiftung,Undirected,0.0224,18,0.0804
+buzzword|Migration / Flucht,buzzword|Religion / Glaube,Studienstiftung des deutschen Volkes,Undirected,0.0098,18,0.0563
+buzzword|Religion / Glaube,buzzword|Wirtschaft,Studienstiftung des deutschen Volkes,Undirected,0.0098,18,0.035
+buzzword|Demokratie,buzzword|Religion / Glaube,Studienstiftung des deutschen Volkes,Undirected,0.0098,18,0.0561
+buzzword|Demokratie,buzzword|Energie,Studienstiftung des deutschen Volkes,Undirected,0.0098,18,0.0537
+buzzword|Gender / Feminismus,buzzword|Religion / Glaube,Avicenna-Studienwerk,Undirected,0.0776,17,0.1545
+buzzword|Arbeit / Arbeitswelt,buzzword|Krieg / Konflikt,Friedrich-Ebert-Stiftung,Undirected,0.0683,17,0.1241
+buzzword|Arbeit / Arbeitswelt,buzzword|Gender / Feminismus,Friedrich-Ebert-Stiftung,Undirected,0.0683,17,0.136
+buzzword|Religion / Glaube,buzzword|Verantwortung / Ethik,Friedrich-Naumann-Stiftung,Undirected,0.0067,17,0.0557
+buzzword|Arbeit / Arbeitswelt,buzzword|Kultur / Kunst,Heinrich-Böll-Stiftung,Undirected,0.015,17,0.0802
+buzzword|Gender / Feminismus,buzzword|Kultur / Kunst,Heinrich-Böll-Stiftung,Undirected,0.015,17,0.0637
+buzzword|Gesundheit / Medizin,buzzword|Wirtschaft,Rosa-Luxemburg-Stiftung,Undirected,0.0212,17,0.0791
+buzzword|Klima,buzzword|Krieg / Konflikt,Rosa-Luxemburg-Stiftung,Undirected,0.0212,17,0.0634
+buzzword|Kultur / Kunst,buzzword|Religion / Glaube,Rosa-Luxemburg-Stiftung,Undirected,0.0212,17,0.0605
+buzzword|Arbeit / Arbeitswelt,buzzword|Leistung / Meritokratie,Rosa-Luxemburg-Stiftung,Undirected,0.0212,17,0.0421
+buzzword|Gesundheit / Medizin,buzzword|Recht / Justiz,Studienstiftung des deutschen Volkes,Undirected,0.0092,17,0.0528
+buzzword|Migration / Flucht,buzzword|Recht / Justiz,Studienstiftung des deutschen Volkes,Undirected,0.0092,17,0.0559
+buzzword|Recht / Justiz,buzzword|Verantwortung / Ethik,Studienstiftung des deutschen Volkes,Undirected,0.0092,17,0.0627
+buzzword|Energie,buzzword|Gesundheit / Medizin,Studienstiftung des deutschen Volkes,Undirected,0.0092,17,0.0482
+buzzword|Krieg / Konflikt,buzzword|Recht / Justiz,Studienstiftung des deutschen Volkes,Undirected,0.0092,17,0.0515
+buzzword|Migration / Flucht,buzzword|Religion / Glaube,Avicenna-Studienwerk,Undirected,0.0731,16,0.097
+buzzword|Arbeit / Arbeitswelt,buzzword|Klima,Evangelisches Studienwerk Villigst,Undirected,0.0788,16,0.1159
+buzzword|Arbeit / Arbeitswelt,buzzword|Gesundheit / Medizin,Evangelisches Studienwerk Villigst,Undirected,0.0788,16,0.1194
+buzzword|Demokratie,buzzword|Wirtschaft,Friedrich-Ebert-Stiftung,Undirected,0.0643,16,0.16
+buzzword|Demokratie,buzzword|Migration / Flucht,Friedrich-Ebert-Stiftung,Undirected,0.0643,16,0.1356
+buzzword|Klima,buzzword|Leistung / Meritokratie,Friedrich-Naumann-Stiftung,Undirected,0.0063,16,0.0717
+buzzword|Gesundheit / Medizin,buzzword|Religion / Glaube,Friedrich-Naumann-Stiftung,Undirected,0.0063,16,0.0471
+buzzword|Gesundheit / Medizin,buzzword|Kultur / Kunst,Rosa-Luxemburg-Stiftung,Undirected,0.02,16,0.0552
+buzzword|Europa,buzzword|Religion / Glaube,Rosa-Luxemburg-Stiftung,Undirected,0.02,16,0.093
+buzzword|Kultur / Kunst,buzzword|Recht / Justiz,Rosa-Luxemburg-Stiftung,Undirected,0.02,16,0.0552
+buzzword|Demokratie,buzzword|Religion / Glaube,Rosa-Luxemburg-Stiftung,Undirected,0.02,16,0.0699
+buzzword|Religion / Glaube,buzzword|Wirtschaft,Rosa-Luxemburg-Stiftung,Undirected,0.02,16,0.0769
+buzzword|Europa,buzzword|Recht / Justiz,Rosa-Luxemburg-Stiftung,Undirected,0.02,16,0.0889
+buzzword|Energie,buzzword|KI / Künstl. Intelligenz,Studienstiftung des deutschen Volkes,Undirected,0.0087,16,0.0588
+buzzword|KI / Künstl. Intelligenz,buzzword|Krieg / Konflikt,Studienstiftung des deutschen Volkes,Undirected,0.0087,16,0.0386
+buzzword|Demokratie,buzzword|Religion / Glaube,Avicenna-Studienwerk,Undirected,0.0685,15,0.1456
+buzzword|Gesundheit / Medizin,buzzword|Religion / Glaube,Avicenna-Studienwerk,Undirected,0.0685,15,0.1389
+buzzword|Bildung / Universität,buzzword|Demokratie,Evangelisches Studienwerk Villigst,Undirected,0.0739,15,0.1765
+buzzword|Gender / Feminismus,buzzword|Kultur / Kunst,Evangelisches Studienwerk Villigst,Undirected,0.0739,15,0.2381
+buzzword|Arbeit / Arbeitswelt,buzzword|Krieg / Konflikt,Evangelisches Studienwerk Villigst,Undirected,0.0739,15,0.1128
+buzzword|Bildung / Universität,buzzword|Kultur / Kunst,Evangelisches Studienwerk Villigst,Undirected,0.0739,15,0.1613
+buzzword|Arbeit / Arbeitswelt,buzzword|Europa,Friedrich-Ebert-Stiftung,Undirected,0.0602,15,0.1172
+buzzword|Krieg / Konflikt,buzzword|Migration / Flucht,Friedrich-Ebert-Stiftung,Undirected,0.0602,15,0.1899
+buzzword|Bildung / Universität,buzzword|Gender / Feminismus,Friedrich-Ebert-Stiftung,Undirected,0.0602,15,0.1261
+buzzword|Digitalisierung,buzzword|Migration / Flucht,Friedrich-Naumann-Stiftung,Undirected,0.0059,15,0.0282
+buzzword|Energie,buzzword|Klima,Heinrich-Böll-Stiftung,Undirected,0.0133,15,0.1485
+buzzword|Gesundheit / Medizin,buzzword|Krieg / Konflikt,Rosa-Luxemburg-Stiftung,Undirected,0.0187,15,0.054
+buzzword|Bildung / Universität,buzzword|Leistung / Meritokratie,Rosa-Luxemburg-Stiftung,Undirected,0.0187,15,0.046
+buzzword|Demokratie,buzzword|Klima,Rosa-Luxemburg-Stiftung,Undirected,0.0187,15,0.0652
+buzzword|Energie,buzzword|Nachhaltigkeit / Umwelt,Rosa-Luxemburg-Stiftung,Undirected,0.0187,15,0.1456
+buzzword|Kultur / Kunst,buzzword|Verantwortung / Ethik,Rosa-Luxemburg-Stiftung,Undirected,0.0187,15,0.0562
+buzzword|Gender / Feminismus,buzzword|Nachhaltigkeit / Umwelt,Rosa-Luxemburg-Stiftung,Undirected,0.0187,15,0.0598
+buzzword|Demokratie,buzzword|Verantwortung / Ethik,Rosa-Luxemburg-Stiftung,Undirected,0.0187,15,0.0701
+buzzword|Arbeit / Arbeitswelt,buzzword|Verantwortung / Ethik,Evangelisches Studienwerk Villigst,Undirected,0.069,14,0.1029
+buzzword|Demokratie,buzzword|Digitalisierung,Evangelisches Studienwerk Villigst,Undirected,0.069,14,0.1972
+buzzword|Kultur / Kunst,buzzword|Religion / Glaube,Evangelisches Studienwerk Villigst,Undirected,0.069,14,0.2029
+buzzword|Arbeit / Arbeitswelt,buzzword|Verantwortung / Ethik,Friedrich-Ebert-Stiftung,Undirected,0.0562,14,0.1207
+buzzword|Klima,buzzword|Recht / Justiz,Friedrich-Naumann-Stiftung,Undirected,0.0055,14,0.0371
+buzzword|Gesundheit / Medizin,buzzword|Leistung / Meritokratie,Friedrich-Naumann-Stiftung,Undirected,0.0055,14,0.0519
+buzzword|Gesundheit / Medizin,buzzword|Verantwortung / Ethik,Friedrich-Naumann-Stiftung,Undirected,0.0055,14,0.0405
+buzzword|Gender / Feminismus,buzzword|Nachhaltigkeit / Umwelt,Heinrich-Böll-Stiftung,Undirected,0.0124,14,0.0611
+buzzword|Klima,buzzword|Kultur / Kunst,Rosa-Luxemburg-Stiftung,Undirected,0.0175,14,0.0493
+buzzword|Leistung / Meritokratie,buzzword|Wirtschaft,Rosa-Luxemburg-Stiftung,Undirected,0.0175,14,0.0765
+buzzword|Klima,buzzword|Migration / Flucht,Rosa-Luxemburg-Stiftung,Undirected,0.0175,14,0.0787
+buzzword|Energie,buzzword|Klima,Rosa-Luxemburg-Stiftung,Undirected,0.0175,14,0.175
+buzzword|Recht / Justiz,buzzword|Wirtschaft,Rosa-Luxemburg-Stiftung,Undirected,0.0175,14,0.0642
+buzzword|Demokratie,buzzword|Gesundheit / Medizin,Rosa-Luxemburg-Stiftung,Undirected,0.0175,14,0.0586
+buzzword|Demokratie,buzzword|Gender / Feminismus,Studienstiftung des deutschen Volkes,Undirected,0.0076,14,0.0358
+buzzword|Demokratie,buzzword|Gesundheit / Medizin,Studienstiftung des deutschen Volkes,Undirected,0.0076,14,0.0296
+buzzword|Klima,buzzword|Recht / Justiz,Studienstiftung des deutschen Volkes,Undirected,0.0076,14,0.0456
+buzzword|Klima,buzzword|Leistung / Meritokratie,Studienstiftung des deutschen Volkes,Undirected,0.0076,14,0.0468
+buzzword|KI / Künstl. Intelligenz,buzzword|Klima,Studienstiftung des deutschen Volkes,Undirected,0.0076,14,0.0359
+buzzword|Religion / Glaube,buzzword|Verantwortung / Ethik,Avicenna-Studienwerk,Undirected,0.0594,13,0.1238
+buzzword|Arbeit / Arbeitswelt,buzzword|Gesundheit / Medizin,Avicenna-Studienwerk,Undirected,0.0594,13,0.1313
+buzzword|Arbeit / Arbeitswelt,buzzword|Wirtschaft,Evangelisches Studienwerk Villigst,Undirected,0.064,13,0.0935
+buzzword|Digitalisierung,buzzword|Kultur / Kunst,Friedrich-Ebert-Stiftung,Undirected,0.0522,13,0.125
+buzzword|Europa,buzzword|Krieg / Konflikt,Friedrich-Ebert-Stiftung,Undirected,0.0522,13,0.197
+buzzword|Bildung / Universität,buzzword|Verantwortung / Ethik,Friedrich-Ebert-Stiftung,Undirected,0.0522,13,0.1193
+buzzword|Bildung / Universität,buzzword|Wirtschaft,Friedrich-Ebert-Stiftung,Undirected,0.0522,13,0.1092
+buzzword|China,buzzword|Energie,Friedrich-Naumann-Stiftung,Undirected,0.0051,13,0.0471
+buzzword|Gender / Feminismus,buzzword|Klima,Heinrich-Böll-Stiftung,Undirected,0.0115,13,0.0533
+buzzword|Arbeit / Arbeitswelt,buzzword|Demokratie,Heinrich-Böll-Stiftung,Undirected,0.0115,13,0.0616
+buzzword|Bildung / Universität,buzzword|Kultur / Kunst,Heinrich-Böll-Stiftung,Undirected,0.0115,13,0.0707
+buzzword|Energie,buzzword|Kultur / Kunst,Rosa-Luxemburg-Stiftung,Undirected,0.0162,13,0.0476
+buzzword|Krieg / Konflikt,buzzword|Verantwortung / Ethik,Rosa-Luxemburg-Stiftung,Undirected,0.0162,13,0.0508
+buzzword|Gender / Feminismus,buzzword|Recht / Justiz,Studienstiftung des deutschen Volkes,Undirected,0.007,13,0.0533
+buzzword|Leistung / Meritokratie,buzzword|Migration / Flucht,Studienstiftung des deutschen Volkes,Undirected,0.007,13,0.0433
+buzzword|Leistung / Meritokratie,buzzword|Verantwortung / Ethik,Studienstiftung des deutschen Volkes,Undirected,0.007,13,0.0487
+buzzword|China,buzzword|Gender / Feminismus,Studienstiftung des deutschen Volkes,Undirected,0.007,13,0.0492
+buzzword|Digitalisierung,buzzword|Recht / Justiz,Studienstiftung des deutschen Volkes,Undirected,0.007,13,0.034
+buzzword|Religion / Glaube,buzzword|Verantwortung / Ethik,Studienstiftung des deutschen Volkes,Undirected,0.007,13,0.0445
+buzzword|Digitalisierung,buzzword|Religion / Glaube,Avicenna-Studienwerk,Undirected,0.0548,12,0.1101
+buzzword|KI / Künstl. Intelligenz,buzzword|Kultur / Kunst,Friedrich-Ebert-Stiftung,Undirected,0.0482,12,0.1765
+buzzword|Demokratie,buzzword|Gender / Feminismus,Friedrich-Ebert-Stiftung,Undirected,0.0482,12,0.1132
+buzzword|Kultur / Kunst,buzzword|Leistung / Meritokratie,Friedrich-Naumann-Stiftung,Undirected,0.0047,12,0.023
+buzzword|Energie,buzzword|Gender / Feminismus,Friedrich-Naumann-Stiftung,Undirected,0.0047,12,0.0296
+buzzword|Krieg / Konflikt,buzzword|Migration / Flucht,Heinrich-Böll-Stiftung,Undirected,0.0106,12,0.0833
+buzzword|Bildung / Universität,buzzword|Demokratie,Heinrich-Böll-Stiftung,Undirected,0.0106,12,0.0667
+buzzword|Arbeit / Arbeitswelt,buzzword|Nachhaltigkeit / Umwelt,Heinrich-Böll-Stiftung,Undirected,0.0106,12,0.0682
+buzzword|Europa,buzzword|Migration / Flucht,Heinrich-Böll-Stiftung,Undirected,0.0106,12,0.0822
+buzzword|Arbeit / Arbeitswelt,buzzword|Wirtschaft,Heinrich-Böll-Stiftung,Undirected,0.0106,12,0.0649
+buzzword|Arbeit / Arbeitswelt,buzzword|Krieg / Konflikt,Heinrich-Böll-Stiftung,Undirected,0.0106,12,0.0622
+buzzword|Gender / Feminismus,buzzword|Wirtschaft,Heinrich-Böll-Stiftung,Undirected,0.0106,12,0.05
+buzzword|Europa,buzzword|Klima,Heinrich-Böll-Stiftung,Undirected,0.0106,12,0.0795
+buzzword|Gesundheit / Medizin,buzzword|Leistung / Meritokratie,Rosa-Luxemburg-Stiftung,Undirected,0.015,12,0.16
+buzzword|Demokratie,buzzword|Digitalisierung,Rosa-Luxemburg-Stiftung,Undirected,0.015,12,0.0545
+buzzword|Bildung / Universität,buzzword|China,Rosa-Luxemburg-Stiftung,Undirected,0.015,12,0.0374
+buzzword|Migration / Flucht,buzzword|Verantwortung / Ethik,Rosa-Luxemburg-Stiftung,Undirected,0.015,12,0.0732
+buzzword|Leistung / Meritokratie,buzzword|Nachhaltigkeit / Umwelt,Studienstiftung des deutschen Volkes,Undirected,0.0065,12,0.0403
+buzzword|Bildung / Universität,buzzword|Gender / Feminismus,Avicenna-Studienwerk,Undirected,0.0502,11,0.1158
+buzzword|Gender / Feminismus,buzzword|Kultur / Kunst,Avicenna-Studienwerk,Undirected,0.0502,11,0.1294
+buzzword|Bildung / Universität,buzzword|Verantwortung / Ethik,Avicenna-Studienwerk,Undirected,0.0502,11,0.1279
+buzzword|Gender / Feminismus,buzzword|Migration / Flucht,Avicenna-Studienwerk,Undirected,0.0502,11,0.1158
+buzzword|Arbeit / Arbeitswelt,buzzword|Nachhaltigkeit / Umwelt,Evangelisches Studienwerk Villigst,Undirected,0.0542,11,0.084
+buzzword|Arbeit / Arbeitswelt,buzzword|Migration / Flucht,Evangelisches Studienwerk Villigst,Undirected,0.0542,11,0.0815
+buzzword|Bildung / Universität,buzzword|Religion / Glaube,Evangelisches Studienwerk Villigst,Undirected,0.0542,11,0.1279
+buzzword|Digitalisierung,buzzword|KI / Künstl. Intelligenz,Friedrich-Ebert-Stiftung,Undirected,0.0442,11,0.2115
+buzzword|Digitalisierung,buzzword|Verantwortung / Ethik,Friedrich-Ebert-Stiftung,Undirected,0.0442,11,0.1833
+buzzword|Europa,buzzword|Migration / Flucht,Friedrich-Ebert-Stiftung,Undirected,0.0442,11,0.1528
+buzzword|Europa,buzzword|Wirtschaft,Friedrich-Ebert-Stiftung,Undirected,0.0442,11,0.2037
+buzzword|Kultur / Kunst,buzzword|Migration / Flucht,Friedrich-Ebert-Stiftung,Undirected,0.0442,11,0.1048
+buzzword|Bildung / Universität,buzzword|Europa,Friedrich-Ebert-Stiftung,Undirected,0.0442,11,0.0887
+buzzword|Europa,buzzword|KI / Künstl. Intelligenz,Friedrich-Naumann-Stiftung,Undirected,0.0043,11,0.0192
+buzzword|China,buzzword|Gender / Feminismus,Friedrich-Naumann-Stiftung,Undirected,0.0043,11,0.0333
+buzzword|Demokratie,buzzword|Leistung / Meritokratie,Friedrich-Naumann-Stiftung,Undirected,0.0043,11,0.0173
+buzzword|Nachhaltigkeit / Umwelt,buzzword|Verantwortung / Ethik,Friedrich-Naumann-Stiftung,Undirected,0.0043,11,0.041
+buzzword|China,buzzword|Recht / Justiz,Friedrich-Naumann-Stiftung,Undirected,0.0043,11,0.0329
+buzzword|Migration / Flucht,buzzword|Nachhaltigkeit / Umwelt,Friedrich-Naumann-Stiftung,Undirected,0.0043,11,0.0278
+buzzword|Krieg / Konflikt,buzzword|Leistung / Meritokratie,Friedrich-Naumann-Stiftung,Undirected,0.0043,11,0.0161
+buzzword|Gesundheit / Medizin,buzzword|Nachhaltigkeit / Umwelt,Friedrich-Naumann-Stiftung,Undirected,0.0043,11,0.0364
+buzzword|Nachhaltigkeit / Umwelt,buzzword|Recht / Justiz,Friedrich-Naumann-Stiftung,Undirected,0.0043,11,0.032
+buzzword|Gender / Feminismus,buzzword|Krieg / Konflikt,Heinrich-Böll-Stiftung,Undirected,0.0097,11,0.0442
+buzzword|Demokratie,buzzword|Europa,Heinrich-Böll-Stiftung,Undirected,0.0097,11,0.0632
+buzzword|Demokratie,buzzword|Energie,Rosa-Luxemburg-Stiftung,Undirected,0.0137,11,0.0495
+buzzword|Europa,buzzword|Klima,Rosa-Luxemburg-Stiftung,Undirected,0.0137,11,0.0621
+buzzword|Gesundheit / Medizin,buzzword|Nachhaltigkeit / Umwelt,Rosa-Luxemburg-Stiftung,Undirected,0.0137,11,0.0866
+buzzword|KI / Künstl. Intelligenz,buzzword|Recht / Justiz,Studienstiftung des deutschen Volkes,Undirected,0.006,11,0.0447
+buzzword|Nachhaltigkeit / Umwelt,buzzword|Recht / Justiz,Studienstiftung des deutschen Volkes,Undirected,0.006,11,0.0358
+buzzword|Gender / Feminismus,buzzword|KI / Künstl. Intelligenz,Studienstiftung des deutschen Volkes,Undirected,0.006,11,0.0334
+buzzword|Digitalisierung,buzzword|Religion / Glaube,Studienstiftung des deutschen Volkes,Undirected,0.006,11,0.0274
+buzzword|Arbeit / Arbeitswelt,buzzword|Demokratie,Avicenna-Studienwerk,Undirected,0.0457,10,0.1031
+buzzword|Bildung / Universität,buzzword|Demokratie,Avicenna-Studienwerk,Undirected,0.0457,10,0.1149
+buzzword|Europa,buzzword|Religion / Glaube,Avicenna-Studienwerk,Undirected,0.0457,10,0.0943
+buzzword|Kultur / Kunst,buzzword|Wirtschaft,Evangelisches Studienwerk Villigst,Undirected,0.0493,10,0.1667
+buzzword|Arbeit / Arbeitswelt,buzzword|Europa,Evangelisches Studienwerk Villigst,Undirected,0.0493,10,0.0752
+buzzword|Gesundheit / Medizin,buzzword|Kultur / Kunst,Evangelisches Studienwerk Villigst,Undirected,0.0493,10,0.1724
+buzzword|Demokratie,buzzword|Verantwortung / Ethik,Friedrich-Ebert-Stiftung,Undirected,0.0402,10,0.1042
+buzzword|Europa,buzzword|Kultur / Kunst,Friedrich-Ebert-Stiftung,Undirected,0.0402,10,0.1099
+buzzword|Krieg / Konflikt,buzzword|Kultur / Kunst,Friedrich-Ebert-Stiftung,Undirected,0.0402,10,0.098
+buzzword|Demokratie,buzzword|Recht / Justiz,Friedrich-Ebert-Stiftung,Undirected,0.0402,10,0.1136
+buzzword|Klima,buzzword|Nachhaltigkeit / Umwelt,Friedrich-Ebert-Stiftung,Undirected,0.0402,10,0.3226
+buzzword|Demokratie,buzzword|KI / Künstl. Intelligenz,Friedrich-Naumann-Stiftung,Undirected,0.0039,10,0.0164
+buzzword|Gesundheit / Medizin,buzzword|KI / Künstl. Intelligenz,Friedrich-Naumann-Stiftung,Undirected,0.0039,10,0.0407
+buzzword|China,buzzword|Verantwortung / Ethik,Friedrich-Naumann-Stiftung,Undirected,0.0039,10,0.0386
+buzzword|Gender / Feminismus,buzzword|Nachhaltigkeit / Umwelt,Friedrich-Naumann-Stiftung,Undirected,0.0039,10,0.0293
+buzzword|Demokratie,buzzword|Krieg / Konflikt,Heinrich-Böll-Stiftung,Undirected,0.0088,10,0.0578
+buzzword|Arbeit / Arbeitswelt,buzzword|Digitalisierung,Heinrich-Böll-Stiftung,Undirected,0.0088,10,0.068
+buzzword|Bildung / Universität,buzzword|Gender / Feminismus,Heinrich-Böll-Stiftung,Undirected,0.0088,10,0.0386
+buzzword|Energie,buzzword|Nachhaltigkeit / Umwelt,Heinrich-Böll-Stiftung,Undirected,0.0088,10,0.1087
+buzzword|Europa,buzzword|Gender / Feminismus,Heinrich-Böll-Stiftung,Undirected,0.0088,10,0.0397
+buzzword|Demokratie,buzzword|Kultur / Kunst,Heinrich-Böll-Stiftung,Undirected,0.0088,10,0.0508
+buzzword|Gender / Feminismus,buzzword|Recht / Justiz,Rosa-Luxemburg-Stiftung,Undirected,0.0125,10,0.0417
+buzzword|Arbeit / Arbeitswelt,buzzword|China,Rosa-Luxemburg-Stiftung,Undirected,0.0125,10,0.0248
+buzzword|Gesundheit / Medizin,buzzword|Migration / Flucht,Rosa-Luxemburg-Stiftung,Undirected,0.0125,10,0.0526
+buzzword|Verantwortung / Ethik,buzzword|Wirtschaft,Rosa-Luxemburg-Stiftung,Undirected,0.0125,10,0.0505
+buzzword|China,buzzword|Wirtschaft,Rosa-Luxemburg-Stiftung,Undirected,0.0125,10,0.0559
+buzzword|Gender / Feminismus,buzzword|Leistung / Meritokratie,Studienstiftung des deutschen Volkes,Undirected,0.0054,10,0.0418
+buzzword|Digitalisierung,buzzword|Energie,Studienstiftung des deutschen Volkes,Undirected,0.0054,10,0.024
+buzzword|KI / Künstl. Intelligenz,buzzword|Nachhaltigkeit / Umwelt,Studienstiftung des deutschen Volkes,Undirected,0.0054,10,0.0256
+buzzword|Krieg / Konflikt,buzzword|Religion / Glaube,Avicenna-Studienwerk,Undirected,0.0411,9,0.0865
+buzzword|Religion / Glaube,buzzword|Wirtschaft,Avicenna-Studienwerk,Undirected,0.0411,9,0.0874
+buzzword|Arbeit / Arbeitswelt,buzzword|Gender / Feminismus,Avicenna-Studienwerk,Undirected,0.0411,9,0.0841
+buzzword|Krieg / Konflikt,buzzword|Kultur / Kunst,Evangelisches Studienwerk Villigst,Undirected,0.0443,9,0.1579
+buzzword|Digitalisierung,buzzword|Europa,Friedrich-Ebert-Stiftung,Undirected,0.0361,9,0.12
+buzzword|Digitalisierung,buzzword|Krieg / Konflikt,Friedrich-Ebert-Stiftung,Undirected,0.0361,9,0.1047
+buzzword|Kultur / Kunst,buzzword|Verantwortung / Ethik,Friedrich-Ebert-Stiftung,Undirected,0.0361,9,0.1139
+buzzword|Krieg / Konflikt,buzzword|Wirtschaft,Friedrich-Ebert-Stiftung,Undirected,0.0361,9,0.1343
+buzzword|Gender / Feminismus,buzzword|Kultur / Kunst,Friedrich-Ebert-Stiftung,Undirected,0.0361,9,0.0989
+buzzword|Bildung / Universität,buzzword|Klima,Friedrich-Ebert-Stiftung,Undirected,0.0361,9,0.0776
+buzzword|Demokratie,buzzword|Klima,Friedrich-Ebert-Stiftung,Undirected,0.0361,9,0.09
+buzzword|Klima,buzzword|Wirtschaft,Friedrich-Ebert-Stiftung,Undirected,0.0361,9,0.1957
+buzzword|KI / Künstl. Intelligenz,buzzword|Verantwortung / Ethik,Friedrich-Naumann-Stiftung,Undirected,0.0035,9,0.0423
+buzzword|Leistung / Meritokratie,buzzword|Nachhaltigkeit / Umwelt,Friedrich-Naumann-Stiftung,Undirected,0.0035,9,0.0464
+buzzword|Gender / Feminismus,buzzword|Leistung / Meritokratie,Friedrich-Naumann-Stiftung,Undirected,0.0035,9,0.0288
+buzzword|Energie,buzzword|Gesundheit / Medizin,Friedrich-Naumann-Stiftung,Undirected,0.0035,9,0.0243
+buzzword|Klima,buzzword|Verantwortung / Ethik,Friedrich-Naumann-Stiftung,Undirected,0.0035,9,0.0294
+buzzword|Bildung / Universität,buzzword|Nachhaltigkeit / Umwelt,Heinrich-Böll-Stiftung,Undirected,0.008,9,0.0612
+buzzword|Energie,buzzword|Wirtschaft,Heinrich-Böll-Stiftung,Undirected,0.008,9,0.0882
+buzzword|Kultur / Kunst,buzzword|Nachhaltigkeit / Umwelt,Heinrich-Böll-Stiftung,Undirected,0.008,9,0.0556
+buzzword|Bildung / Universität,buzzword|Digitalisierung,Heinrich-Böll-Stiftung,Undirected,0.008,9,0.0776
+buzzword|Europa,buzzword|Wirtschaft,Heinrich-Böll-Stiftung,Undirected,0.008,9,0.0604
+buzzword|Digitalisierung,buzzword|Gender / Feminismus,Rosa-Luxemburg-Stiftung,Undirected,0.0112,9,0.0409
+buzzword|Energie,buzzword|Krieg / Konflikt,Rosa-Luxemburg-Stiftung,Undirected,0.0112,9,0.0341
+buzzword|Energie,buzzword|Migration / Flucht,Rosa-Luxemburg-Stiftung,Undirected,0.0112,9,0.0526
+buzzword|Recht / Justiz,buzzword|Verantwortung / Ethik,Rosa-Luxemburg-Stiftung,Undirected,0.0112,9,0.1011
+buzzword|Religion / Glaube,buzzword|Verantwortung / Ethik,Rosa-Luxemburg-Stiftung,Undirected,0.0112,9,0.1111
+buzzword|China,buzzword|Nachhaltigkeit / Umwelt,Studienstiftung des deutschen Volkes,Undirected,0.0049,9,0.0274
+buzzword|China,buzzword|KI / Künstl. Intelligenz,Studienstiftung des deutschen Volkes,Undirected,0.0049,9,0.0336
+buzzword|Digitalisierung,buzzword|Leistung / Meritokratie,Studienstiftung des deutschen Volkes,Undirected,0.0049,9,0.0238
+buzzword|China,buzzword|Klima,Studienstiftung des deutschen Volkes,Undirected,0.0049,9,0.0271
+buzzword|Gesundheit / Medizin,buzzword|Religion / Glaube,Studienstiftung des deutschen Volkes,Undirected,0.0049,9,0.0259
+buzzword|Bildung / Universität,buzzword|Gesundheit / Medizin,Avicenna-Studienwerk,Undirected,0.0365,8,0.0851
+buzzword|Arbeit / Arbeitswelt,buzzword|Digitalisierung,Avicenna-Studienwerk,Undirected,0.0365,8,0.0784
+buzzword|Gender / Feminismus,buzzword|Verantwortung / Ethik,Evangelisches Studienwerk Villigst,Undirected,0.0394,8,0.1818
+buzzword|Klima,buzzword|Nachhaltigkeit / Umwelt,Evangelisches Studienwerk Villigst,Undirected,0.0394,8,0.2667
+buzzword|Religion / Glaube,buzzword|Verantwortung / Ethik,Evangelisches Studienwerk Villigst,Undirected,0.0394,8,0.1633
+buzzword|Bildung / Universität,buzzword|Gender / Feminismus,Evangelisches Studienwerk Villigst,Undirected,0.0394,8,0.0952
+buzzword|Gender / Feminismus,buzzword|Religion / Glaube,Evangelisches Studienwerk Villigst,Undirected,0.0394,8,0.1356
+buzzword|Arbeit / Arbeitswelt,buzzword|KI / Künstl. Intelligenz,Friedrich-Ebert-Stiftung,Undirected,0.0321,8,0.0702
+buzzword|Gender / Feminismus,buzzword|Krieg / Konflikt,Friedrich-Ebert-Stiftung,Undirected,0.0321,8,0.1143
+buzzword|Arbeit / Arbeitswelt,buzzword|Gesundheit / Medizin,Friedrich-Ebert-Stiftung,Undirected,0.0321,8,0.0678
+buzzword|Arbeit / Arbeitswelt,buzzword|Klima,Friedrich-Ebert-Stiftung,Undirected,0.0321,8,0.064
+buzzword|Migration / Flucht,buzzword|Wirtschaft,Friedrich-Ebert-Stiftung,Undirected,0.0321,8,0.1111
+buzzword|Bildung / Universität,buzzword|Nachhaltigkeit / Umwelt,Friedrich-Ebert-Stiftung,Undirected,0.0321,8,0.0727
+buzzword|Europa,buzzword|Leistung / Meritokratie,Friedrich-Naumann-Stiftung,Undirected,0.0031,8,0.0132
+buzzword|Gender / Feminismus,buzzword|Klima,Friedrich-Naumann-Stiftung,Undirected,0.0031,8,0.0211
+buzzword|Gesundheit / Medizin,buzzword|Klima,Friedrich-Naumann-Stiftung,Undirected,0.0031,8,0.0235
+buzzword|Energie,buzzword|Verantwortung / Ethik,Friedrich-Naumann-Stiftung,Undirected,0.0031,8,0.0237
+buzzword|Bildung / Universität,buzzword|Wirtschaft,Heinrich-Böll-Stiftung,Undirected,0.0071,8,0.051
+buzzword|Arbeit / Arbeitswelt,buzzword|Europa,Heinrich-Böll-Stiftung,Undirected,0.0071,8,0.0402
+buzzword|Kultur / Kunst,buzzword|Wirtschaft,Heinrich-Böll-Stiftung,Undirected,0.0071,8,0.0465
+buzzword|Europa,buzzword|Nachhaltigkeit / Umwelt,Heinrich-Böll-Stiftung,Undirected,0.0071,8,0.0567
+buzzword|Kultur / Kunst,buzzword|Migration / Flucht,Heinrich-Böll-Stiftung,Undirected,0.0071,8,0.0465
+buzzword|Gender / Feminismus,buzzword|Klima,Rosa-Luxemburg-Stiftung,Undirected,0.01,8,0.0342
+buzzword|Europa,buzzword|Gesundheit / Medizin,Rosa-Luxemburg-Stiftung,Undirected,0.01,8,0.0426
+buzzword|Digitalisierung,buzzword|Krieg / Konflikt,Rosa-Luxemburg-Stiftung,Undirected,0.01,8,0.0303
+buzzword|Energie,buzzword|Europa,Rosa-Luxemburg-Stiftung,Undirected,0.01,8,0.0476
+buzzword|Gender / Feminismus,buzzword|Verantwortung / Ethik,Rosa-Luxemburg-Stiftung,Undirected,0.01,8,0.0367
+buzzword|Krieg / Konflikt,buzzword|Leistung / Meritokratie,Rosa-Luxemburg-Stiftung,Undirected,0.01,8,0.032
+buzzword|Energie,buzzword|Gender / Feminismus,Rosa-Luxemburg-Stiftung,Undirected,0.01,8,0.036
+buzzword|China,buzzword|Krieg / Konflikt,Rosa-Luxemburg-Stiftung,Undirected,0.01,8,0.0331
+buzzword|Digitalisierung,buzzword|Nachhaltigkeit / Umwelt,Rosa-Luxemburg-Stiftung,Undirected,0.01,8,0.0734
+buzzword|China,buzzword|Energie,Studienstiftung des deutschen Volkes,Undirected,0.0043,8,0.0369
+buzzword|KI / Künstl. Intelligenz,buzzword|Leistung / Meritokratie,Studienstiftung des deutschen Volkes,Undirected,0.0043,8,0.0332
+buzzword|China,buzzword|Migration / Flucht,Studienstiftung des deutschen Volkes,Undirected,0.0043,8,0.024
+buzzword|Recht / Justiz,buzzword|Religion / Glaube,Studienstiftung des deutschen Volkes,Undirected,0.0043,8,0.0437
+buzzword|Bildung / Universität,buzzword|Europa,Avicenna-Studienwerk,Undirected,0.032,7,0.0795
+buzzword|Arbeit / Arbeitswelt,buzzword|Verantwortung / Ethik,Avicenna-Studienwerk,Undirected,0.032,7,0.07
+buzzword|Europa,buzzword|Kultur / Kunst,Avicenna-Studienwerk,Undirected,0.032,7,0.0897
+buzzword|Nachhaltigkeit / Umwelt,buzzword|Religion / Glaube,Avicenna-Studienwerk,Undirected,0.032,7,0.0654
+buzzword|Arbeit / Arbeitswelt,buzzword|Wirtschaft,Avicenna-Studienwerk,Undirected,0.032,7,0.0745
+buzzword|Gesundheit / Medizin,buzzword|Kultur / Kunst,Avicenna-Studienwerk,Undirected,0.032,7,0.0824
+buzzword|Klima,buzzword|Wirtschaft,Evangelisches Studienwerk Villigst,Undirected,0.0345,7,0.1707
+buzzword|Bildung / Universität,buzzword|Gesundheit / Medizin,Evangelisches Studienwerk Villigst,Undirected,0.0345,7,0.0933
+buzzword|Kultur / Kunst,buzzword|Nachhaltigkeit / Umwelt,Evangelisches Studienwerk Villigst,Undirected,0.0345,7,0.1321
+buzzword|Kultur / Kunst,buzzword|Migration / Flucht,Evangelisches Studienwerk Villigst,Undirected,0.0345,7,0.1228
+buzzword|Digitalisierung,buzzword|Gender / Feminismus,Friedrich-Ebert-Stiftung,Undirected,0.0281,7,0.0921
+buzzword|Gender / Feminismus,buzzword|Wirtschaft,Friedrich-Ebert-Stiftung,Undirected,0.0281,7,0.1228
+buzzword|Nachhaltigkeit / Umwelt,buzzword|Wirtschaft,Friedrich-Ebert-Stiftung,Undirected,0.0281,7,0.1707
+buzzword|Bildung / Universität,buzzword|KI / Künstl. Intelligenz,Friedrich-Ebert-Stiftung,Undirected,0.0281,7,0.0654
+buzzword|Arbeit / Arbeitswelt,buzzword|Nachhaltigkeit / Umwelt,Friedrich-Ebert-Stiftung,Undirected,0.0281,7,0.0588
+buzzword|Demokratie,buzzword|Nachhaltigkeit / Umwelt,Friedrich-Ebert-Stiftung,Undirected,0.0281,7,0.0737
+buzzword|Gender / Feminismus,buzzword|Nachhaltigkeit / Umwelt,Friedrich-Ebert-Stiftung,Undirected,0.0281,7,0.1628
+buzzword|Leistung / Meritokratie,buzzword|Migration / Flucht,Friedrich-Naumann-Stiftung,Undirected,0.0027,7,0.0189
+buzzword|Leistung / Meritokratie,buzzword|Verantwortung / Ethik,Friedrich-Naumann-Stiftung,Undirected,0.0027,7,0.0288
+buzzword|Nachhaltigkeit / Umwelt,buzzword|Religion / Glaube,Friedrich-Naumann-Stiftung,Undirected,0.0027,7,0.0261
+buzzword|Demokratie,buzzword|Recht / Justiz,Heinrich-Böll-Stiftung,Undirected,0.0062,7,0.0619
+buzzword|Gender / Feminismus,buzzword|Gesundheit / Medizin,Heinrich-Böll-Stiftung,Undirected,0.0062,7,0.0374
+buzzword|Arbeit / Arbeitswelt,buzzword|Gesundheit / Medizin,Heinrich-Böll-Stiftung,Undirected,0.0062,7,0.053
+buzzword|Europa,buzzword|Kultur / Kunst,Heinrich-Böll-Stiftung,Undirected,0.0062,7,0.0383
+buzzword|Gender / Feminismus,buzzword|Migration / Flucht,Heinrich-Böll-Stiftung,Undirected,0.0062,7,0.0286
+buzzword|Bildung / Universität,buzzword|Migration / Flucht,Heinrich-Böll-Stiftung,Undirected,0.0062,7,0.0443
+buzzword|Demokratie,buzzword|Wirtschaft,Heinrich-Böll-Stiftung,Undirected,0.0062,7,0.0417
+buzzword|Migration / Flucht,buzzword|Wirtschaft,Heinrich-Böll-Stiftung,Undirected,0.0062,7,0.0496
+buzzword|Digitalisierung,buzzword|Kultur / Kunst,Rosa-Luxemburg-Stiftung,Undirected,0.0087,7,0.0252
+buzzword|Klima,buzzword|Recht / Justiz,Rosa-Luxemburg-Stiftung,Undirected,0.0087,7,0.0654
+buzzword|Recht / Justiz,buzzword|Religion / Glaube,Rosa-Luxemburg-Stiftung,Undirected,0.0087,7,0.0654
+buzzword|Gender / Feminismus,buzzword|Leistung / Meritokratie,Rosa-Luxemburg-Stiftung,Undirected,0.0087,7,0.0337
+buzzword|Nachhaltigkeit / Umwelt,buzzword|Verantwortung / Ethik,Rosa-Luxemburg-Stiftung,Undirected,0.0087,7,0.0654
+buzzword|Nachhaltigkeit / Umwelt,buzzword|Recht / Justiz,Rosa-Luxemburg-Stiftung,Undirected,0.0087,7,0.0534
+buzzword|Digitalisierung,buzzword|KI / Künstl. Intelligenz,Rosa-Luxemburg-Stiftung,Undirected,0.0087,7,0.1707
+buzzword|Energie,buzzword|Gender / Feminismus,Studienstiftung des deutschen Volkes,Undirected,0.0038,7,0.0249
+buzzword|Europa,buzzword|Leistung / Meritokratie,Studienstiftung des deutschen Volkes,Undirected,0.0038,7,0.0176
+buzzword|Krieg / Konflikt,buzzword|Leistung / Meritokratie,Studienstiftung des deutschen Volkes,Undirected,0.0038,7,0.0211
+buzzword|Demokratie,buzzword|Kultur / Kunst,Avicenna-Studienwerk,Undirected,0.0274,6,0.0741
+buzzword|Klima,buzzword|Religion / Glaube,Avicenna-Studienwerk,Undirected,0.0274,6,0.0577
+buzzword|Kultur / Kunst,buzzword|Wirtschaft,Avicenna-Studienwerk,Undirected,0.0274,6,0.08
+buzzword|Demokratie,buzzword|Kultur / Kunst,Ernst-Ludwig-Ehrlich-Studienwerk (ELES),Undirected,0.75,6,0.75
+buzzword|Kultur / Kunst,buzzword|Verantwortung / Ethik,Evangelisches Studienwerk Villigst,Undirected,0.0296,6,0.0968
+buzzword|Demokratie,buzzword|Europa,Evangelisches Studienwerk Villigst,Undirected,0.0296,6,0.1277
+buzzword|Demokratie,buzzword|Migration / Flucht,Evangelisches Studienwerk Villigst,Undirected,0.0296,6,0.12
+buzzword|Gender / Feminismus,buzzword|Gesundheit / Medizin,Evangelisches Studienwerk Villigst,Undirected,0.0296,6,0.1304
+buzzword|Gesundheit / Medizin,buzzword|Religion / Glaube,Evangelisches Studienwerk Villigst,Undirected,0.0296,6,0.1176
+buzzword|Gender / Feminismus,buzzword|Migration / Flucht,Evangelisches Studienwerk Villigst,Undirected,0.0296,6,0.1429
+buzzword|Demokratie,buzzword|KI / Künstl. Intelligenz,Friedrich-Ebert-Stiftung,Undirected,0.0241,6,0.0652
+buzzword|KI / Künstl. Intelligenz,buzzword|Verantwortung / Ethik,Friedrich-Ebert-Stiftung,Undirected,0.0241,6,0.2143
+buzzword|Gender / Feminismus,buzzword|Migration / Flucht,Friedrich-Ebert-Stiftung,Undirected,0.0241,6,0.0789
+buzzword|Demokratie,buzzword|Gesundheit / Medizin,Friedrich-Ebert-Stiftung,Undirected,0.0241,6,0.0625
+buzzword|Migration / Flucht,buzzword|Verantwortung / Ethik,Friedrich-Ebert-Stiftung,Undirected,0.0241,6,0.0938
+buzzword|Kultur / Kunst,buzzword|Wirtschaft,Friedrich-Ebert-Stiftung,Undirected,0.0241,6,0.0652
+buzzword|Bildung / Universität,buzzword|Gesundheit / Medizin,Friedrich-Ebert-Stiftung,Undirected,0.0241,6,0.0536
+buzzword|Digitalisierung,buzzword|Klima,Friedrich-Ebert-Stiftung,Undirected,0.0241,6,0.0882
+buzzword|Europa,buzzword|Klima,Friedrich-Ebert-Stiftung,Undirected,0.0241,6,0.1154
+buzzword|Energie,buzzword|Klima,Friedrich-Ebert-Stiftung,Undirected,0.0241,6,0.2222
+buzzword|Digitalisierung,buzzword|Wirtschaft,Friedrich-Ebert-Stiftung,Undirected,0.0241,6,0.08
+buzzword|Klima,buzzword|Kultur / Kunst,Friedrich-Ebert-Stiftung,Undirected,0.0241,6,0.0706
+buzzword|Klima,buzzword|Krieg / Konflikt,Friedrich-Ebert-Stiftung,Undirected,0.0241,6,0.0952
+buzzword|Bildung / Universität,buzzword|Recht / Justiz,Friedrich-Ebert-Stiftung,Undirected,0.0241,6,0.0556
+buzzword|China,buzzword|Klima,Friedrich-Naumann-Stiftung,Undirected,0.0024,6,0.0238
+buzzword|KI / Künstl. Intelligenz,buzzword|Migration / Flucht,Friedrich-Naumann-Stiftung,Undirected,0.0024,6,0.0174
+buzzword|Energie,buzzword|Religion / Glaube,Friedrich-Naumann-Stiftung,Undirected,0.0024,6,0.0179
+buzzword|Digitalisierung,buzzword|Religion / Glaube,Friedrich-Naumann-Stiftung,Undirected,0.0024,6,0.0147
+buzzword|Arbeit / Arbeitswelt,buzzword|Migration / Flucht,Heinrich-Böll-Stiftung,Undirected,0.0053,6,0.0314
+buzzword|Krieg / Konflikt,buzzword|Nachhaltigkeit / Umwelt,Heinrich-Böll-Stiftung,Undirected,0.0053,6,0.0426
+buzzword|Demokratie,buzzword|Nachhaltigkeit / Umwelt,Heinrich-Böll-Stiftung,Undirected,0.0053,6,0.0375
+buzzword|Krieg / Konflikt,buzzword|Wirtschaft,Heinrich-Böll-Stiftung,Undirected,0.0053,6,0.04
+buzzword|Digitalisierung,buzzword|Kultur / Kunst,Heinrich-Böll-Stiftung,Undirected,0.0053,6,0.0448
+buzzword|Krieg / Konflikt,buzzword|Kultur / Kunst,Heinrich-Böll-Stiftung,Undirected,0.0053,6,0.033
+buzzword|Gesundheit / Medizin,buzzword|Klima,Rosa-Luxemburg-Stiftung,Undirected,0.0075,6,0.0556
+buzzword|China,buzzword|Kultur / Kunst,Rosa-Luxemburg-Stiftung,Undirected,0.0075,6,0.0233
+buzzword|Europa,buzzword|Leistung / Meritokratie,Rosa-Luxemburg-Stiftung,Undirected,0.0075,6,0.0387
+buzzword|Leistung / Meritokratie,buzzword|Migration / Flucht,Rosa-Luxemburg-Stiftung,Undirected,0.0075,6,0.0377
+buzzword|Europa,buzzword|Verantwortung / Ethik,Rosa-Luxemburg-Stiftung,Undirected,0.0075,6,0.0361
+buzzword|Arbeit / Arbeitswelt,buzzword|KI / Künstl. Intelligenz,Rosa-Luxemburg-Stiftung,Undirected,0.0075,6,0.0151
+buzzword|Klima,buzzword|Religion / Glaube,Studienstiftung des deutschen Volkes,Undirected,0.0033,6,0.0181
+buzzword|China,buzzword|Verantwortung / Ethik,Studienstiftung des deutschen Volkes,Undirected,0.0033,6,0.0199
+buzzword|Energie,buzzword|Leistung / Meritokratie,Studienstiftung des deutschen Volkes,Undirected,0.0033,6,0.0314
+buzzword|China,buzzword|Religion / Glaube,Studienstiftung des deutschen Volkes,Undirected,0.0033,6,0.0293
+buzzword|Arbeit / Arbeitswelt,buzzword|Europa,Avicenna-Studienwerk,Undirected,0.0228,5,0.05
+buzzword|Bildung / Universität,buzzword|Krieg / Konflikt,Avicenna-Studienwerk,Undirected,0.0228,5,0.0575
+buzzword|Gesundheit / Medizin,buzzword|Verantwortung / Ethik,Avicenna-Studienwerk,Undirected,0.0228,5,0.1471
+buzzword|Arbeit / Arbeitswelt,buzzword|Recht / Justiz,Avicenna-Studienwerk,Undirected,0.0228,5,0.0543
+buzzword|Recht / Justiz,buzzword|Religion / Glaube,Avicenna-Studienwerk,Undirected,0.0228,5,0.0485
+buzzword|Kultur / Kunst,buzzword|Verantwortung / Ethik,Avicenna-Studienwerk,Undirected,0.0228,5,0.061
+buzzword|Bildung / Universität,buzzword|Wirtschaft,Avicenna-Studienwerk,Undirected,0.0228,5,0.0581
+buzzword|Religion / Glaube,buzzword|Wirtschaft,Evangelisches Studienwerk Villigst,Undirected,0.0246,5,0.0926
+buzzword|Digitalisierung,buzzword|Gender / Feminismus,Evangelisches Studienwerk Villigst,Undirected,0.0246,5,0.0694
+buzzword|Digitalisierung,buzzword|Kultur / Kunst,Evangelisches Studienwerk Villigst,Undirected,0.0246,5,0.0568
+buzzword|Demokratie,buzzword|Krieg / Konflikt,Evangelisches Studienwerk Villigst,Undirected,0.0246,5,0.0943
+buzzword|Digitalisierung,buzzword|Klima,Evangelisches Studienwerk Villigst,Undirected,0.0246,5,0.0758
+buzzword|Klima,buzzword|Krieg / Konflikt,Evangelisches Studienwerk Villigst,Undirected,0.0246,5,0.1282
+buzzword|Migration / Flucht,buzzword|Verantwortung / Ethik,Evangelisches Studienwerk Villigst,Undirected,0.0246,5,0.1515
+buzzword|Klima,buzzword|Kultur / Kunst,Evangelisches Studienwerk Villigst,Undirected,0.0246,5,0.0746
+buzzword|Nachhaltigkeit / Umwelt,buzzword|Wirtschaft,Evangelisches Studienwerk Villigst,Undirected,0.0246,5,0.1613
+buzzword|Gender / Feminismus,buzzword|Nachhaltigkeit / Umwelt,Evangelisches Studienwerk Villigst,Undirected,0.0246,5,0.1282
+buzzword|Krieg / Konflikt,buzzword|Religion / Glaube,Evangelisches Studienwerk Villigst,Undirected,0.0246,5,0.1
+buzzword|Krieg / Konflikt,buzzword|Verantwortung / Ethik,Evangelisches Studienwerk Villigst,Undirected,0.0246,5,0.1429
+buzzword|Europa,buzzword|Migration / Flucht,Evangelisches Studienwerk Villigst,Undirected,0.0246,5,0.1923
+buzzword|Krieg / Konflikt,buzzword|Verantwortung / Ethik,Friedrich-Ebert-Stiftung,Undirected,0.0201,5,0.082
+buzzword|Arbeit / Arbeitswelt,buzzword|Religion / Glaube,Friedrich-Ebert-Stiftung,Undirected,0.0201,5,0.0442
+buzzword|Digitalisierung,buzzword|Gesundheit / Medizin,Friedrich-Ebert-Stiftung,Undirected,0.0201,5,0.0806
+buzzword|Bildung / Universität,buzzword|Leistung / Meritokratie,Friedrich-Ebert-Stiftung,Undirected,0.0201,5,0.0481
+buzzword|Klima,buzzword|Migration / Flucht,Friedrich-Ebert-Stiftung,Undirected,0.0201,5,0.0735
+buzzword|Kultur / Kunst,buzzword|Nachhaltigkeit / Umwelt,Friedrich-Ebert-Stiftung,Undirected,0.0201,5,0.0633
+buzzword|Gender / Feminismus,buzzword|Klima,Friedrich-Ebert-Stiftung,Undirected,0.0201,5,0.0962
+buzzword|China,buzzword|Religion / Glaube,Friedrich-Naumann-Stiftung,Undirected,0.002,5,0.0192
+buzzword|China,buzzword|Gesundheit / Medizin,Friedrich-Naumann-Stiftung,Undirected,0.002,5,0.0168
+buzzword|Bildung / Universität,buzzword|Gesundheit / Medizin,Heinrich-Böll-Stiftung,Undirected,0.0044,5,0.049
+buzzword|Migration / Flucht,buzzword|Recht / Justiz,Heinrich-Böll-Stiftung,Undirected,0.0044,5,0.0568
+buzzword|Digitalisierung,buzzword|Krieg / Konflikt,Heinrich-Böll-Stiftung,Undirected,0.0044,5,0.045
+buzzword|Klima,buzzword|Migration / Flucht,Heinrich-Böll-Stiftung,Undirected,0.0044,5,0.0338
+buzzword|Arbeit / Arbeitswelt,buzzword|Klima,Heinrich-Böll-Stiftung,Undirected,0.0044,5,0.0254
+buzzword|Bildung / Universität,buzzword|Europa,Heinrich-Böll-Stiftung,Undirected,0.0044,5,0.0294
+buzzword|Bildung / Universität,buzzword|Krieg / Konflikt,Heinrich-Böll-Stiftung,Undirected,0.0044,5,0.0298
+buzzword|KI / Künstl. Intelligenz,buzzword|Kultur / Kunst,Heinrich-Böll-Stiftung,Undirected,0.0044,5,0.0463
+buzzword|Energie,buzzword|Europa,Heinrich-Böll-Stiftung,Undirected,0.0044,5,0.0431
+buzzword|Demokratie,buzzword|Migration / Flucht,Heinrich-Böll-Stiftung,Undirected,0.0044,5,0.0294
+buzzword|Klima,buzzword|Kultur / Kunst,Heinrich-Böll-Stiftung,Undirected,0.0044,5,0.0278
+buzzword|Digitalisierung,buzzword|Gesundheit / Medizin,Rosa-Luxemburg-Stiftung,Undirected,0.0062,5,0.0521
+buzzword|China,buzzword|Migration / Flucht,Rosa-Luxemburg-Stiftung,Undirected,0.0062,5,0.0329
+buzzword|Energie,buzzword|Gesundheit / Medizin,Rosa-Luxemburg-Stiftung,Undirected,0.0062,5,0.0515
+buzzword|Digitalisierung,buzzword|Klima,Rosa-Luxemburg-Stiftung,Undirected,0.0062,5,0.0568
+buzzword|Nachhaltigkeit / Umwelt,buzzword|Religion / Glaube,Rosa-Luxemburg-Stiftung,Undirected,0.0062,5,0.04
+buzzword|China,buzzword|Recht / Justiz,Studienstiftung des deutschen Volkes,Undirected,0.0027,5,0.0265
+buzzword|Leistung / Meritokratie,buzzword|Recht / Justiz,Studienstiftung des deutschen Volkes,Undirected,0.0027,5,0.0311
+buzzword|Nachhaltigkeit / Umwelt,buzzword|Religion / Glaube,Studienstiftung des deutschen Volkes,Undirected,0.0027,5,0.0152
+buzzword|Energie,buzzword|Verantwortung / Ethik,Studienstiftung des deutschen Volkes,Undirected,0.0027,5,0.0159
+buzzword|Arbeit / Arbeitswelt,buzzword|Krieg / Konflikt,Avicenna-Studienwerk,Undirected,0.0183,4,0.0408
+buzzword|Demokratie,buzzword|Krieg / Konflikt,Avicenna-Studienwerk,Undirected,0.0183,4,0.16
+buzzword|Demokratie,buzzword|Migration / Flucht,Avicenna-Studienwerk,Undirected,0.0183,4,0.043
+buzzword|Europa,buzzword|Migration / Flucht,Avicenna-Studienwerk,Undirected,0.0183,4,0.044
+buzzword|Krieg / Konflikt,buzzword|Migration / Flucht,Avicenna-Studienwerk,Undirected,0.0183,4,0.0455
+buzzword|Bildung / Universität,buzzword|Recht / Justiz,Avicenna-Studienwerk,Undirected,0.0183,4,0.0482
+buzzword|Bildung / Universität,buzzword|Nachhaltigkeit / Umwelt,Avicenna-Studienwerk,Undirected,0.0183,4,0.0449
+buzzword|Migration / Flucht,buzzword|Nachhaltigkeit / Umwelt,Avicenna-Studienwerk,Undirected,0.0183,4,0.0449
+buzzword|Krieg / Konflikt,buzzword|Kultur / Kunst,Avicenna-Studienwerk,Undirected,0.0183,4,0.0513
+buzzword|Bildung / Universität,buzzword|Klima,Avicenna-Studienwerk,Undirected,0.0183,4,0.0471
+buzzword|Arbeit / Arbeitswelt,buzzword|Nachhaltigkeit / Umwelt,Avicenna-Studienwerk,Undirected,0.0183,4,0.0404
+buzzword|Gesundheit / Medizin,buzzword|Migration / Flucht,Avicenna-Studienwerk,Undirected,0.0183,4,0.0408
+buzzword|Klima,buzzword|Nachhaltigkeit / Umwelt,Avicenna-Studienwerk,Undirected,0.0183,4,0.2222
+buzzword|Bildung / Universität,buzzword|Digitalisierung,Avicenna-Studienwerk,Undirected,0.0183,4,0.0417
+buzzword|Digitalisierung,buzzword|Gender / Feminismus,Avicenna-Studienwerk,Undirected,0.0183,4,0.0952
+buzzword|Digitalisierung,buzzword|Kultur / Kunst,Avicenna-Studienwerk,Undirected,0.0183,4,0.0465
+buzzword|Bildung / Universität,buzzword|Verantwortung / Ethik,Evangelisches Studienwerk Villigst,Undirected,0.0197,4,0.0513
+buzzword|Demokratie,buzzword|Verantwortung / Ethik,Evangelisches Studienwerk Villigst,Undirected,0.0197,4,0.0714
+buzzword|Bildung / Universität,buzzword|Krieg / Konflikt,Evangelisches Studienwerk Villigst,Undirected,0.0197,4,0.0526
+buzzword|Demokratie,buzzword|Kultur / Kunst,Evangelisches Studienwerk Villigst,Undirected,0.0197,4,0.0488
+buzzword|Krieg / Konflikt,buzzword|Nachhaltigkeit / Umwelt,Evangelisches Studienwerk Villigst,Undirected,0.0197,4,0.1429
+buzzword|Krieg / Konflikt,buzzword|Migration / Flucht,Evangelisches Studienwerk Villigst,Undirected,0.0197,4,0.125
+buzzword|Gender / Feminismus,buzzword|Krieg / Konflikt,Evangelisches Studienwerk Villigst,Undirected,0.0197,4,0.087
+buzzword|Digitalisierung,buzzword|Migration / Flucht,Evangelisches Studienwerk Villigst,Undirected,0.0197,4,0.0678
+buzzword|Europa,buzzword|KI / Künstl. Intelligenz,Friedrich-Ebert-Stiftung,Undirected,0.0161,4,0.093
+buzzword|Europa,buzzword|Verantwortung / Ethik,Friedrich-Ebert-Stiftung,Undirected,0.0161,4,0.0784
+buzzword|Europa,buzzword|Gender / Feminismus,Friedrich-Ebert-Stiftung,Undirected,0.0161,4,0.0635
+buzzword|Gender / Feminismus,buzzword|Verantwortung / Ethik,Friedrich-Ebert-Stiftung,Undirected,0.0161,4,0.08
+buzzword|Gesundheit / Medizin,buzzword|Religion / Glaube,Friedrich-Ebert-Stiftung,Undirected,0.0161,4,0.1818
+buzzword|Bildung / Universität,buzzword|Religion / Glaube,Friedrich-Ebert-Stiftung,Undirected,0.0161,4,0.0377
+buzzword|Demokratie,buzzword|Energie,Friedrich-Ebert-Stiftung,Undirected,0.0161,4,0.0444
+buzzword|Digitalisierung,buzzword|Energie,Friedrich-Ebert-Stiftung,Undirected,0.0161,4,0.0727
+buzzword|Krieg / Konflikt,buzzword|Nachhaltigkeit / Umwelt,Friedrich-Ebert-Stiftung,Undirected,0.0161,4,0.069
+buzzword|Gesundheit / Medizin,buzzword|Kultur / Kunst,Friedrich-Ebert-Stiftung,Undirected,0.0161,4,0.05
+buzzword|Gender / Feminismus,buzzword|Gesundheit / Medizin,Friedrich-Ebert-Stiftung,Undirected,0.0161,4,0.087
+buzzword|Recht / Justiz,buzzword|Wirtschaft,Friedrich-Ebert-Stiftung,Undirected,0.0161,4,0.1
+buzzword|Arbeit / Arbeitswelt,buzzword|Recht / Justiz,Friedrich-Ebert-Stiftung,Undirected,0.0161,4,0.0339
+buzzword|Arbeit / Arbeitswelt,buzzword|Leistung / Meritokratie,Friedrich-Ebert-Stiftung,Undirected,0.0161,4,0.0354
+buzzword|KI / Künstl. Intelligenz,buzzword|Leistung / Meritokratie,Friedrich-Naumann-Stiftung,Undirected,0.0016,4,0.0282
+buzzword|China,buzzword|Leistung / Meritokratie,Friedrich-Naumann-Stiftung,Undirected,0.0016,4,0.0212
+buzzword|China,buzzword|KI / Künstl. Intelligenz,Friedrich-Naumann-Stiftung,Undirected,0.0016,4,0.0248
+buzzword|Gesundheit / Medizin,buzzword|Wirtschaft,Heinrich-Böll-Stiftung,Undirected,0.0035,4,0.0465
+buzzword|Bildung / Universität,buzzword|Klima,Heinrich-Böll-Stiftung,Undirected,0.0035,4,0.0241
+buzzword|Energie,buzzword|Migration / Flucht,Heinrich-Böll-Stiftung,Undirected,0.0035,4,0.0374
+buzzword|Migration / Flucht,buzzword|Nachhaltigkeit / Umwelt,Heinrich-Böll-Stiftung,Undirected,0.0035,4,0.0296
+buzzword|Digitalisierung,buzzword|Europa,Heinrich-Böll-Stiftung,Undirected,0.0035,4,0.0351
+buzzword|Energie,buzzword|Gender / Feminismus,Heinrich-Böll-Stiftung,Undirected,0.0035,4,0.019
+buzzword|Gesundheit / Medizin,buzzword|Religion / Glaube,Rosa-Luxemburg-Stiftung,Undirected,0.005,4,0.0364
+buzzword|Leistung / Meritokratie,buzzword|Recht / Justiz,Rosa-Luxemburg-Stiftung,Undirected,0.005,4,0.0482
+buzzword|China,buzzword|Demokratie,Rosa-Luxemburg-Stiftung,Undirected,0.005,4,0.0194
+buzzword|Klima,buzzword|Verantwortung / Ethik,Rosa-Luxemburg-Stiftung,Undirected,0.005,4,0.0465
+buzzword|China,buzzword|Nachhaltigkeit / Umwelt,Rosa-Luxemburg-Stiftung,Undirected,0.005,4,0.044
+buzzword|Bildung / Universität,buzzword|KI / Künstl. Intelligenz,Rosa-Luxemburg-Stiftung,Undirected,0.005,4,0.0125
+buzzword|Demokratie,buzzword|Leistung / Meritokratie,Rosa-Luxemburg-Stiftung,Undirected,0.005,4,0.0187
+buzzword|Energie,buzzword|Religion / Glaube,Studienstiftung des deutschen Volkes,Undirected,0.0022,4,0.0183
+buzzword|Demokratie,buzzword|Europa,Avicenna-Studienwerk,Undirected,0.0137,3,0.1034
+buzzword|Europa,buzzword|Krieg / Konflikt,Avicenna-Studienwerk,Undirected,0.0137,3,0.125
+buzzword|Verantwortung / Ethik,buzzword|Wirtschaft,Avicenna-Studienwerk,Undirected,0.0137,3,0.12
+buzzword|Demokratie,buzzword|Klima,Avicenna-Studienwerk,Undirected,0.0137,3,0.1304
+buzzword|Nachhaltigkeit / Umwelt,buzzword|Wirtschaft,Avicenna-Studienwerk,Undirected,0.0137,3,0.1429
+buzzword|Arbeit / Arbeitswelt,buzzword|Klima,Avicenna-Studienwerk,Undirected,0.0137,3,0.0312
+buzzword|Bildung / Universität,buzzword|Leistung / Meritokratie,Avicenna-Studienwerk,Undirected,0.0137,3,0.0361
+buzzword|Bildung / Universität,buzzword|Energie,Avicenna-Studienwerk,Undirected,0.0137,3,0.0375
+buzzword|Energie,buzzword|Nachhaltigkeit / Umwelt,Avicenna-Studienwerk,Undirected,0.0137,3,0.2308
+buzzword|Energie,buzzword|Religion / Glaube,Avicenna-Studienwerk,Undirected,0.0137,3,0.0297
+buzzword|Migration / Flucht,buzzword|Wirtschaft,Avicenna-Studienwerk,Undirected,0.0137,3,0.0341
+buzzword|Europa,buzzword|Gesundheit / Medizin,Avicenna-Studienwerk,Undirected,0.0137,3,0.0882
+buzzword|Digitalisierung,buzzword|Wirtschaft,Avicenna-Studienwerk,Undirected,0.0137,3,0.1071
+buzzword|Gender / Feminismus,buzzword|Wirtschaft,Evangelisches Studienwerk Villigst,Undirected,0.0148,3,0.0588
+buzzword|Europa,buzzword|Verantwortung / Ethik,Evangelisches Studienwerk Villigst,Undirected,0.0148,3,0.0938
+buzzword|KI / Künstl. Intelligenz,buzzword|Verantwortung / Ethik,Evangelisches Studienwerk Villigst,Undirected,0.0148,3,0.12
+buzzword|Digitalisierung,buzzword|KI / Künstl. Intelligenz,Evangelisches Studienwerk Villigst,Undirected,0.0148,3,0.06
+buzzword|Migration / Flucht,buzzword|Religion / Glaube,Evangelisches Studienwerk Villigst,Undirected,0.0148,3,0.06
+buzzword|Bildung / Universität,buzzword|KI / Künstl. Intelligenz,Evangelisches Studienwerk Villigst,Undirected,0.0148,3,0.0462
+buzzword|Digitalisierung,buzzword|Gesundheit / Medizin,Evangelisches Studienwerk Villigst,Undirected,0.0148,3,0.0469
+buzzword|Gesundheit / Medizin,buzzword|KI / Künstl. Intelligenz,Evangelisches Studienwerk Villigst,Undirected,0.0148,3,0.12
+buzzword|Gesundheit / Medizin,buzzword|Verantwortung / Ethik,Evangelisches Studienwerk Villigst,Undirected,0.0148,3,0.0769
+buzzword|Digitalisierung,buzzword|Wirtschaft,Evangelisches Studienwerk Villigst,Undirected,0.0148,3,0.0455
+buzzword|Gesundheit / Medizin,buzzword|Wirtschaft,Evangelisches Studienwerk Villigst,Undirected,0.0148,3,0.0732
+buzzword|Europa,buzzword|Klima,Evangelisches Studienwerk Villigst,Undirected,0.0148,3,0.0833
+buzzword|Europa,buzzword|Krieg / Konflikt,Evangelisches Studienwerk Villigst,Undirected,0.0148,3,0.1
+buzzword|Europa,buzzword|Wirtschaft,Evangelisches Studienwerk Villigst,Undirected,0.0148,3,0.0882
+buzzword|Krieg / Konflikt,buzzword|Wirtschaft,Evangelisches Studienwerk Villigst,Undirected,0.0148,3,0.0769
+buzzword|Bildung / Universität,buzzword|Recht / Justiz,Evangelisches Studienwerk Villigst,Undirected,0.0148,3,0.0476
+buzzword|Arbeit / Arbeitswelt,buzzword|Leistung / Meritokratie,Evangelisches Studienwerk Villigst,Undirected,0.0148,3,0.0231
+buzzword|Europa,buzzword|Religion / Glaube,Evangelisches Studienwerk Villigst,Undirected,0.0148,3,0.0638
+buzzword|Demokratie,buzzword|Religion / Glaube,Evangelisches Studienwerk Villigst,Undirected,0.0148,3,0.0417
+buzzword|Digitalisierung,buzzword|Religion / Glaube,Evangelisches Studienwerk Villigst,Undirected,0.0148,3,0.038
+buzzword|Bildung / Universität,buzzword|Europa,Evangelisches Studienwerk Villigst,Undirected,0.0148,3,0.0417
+buzzword|Bildung / Universität,buzzword|Migration / Flucht,Evangelisches Studienwerk Villigst,Undirected,0.0148,3,0.04
+buzzword|Bildung / Universität,buzzword|Wirtschaft,Evangelisches Studienwerk Villigst,Undirected,0.0148,3,0.037
+buzzword|Europa,buzzword|Kultur / Kunst,Evangelisches Studienwerk Villigst,Undirected,0.0148,3,0.0517
+buzzword|Klima,buzzword|Verantwortung / Ethik,Evangelisches Studienwerk Villigst,Undirected,0.0148,3,0.0698
+buzzword|Demokratie,buzzword|KI / Künstl. Intelligenz,Evangelisches Studienwerk Villigst,Undirected,0.0148,3,0.0698
+buzzword|Demokratie,buzzword|Gender / Feminismus,Evangelisches Studienwerk Villigst,Undirected,0.0148,3,0.0448
+buzzword|China,buzzword|Krieg / Konflikt,Friedrich-Ebert-Stiftung,Undirected,0.012,3,0.0667
+buzzword|Gesundheit / Medizin,buzzword|Krieg / Konflikt,Friedrich-Ebert-Stiftung,Undirected,0.012,3,0.0508
+buzzword|Demokratie,buzzword|Religion / Glaube,Friedrich-Ebert-Stiftung,Undirected,0.012,3,0.033
+buzzword|Gender / Feminismus,buzzword|Religion / Glaube,Friedrich-Ebert-Stiftung,Undirected,0.012,3,0.0769
+buzzword|Kultur / Kunst,buzzword|Religion / Glaube,Friedrich-Ebert-Stiftung,Undirected,0.012,3,0.0411
+buzzword|Kultur / Kunst,buzzword|Recht / Justiz,Friedrich-Ebert-Stiftung,Undirected,0.012,3,0.039
+buzzword|Leistung / Meritokratie,buzzword|Wirtschaft,Friedrich-Ebert-Stiftung,Undirected,0.012,3,0.0833
+buzzword|Energie,buzzword|Nachhaltigkeit / Umwelt,Friedrich-Ebert-Stiftung,Undirected,0.012,3,0.1304
+buzzword|Energie,buzzword|Wirtschaft,Friedrich-Ebert-Stiftung,Undirected,0.012,3,0.0811
+buzzword|Arbeit / Arbeitswelt,buzzword|Energie,Friedrich-Ebert-Stiftung,Undirected,0.012,3,0.0261
+buzzword|Energie,buzzword|Krieg / Konflikt,Friedrich-Ebert-Stiftung,Undirected,0.012,3,0.0588
+buzzword|Migration / Flucht,buzzword|Nachhaltigkeit / Umwelt,Friedrich-Ebert-Stiftung,Undirected,0.012,3,0.0476
+buzzword|Krieg / Konflikt,buzzword|Recht / Justiz,Friedrich-Ebert-Stiftung,Undirected,0.012,3,0.0545
+buzzword|Migration / Flucht,buzzword|Recht / Justiz,Friedrich-Ebert-Stiftung,Undirected,0.012,3,0.0508
+buzzword|Gender / Feminismus,buzzword|Leistung / Meritokratie,Friedrich-Ebert-Stiftung,Undirected,0.012,3,0.0789
+buzzword|Digitalisierung,buzzword|Nachhaltigkeit / Umwelt,Friedrich-Ebert-Stiftung,Undirected,0.012,3,0.0469
+buzzword|Digitalisierung,buzzword|Migration / Flucht,Friedrich-Ebert-Stiftung,Undirected,0.012,3,0.0312
+buzzword|KI / Künstl. Intelligenz,buzzword|Klima,Friedrich-Naumann-Stiftung,Undirected,0.0012,3,0.0144
+buzzword|KI / Künstl. Intelligenz,buzzword|Krieg / Konflikt,Friedrich-Naumann-Stiftung,Undirected,0.0012,3,0.0045
+buzzword|KI / Künstl. Intelligenz,buzzword|Recht / Justiz,Friedrich-Naumann-Stiftung,Undirected,0.0012,3,0.0102
+buzzword|KI / Künstl. Intelligenz,buzzword|Nachhaltigkeit / Umwelt,Friedrich-Naumann-Stiftung,Undirected,0.0012,3,0.0174
+buzzword|Arbeit / Arbeitswelt,buzzword|Gesundheit / Medizin,Hans-Böckler-Stiftung,Undirected,0.3333,3,0.5
+buzzword|Krieg / Konflikt,buzzword|Recht / Justiz,Heinrich-Böll-Stiftung,Undirected,0.0027,3,0.0306
+buzzword|Gender / Feminismus,buzzword|Religion / Glaube,Heinrich-Böll-Stiftung,Undirected,0.0027,3,0.0161
+buzzword|Bildung / Universität,buzzword|Energie,Heinrich-Böll-Stiftung,Undirected,0.0027,3,0.024
+buzzword|Demokratie,buzzword|Digitalisierung,Heinrich-Böll-Stiftung,Undirected,0.0027,3,0.0227
+buzzword|Arbeit / Arbeitswelt,buzzword|Energie,Heinrich-Böll-Stiftung,Undirected,0.0027,3,0.0191
+buzzword|Klima,buzzword|Recht / Justiz,Heinrich-Böll-Stiftung,Undirected,0.0027,3,0.0316
+buzzword|Recht / Justiz,buzzword|Wirtschaft,Heinrich-Böll-Stiftung,Undirected,0.0027,3,0.0333
+buzzword|Demokratie,buzzword|Klima,Heinrich-Böll-Stiftung,Undirected,0.0027,3,0.0169
+buzzword|Digitalisierung,buzzword|Verantwortung / Ethik,Heinrich-Böll-Stiftung,Undirected,0.0027,3,0.0682
+buzzword|Kultur / Kunst,buzzword|Verantwortung / Ethik,Heinrich-Böll-Stiftung,Undirected,0.0027,3,0.0259
+buzzword|Digitalisierung,buzzword|Leistung / Meritokratie,Rosa-Luxemburg-Stiftung,Undirected,0.0037,3,0.0476
+buzzword|Digitalisierung,buzzword|Recht / Justiz,Rosa-Luxemburg-Stiftung,Undirected,0.0037,3,0.0306
+buzzword|Klima,buzzword|Religion / Glaube,Rosa-Luxemburg-Stiftung,Undirected,0.0037,3,0.0291
+buzzword|China,buzzword|Gender / Feminismus,Rosa-Luxemburg-Stiftung,Undirected,0.0037,3,0.0147
+buzzword|Gesundheit / Medizin,buzzword|Verantwortung / Ethik,Rosa-Luxemburg-Stiftung,Undirected,0.0037,3,0.0316
+buzzword|KI / Künstl. Intelligenz,buzzword|Krieg / Konflikt,Rosa-Luxemburg-Stiftung,Undirected,0.0037,3,0.0127
+buzzword|KI / Künstl. Intelligenz,buzzword|Kultur / Kunst,Rosa-Luxemburg-Stiftung,Undirected,0.0037,3,0.012
+buzzword|Kultur / Kunst,buzzword|Leistung / Meritokratie,Rosa-Luxemburg-Stiftung,Undirected,0.0037,3,0.0112
+buzzword|China,buzzword|Europa,Rosa-Luxemburg-Stiftung,Undirected,0.0037,3,0.02
+buzzword|Digitalisierung,buzzword|Migration / Flucht,Rosa-Luxemburg-Stiftung,Undirected,0.0037,3,0.017
+buzzword|KI / Künstl. Intelligenz,buzzword|Wirtschaft,Rosa-Luxemburg-Stiftung,Undirected,0.0037,3,0.017
+buzzword|China,buzzword|Gesundheit / Medizin,Rosa-Luxemburg-Stiftung,Undirected,0.0037,3,0.0395
+buzzword|Demokratie,buzzword|KI / Künstl. Intelligenz,Rosa-Luxemburg-Stiftung,Undirected,0.0037,3,0.0152
+buzzword|Energie,buzzword|Recht / Justiz,Rosa-Luxemburg-Stiftung,Undirected,0.0037,3,0.0303
+buzzword|Leistung / Meritokratie,buzzword|Nachhaltigkeit / Umwelt,Rosa-Luxemburg-Stiftung,Undirected,0.0037,3,0.03
+buzzword|Digitalisierung,buzzword|Religion / Glaube,Rosa-Luxemburg-Stiftung,Undirected,0.0037,3,0.0333
+buzzword|China,buzzword|Gesundheit / Medizin,Studienstiftung des deutschen Volkes,Undirected,0.0016,3,0.0084
+buzzword|Leistung / Meritokratie,buzzword|Religion / Glaube,Studienstiftung des deutschen Volkes,Undirected,0.0016,3,0.0167
+buzzword|Gender / Feminismus,buzzword|Nachhaltigkeit / Umwelt,Avicenna-Studienwerk,Undirected,0.0091,2,0.0541
+buzzword|Kultur / Kunst,buzzword|Nachhaltigkeit / Umwelt,Avicenna-Studienwerk,Undirected,0.0091,2,0.0247
+buzzword|Leistung / Meritokratie,buzzword|Migration / Flucht,Avicenna-Studienwerk,Undirected,0.0091,2,0.0238
+buzzword|Demokratie,buzzword|Verantwortung / Ethik,Avicenna-Studienwerk,Undirected,0.0091,2,0.0625
+buzzword|Klima,buzzword|Kultur / Kunst,Avicenna-Studienwerk,Undirected,0.0091,2,0.026
+buzzword|Nachhaltigkeit / Umwelt,buzzword|Verantwortung / Ethik,Avicenna-Studienwerk,Undirected,0.0091,2,0.0714
+buzzword|Gender / Feminismus,buzzword|Leistung / Meritokratie,Avicenna-Studienwerk,Undirected,0.0091,2,0.0667
+buzzword|Kultur / Kunst,buzzword|Leistung / Meritokratie,Avicenna-Studienwerk,Undirected,0.0091,2,0.027
+buzzword|Digitalisierung,buzzword|Gesundheit / Medizin,Avicenna-Studienwerk,Undirected,0.0091,2,0.05
+buzzword|Gesundheit / Medizin,buzzword|Krieg / Konflikt,Avicenna-Studienwerk,Undirected,0.0091,2,0.0625
+buzzword|Arbeit / Arbeitswelt,buzzword|KI / Künstl. Intelligenz,Avicenna-Studienwerk,Undirected,0.0091,2,0.0222
+buzzword|KI / Künstl. Intelligenz,buzzword|Kultur / Kunst,Avicenna-Studienwerk,Undirected,0.0091,2,0.0286
+buzzword|KI / Künstl. Intelligenz,buzzword|Religion / Glaube,Avicenna-Studienwerk,Undirected,0.0091,2,0.0198
+buzzword|Arbeit / Arbeitswelt,buzzword|Leistung / Meritokratie,Avicenna-Studienwerk,Undirected,0.0091,2,0.0213
+buzzword|Leistung / Meritokratie,buzzword|Religion / Glaube,Avicenna-Studienwerk,Undirected,0.0091,2,0.019
+buzzword|Gesundheit / Medizin,buzzword|Wirtschaft,Avicenna-Studienwerk,Undirected,0.0091,2,0.0645
+buzzword|Demokratie,buzzword|Recht / Justiz,Avicenna-Studienwerk,Undirected,0.0091,2,0.0909
+buzzword|Digitalisierung,buzzword|Europa,Avicenna-Studienwerk,Undirected,0.0091,2,0.0606
+buzzword|Digitalisierung,buzzword|Recht / Justiz,Avicenna-Studienwerk,Undirected,0.0091,2,0.08
+buzzword|Digitalisierung,buzzword|Migration / Flucht,Avicenna-Studienwerk,Undirected,0.0091,2,0.0204
+buzzword|Gender / Feminismus,buzzword|Recht / Justiz,Avicenna-Studienwerk,Undirected,0.0091,2,0.0645
+buzzword|Energie,buzzword|Klima,Avicenna-Studienwerk,Undirected,0.0091,2,0.2
+buzzword|Gender / Feminismus,buzzword|Krieg / Konflikt,Avicenna-Studienwerk,Undirected,0.0091,2,0.0556
+buzzword|Arbeit / Arbeitswelt,buzzword|Bildung / Universität,Cusanuswerk,Undirected,1.0,2,1.0
+buzzword|Arbeit / Arbeitswelt,buzzword|Digitalisierung,Cusanuswerk,Undirected,1.0,2,1.0
+buzzword|Arbeit / Arbeitswelt,buzzword|Europa,Cusanuswerk,Undirected,1.0,2,1.0
+buzzword|Arbeit / Arbeitswelt,buzzword|Kultur / Kunst,Cusanuswerk,Undirected,1.0,2,1.0
+buzzword|Bildung / Universität,buzzword|Digitalisierung,Cusanuswerk,Undirected,1.0,2,1.0
+buzzword|Bildung / Universität,buzzword|Europa,Cusanuswerk,Undirected,1.0,2,1.0
+buzzword|Bildung / Universität,buzzword|Kultur / Kunst,Cusanuswerk,Undirected,1.0,2,1.0
+buzzword|Digitalisierung,buzzword|Europa,Cusanuswerk,Undirected,1.0,2,1.0
+buzzword|Digitalisierung,buzzword|Kultur / Kunst,Cusanuswerk,Undirected,1.0,2,1.0
+buzzword|Europa,buzzword|Kultur / Kunst,Cusanuswerk,Undirected,1.0,2,1.0
+buzzword|Digitalisierung,buzzword|Verantwortung / Ethik,Evangelisches Studienwerk Villigst,Undirected,0.0099,2,0.0308
+buzzword|Europa,buzzword|KI / Künstl. Intelligenz,Evangelisches Studienwerk Villigst,Undirected,0.0099,2,0.1053
+buzzword|Arbeit / Arbeitswelt,buzzword|Energie,Evangelisches Studienwerk Villigst,Undirected,0.0099,2,0.0154
+buzzword|Arbeit / Arbeitswelt,buzzword|KI / Künstl. Intelligenz,Evangelisches Studienwerk Villigst,Undirected,0.0099,2,0.0149
+buzzword|Digitalisierung,buzzword|Nachhaltigkeit / Umwelt,Evangelisches Studienwerk Villigst,Undirected,0.0099,2,0.0351
+buzzword|Energie,buzzword|Klima,Evangelisches Studienwerk Villigst,Undirected,0.0099,2,0.0769
+buzzword|Gesundheit / Medizin,buzzword|Krieg / Konflikt,Evangelisches Studienwerk Villigst,Undirected,0.0099,2,0.0526
+buzzword|Europa,buzzword|Gender / Feminismus,Evangelisches Studienwerk Villigst,Undirected,0.0099,2,0.0465
+buzzword|Arbeit / Arbeitswelt,buzzword|Recht / Justiz,Evangelisches Studienwerk Villigst,Undirected,0.0099,2,0.0152
+buzzword|Europa,buzzword|Gesundheit / Medizin,Evangelisches Studienwerk Villigst,Undirected,0.0099,2,0.0606
+buzzword|Demokratie,buzzword|Klima,Evangelisches Studienwerk Villigst,Undirected,0.0099,2,0.0323
+buzzword|Kultur / Kunst,buzzword|Leistung / Meritokratie,Evangelisches Studienwerk Villigst,Undirected,0.0099,2,0.0408
+buzzword|Leistung / Meritokratie,buzzword|Migration / Flucht,Evangelisches Studienwerk Villigst,Undirected,0.0099,2,0.1053
+buzzword|Gesundheit / Medizin,buzzword|Nachhaltigkeit / Umwelt,Evangelisches Studienwerk Villigst,Undirected,0.0099,2,0.0625
+buzzword|Demokratie,buzzword|Recht / Justiz,Evangelisches Studienwerk Villigst,Undirected,0.0099,2,0.0476
+buzzword|Gender / Feminismus,buzzword|Leistung / Meritokratie,Evangelisches Studienwerk Villigst,Undirected,0.0099,2,0.0606
+buzzword|Nachhaltigkeit / Umwelt,buzzword|Verantwortung / Ethik,Evangelisches Studienwerk Villigst,Undirected,0.0099,2,0.0625
+buzzword|Nachhaltigkeit / Umwelt,buzzword|Religion / Glaube,Evangelisches Studienwerk Villigst,Undirected,0.0099,2,0.0426
+buzzword|Arbeit / Arbeitswelt,buzzword|China,Friedrich-Ebert-Stiftung,Undirected,0.008,2,0.0182
+buzzword|China,buzzword|Demokratie,Friedrich-Ebert-Stiftung,Undirected,0.008,2,0.0233
+buzzword|China,buzzword|Digitalisierung,Friedrich-Ebert-Stiftung,Undirected,0.008,2,0.0392
+buzzword|China,buzzword|Europa,Friedrich-Ebert-Stiftung,Undirected,0.008,2,0.0571
+buzzword|China,buzzword|KI / Künstl. Intelligenz,Friedrich-Ebert-Stiftung,Undirected,0.008,2,0.1429
+buzzword|China,buzzword|Kultur / Kunst,Friedrich-Ebert-Stiftung,Undirected,0.008,2,0.0294
+buzzword|KI / Künstl. Intelligenz,buzzword|Krieg / Konflikt,Friedrich-Ebert-Stiftung,Undirected,0.008,2,0.0357
+buzzword|Verantwortung / Ethik,buzzword|Wirtschaft,Friedrich-Ebert-Stiftung,Undirected,0.008,2,0.04
+buzzword|Krieg / Konflikt,buzzword|Religion / Glaube,Friedrich-Ebert-Stiftung,Undirected,0.008,2,0.0385
+buzzword|Migration / Flucht,buzzword|Religion / Glaube,Friedrich-Ebert-Stiftung,Undirected,0.008,2,0.0357
+buzzword|Klima,buzzword|Verantwortung / Ethik,Friedrich-Ebert-Stiftung,Undirected,0.008,2,0.0465
+buzzword|Bildung / Universität,buzzword|Energie,Friedrich-Ebert-Stiftung,Undirected,0.008,2,0.0185
+buzzword|Krieg / Konflikt,buzzword|Leistung / Meritokratie,Friedrich-Ebert-Stiftung,Undirected,0.008,2,0.0392
+buzzword|Gender / Feminismus,buzzword|KI / Künstl. Intelligenz,Friedrich-Ebert-Stiftung,Undirected,0.008,2,0.0455
+buzzword|Demokratie,buzzword|Leistung / Meritokratie,Friedrich-Ebert-Stiftung,Undirected,0.008,2,0.022
+buzzword|Kultur / Kunst,buzzword|Leistung / Meritokratie,Friedrich-Ebert-Stiftung,Undirected,0.008,2,0.0274
+buzzword|Gesundheit / Medizin,buzzword|Wirtschaft,Friedrich-Ebert-Stiftung,Undirected,0.008,2,0.0435
+buzzword|Digitalisierung,buzzword|Recht / Justiz,Friedrich-Ebert-Stiftung,Undirected,0.008,2,0.0328
+buzzword|Gesundheit / Medizin,buzzword|Recht / Justiz,Friedrich-Ebert-Stiftung,Undirected,0.008,2,0.0714
+buzzword|Energie,buzzword|Europa,Friedrich-Ebert-Stiftung,Undirected,0.008,2,0.0488
+buzzword|Leistung / Meritokratie,buzzword|Recht / Justiz,Friedrich-Naumann-Stiftung,Undirected,0.0008,2,0.0062
+buzzword|Gender / Feminismus,buzzword|KI / Künstl. Intelligenz,Friedrich-Naumann-Stiftung,Undirected,0.0008,2,0.0068
+buzzword|Energie,buzzword|KI / Künstl. Intelligenz,Friedrich-Naumann-Stiftung,Undirected,0.0008,2,0.0083
+buzzword|China,buzzword|Nachhaltigkeit / Umwelt,Friedrich-Naumann-Stiftung,Undirected,0.0008,2,0.0091
+buzzword|Europa,buzzword|Klima,Hans-Böckler-Stiftung,Undirected,0.2222,2,0.5
+buzzword|Arbeit / Arbeitswelt,buzzword|Kultur / Kunst,Hans-Böckler-Stiftung,Undirected,0.2222,2,0.3333
+buzzword|Europa,buzzword|Gender / Feminismus,Hans-Böckler-Stiftung,Undirected,0.2222,2,0.5
+buzzword|Arbeit / Arbeitswelt,buzzword|Bildung / Universität,Hans-Böckler-Stiftung,Undirected,0.2222,2,0.2857
+buzzword|Arbeit / Arbeitswelt,buzzword|Demokratie,Hans-Böckler-Stiftung,Undirected,0.2222,2,0.3333
+buzzword|Arbeit / Arbeitswelt,buzzword|Wirtschaft,Hans-Böckler-Stiftung,Undirected,0.2222,2,0.3333
+buzzword|Bildung / Universität,buzzword|Demokratie,Hans-Böckler-Stiftung,Undirected,0.2222,2,0.6667
+buzzword|Arbeit / Arbeitswelt,buzzword|Europa,Hans-Böckler-Stiftung,Undirected,0.2222,2,0.25
+buzzword|Gesundheit / Medizin,buzzword|Klima,Heinrich-Böll-Stiftung,Undirected,0.0018,2,0.0215
+buzzword|Digitalisierung,buzzword|Gender / Feminismus,Heinrich-Böll-Stiftung,Undirected,0.0018,2,0.0095
+buzzword|Gender / Feminismus,buzzword|Leistung / Meritokratie,Heinrich-Böll-Stiftung,Undirected,0.0018,2,0.011
+buzzword|Kultur / Kunst,buzzword|Religion / Glaube,Heinrich-Böll-Stiftung,Undirected,0.0018,2,0.0174
+buzzword|Gesundheit / Medizin,buzzword|Migration / Flucht,Heinrich-Böll-Stiftung,Undirected,0.0018,2,0.0227
+buzzword|Europa,buzzword|Recht / Justiz,Heinrich-Böll-Stiftung,Undirected,0.0018,2,0.0198
+buzzword|Energie,buzzword|Kultur / Kunst,Heinrich-Böll-Stiftung,Undirected,0.0018,2,0.0142
+buzzword|Digitalisierung,buzzword|Klima,Heinrich-Böll-Stiftung,Undirected,0.0018,2,0.018
+buzzword|Demokratie,buzzword|Energie,Heinrich-Böll-Stiftung,Undirected,0.0018,2,0.0147
+buzzword|Arbeit / Arbeitswelt,buzzword|KI / Künstl. Intelligenz,Heinrich-Böll-Stiftung,Undirected,0.0018,2,0.0156
+buzzword|Digitalisierung,buzzword|KI / Künstl. Intelligenz,Heinrich-Böll-Stiftung,Undirected,0.0018,2,0.0513
+buzzword|Digitalisierung,buzzword|Wirtschaft,Heinrich-Böll-Stiftung,Undirected,0.0018,2,0.0189
+buzzword|Gender / Feminismus,buzzword|Recht / Justiz,Heinrich-Böll-Stiftung,Undirected,0.0018,2,0.0103
+buzzword|Energie,buzzword|Krieg / Konflikt,Heinrich-Böll-Stiftung,Undirected,0.0018,2,0.0171
+buzzword|Demokratie,buzzword|Verantwortung / Ethik,Heinrich-Böll-Stiftung,Undirected,0.0018,2,0.0179
+buzzword|Klima,buzzword|Verantwortung / Ethik,Heinrich-Böll-Stiftung,Undirected,0.0018,2,0.0222
+buzzword|Bildung / Universität,buzzword|Recht / Justiz,Heinrich-Böll-Stiftung,Undirected,0.0018,2,0.0185
+buzzword|KI / Künstl. Intelligenz,buzzword|Recht / Justiz,Rosa-Luxemburg-Stiftung,Undirected,0.0025,2,0.0299
+buzzword|Gesundheit / Medizin,buzzword|Recht / Justiz,Rosa-Luxemburg-Stiftung,Undirected,0.0025,2,0.0167
+buzzword|Digitalisierung,buzzword|Energie,Rosa-Luxemburg-Stiftung,Undirected,0.0025,2,0.0253
+buzzword|KI / Künstl. Intelligenz,buzzword|Nachhaltigkeit / Umwelt,Rosa-Luxemburg-Stiftung,Undirected,0.0025,2,0.0241
+buzzword|China,buzzword|Energie,Rosa-Luxemburg-Stiftung,Undirected,0.0025,2,0.0351
+buzzword|China,buzzword|Klima,Rosa-Luxemburg-Stiftung,Undirected,0.0025,2,0.029
+buzzword|Digitalisierung,buzzword|Europa,Rosa-Luxemburg-Stiftung,Undirected,0.0025,2,0.0116
+buzzword|China,buzzword|Leistung / Meritokratie,Studienstiftung des deutschen Volkes,Undirected,0.0011,2,0.0109
+buzzword|Demokratie,buzzword|Leistung / Meritokratie,Studienstiftung des deutschen Volkes,Undirected,0.0011,2,0.0064
+buzzword|Recht / Justiz,buzzword|Verantwortung / Ethik,Avicenna-Studienwerk,Undirected,0.0046,1,0.0435
+buzzword|Klima,buzzword|Verantwortung / Ethik,Avicenna-Studienwerk,Undirected,0.0046,1,0.04
+buzzword|Klima,buzzword|Migration / Flucht,Avicenna-Studienwerk,Undirected,0.0046,1,0.0114
+buzzword|Demokratie,buzzword|Gesundheit / Medizin,Avicenna-Studienwerk,Undirected,0.0046,1,0.0263
+buzzword|Krieg / Konflikt,buzzword|Verantwortung / Ethik,Avicenna-Studienwerk,Undirected,0.0046,1,0.0357
+buzzword|Energie,buzzword|Verantwortung / Ethik,Avicenna-Studienwerk,Undirected,0.0046,1,0.0526
+buzzword|Europa,buzzword|Gender / Feminismus,Avicenna-Studienwerk,Undirected,0.0046,1,0.025
+buzzword|China,buzzword|Migration / Flucht,Avicenna-Studienwerk,Undirected,0.0046,1,0.0123
+buzzword|Gesundheit / Medizin,buzzword|KI / Künstl. Intelligenz,Avicenna-Studienwerk,Undirected,0.0046,1,0.0435
+buzzword|KI / Künstl. Intelligenz,buzzword|Verantwortung / Ethik,Avicenna-Studienwerk,Undirected,0.0046,1,0.0556
+buzzword|Demokratie,buzzword|Digitalisierung,Avicenna-Studienwerk,Undirected,0.0046,1,0.0278
+buzzword|Digitalisierung,buzzword|Krieg / Konflikt,Avicenna-Studienwerk,Undirected,0.0046,1,0.0323
+buzzword|Europa,buzzword|Recht / Justiz,Avicenna-Studienwerk,Undirected,0.0046,1,0.0476
+buzzword|Krieg / Konflikt,buzzword|Recht / Justiz,Avicenna-Studienwerk,Undirected,0.0046,1,0.0556
+buzzword|China,buzzword|Digitalisierung,Avicenna-Studienwerk,Undirected,0.0046,1,0.0476
+buzzword|China,buzzword|Kultur / Kunst,Avicenna-Studienwerk,Undirected,0.0046,1,0.0141
+buzzword|China,buzzword|Religion / Glaube,Avicenna-Studienwerk,Undirected,0.0046,1,0.0098
+buzzword|Demokratie,buzzword|Gender / Feminismus,Avicenna-Studienwerk,Undirected,0.0046,1,0.0238
+buzzword|Demokratie,buzzword|Wirtschaft,Avicenna-Studienwerk,Undirected,0.0046,1,0.037
+buzzword|Gender / Feminismus,buzzword|Wirtschaft,Avicenna-Studienwerk,Undirected,0.0046,1,0.0278
+buzzword|Migration / Flucht,buzzword|Recht / Justiz,Avicenna-Studienwerk,Undirected,0.0046,1,0.0116
+buzzword|Recht / Justiz,buzzword|Wirtschaft,Avicenna-Studienwerk,Undirected,0.0046,1,0.0588
+buzzword|Gender / Feminismus,buzzword|Verantwortung / Ethik,Avicenna-Studienwerk,Undirected,0.0046,1,0.0238
+buzzword|Arbeit / Arbeitswelt,buzzword|Energie,Avicenna-Studienwerk,Undirected,0.0046,1,0.0109
+buzzword|Energie,buzzword|Wirtschaft,Avicenna-Studienwerk,Undirected,0.0046,1,0.0769
+buzzword|Klima,buzzword|Wirtschaft,Avicenna-Studienwerk,Undirected,0.0046,1,0.0526
+buzzword|Europa,buzzword|Leistung / Meritokratie,Avicenna-Studienwerk,Undirected,0.0046,1,0.05
+buzzword|Klima,buzzword|Krieg / Konflikt,Avicenna-Studienwerk,Undirected,0.0046,1,0.05
+buzzword|Gender / Feminismus,buzzword|Gesundheit / Medizin,Avicenna-Studienwerk,Undirected,0.0046,1,0.0213
+buzzword|Gesundheit / Medizin,buzzword|Leistung / Meritokratie,Avicenna-Studienwerk,Undirected,0.0046,1,0.037
+buzzword|Krieg / Konflikt,buzzword|Leistung / Meritokratie,Avicenna-Studienwerk,Undirected,0.0046,1,0.0588
+buzzword|Europa,buzzword|Klima,Avicenna-Studienwerk,Undirected,0.0046,1,0.0435
+buzzword|Europa,buzzword|Nachhaltigkeit / Umwelt,Avicenna-Studienwerk,Undirected,0.0046,1,0.037
+buzzword|Gesundheit / Medizin,buzzword|Klima,Avicenna-Studienwerk,Undirected,0.0046,1,0.0333
+buzzword|Gesundheit / Medizin,buzzword|Nachhaltigkeit / Umwelt,Avicenna-Studienwerk,Undirected,0.0046,1,0.0294
+buzzword|Demokratie,buzzword|Energie,Avicenna-Studienwerk,Undirected,0.0046,1,0.0526
+buzzword|Demokratie,buzzword|Nachhaltigkeit / Umwelt,Avicenna-Studienwerk,Undirected,0.0046,1,0.0345
+buzzword|Europa,buzzword|Wirtschaft,Avicenna-Studienwerk,Undirected,0.0046,1,0.04
+buzzword|Arbeit / Arbeitswelt,buzzword|Gender / Feminismus,Cusanuswerk,Undirected,0.5,1,0.5
+buzzword|Arbeit / Arbeitswelt,buzzword|Gesundheit / Medizin,Cusanuswerk,Undirected,0.5,1,0.5
+buzzword|Arbeit / Arbeitswelt,buzzword|Migration / Flucht,Cusanuswerk,Undirected,0.5,1,0.5
+buzzword|Arbeit / Arbeitswelt,buzzword|Religion / Glaube,Cusanuswerk,Undirected,0.5,1,0.5
+buzzword|Arbeit / Arbeitswelt,buzzword|Verantwortung / Ethik,Cusanuswerk,Undirected,0.5,1,0.5
+buzzword|Bildung / Universität,buzzword|Gender / Feminismus,Cusanuswerk,Undirected,0.5,1,0.5
+buzzword|Bildung / Universität,buzzword|Gesundheit / Medizin,Cusanuswerk,Undirected,0.5,1,0.5
+buzzword|Bildung / Universität,buzzword|Migration / Flucht,Cusanuswerk,Undirected,0.5,1,0.5
+buzzword|Bildung / Universität,buzzword|Religion / Glaube,Cusanuswerk,Undirected,0.5,1,0.5
+buzzword|Bildung / Universität,buzzword|Verantwortung / Ethik,Cusanuswerk,Undirected,0.5,1,0.5
+buzzword|Digitalisierung,buzzword|Gender / Feminismus,Cusanuswerk,Undirected,0.5,1,0.5
+buzzword|Digitalisierung,buzzword|Gesundheit / Medizin,Cusanuswerk,Undirected,0.5,1,0.5
+buzzword|Digitalisierung,buzzword|Migration / Flucht,Cusanuswerk,Undirected,0.5,1,0.5
+buzzword|Digitalisierung,buzzword|Religion / Glaube,Cusanuswerk,Undirected,0.5,1,0.5
+buzzword|Digitalisierung,buzzword|Verantwortung / Ethik,Cusanuswerk,Undirected,0.5,1,0.5
+buzzword|Europa,buzzword|Gender / Feminismus,Cusanuswerk,Undirected,0.5,1,0.5
+buzzword|Europa,buzzword|Gesundheit / Medizin,Cusanuswerk,Undirected,0.5,1,0.5
+buzzword|Europa,buzzword|Migration / Flucht,Cusanuswerk,Undirected,0.5,1,0.5
+buzzword|Europa,buzzword|Religion / Glaube,Cusanuswerk,Undirected,0.5,1,0.5
+buzzword|Europa,buzzword|Verantwortung / Ethik,Cusanuswerk,Undirected,0.5,1,0.5
+buzzword|Gender / Feminismus,buzzword|Gesundheit / Medizin,Cusanuswerk,Undirected,0.5,1,1.0
+buzzword|Gender / Feminismus,buzzword|Kultur / Kunst,Cusanuswerk,Undirected,0.5,1,0.5
+buzzword|Gender / Feminismus,buzzword|Migration / Flucht,Cusanuswerk,Undirected,0.5,1,1.0
+buzzword|Gender / Feminismus,buzzword|Religion / Glaube,Cusanuswerk,Undirected,0.5,1,1.0
+buzzword|Gender / Feminismus,buzzword|Verantwortung / Ethik,Cusanuswerk,Undirected,0.5,1,1.0
+buzzword|Gesundheit / Medizin,buzzword|Kultur / Kunst,Cusanuswerk,Undirected,0.5,1,0.5
+buzzword|Gesundheit / Medizin,buzzword|Migration / Flucht,Cusanuswerk,Undirected,0.5,1,1.0
+buzzword|Gesundheit / Medizin,buzzword|Religion / Glaube,Cusanuswerk,Undirected,0.5,1,1.0
+buzzword|Gesundheit / Medizin,buzzword|Verantwortung / Ethik,Cusanuswerk,Undirected,0.5,1,1.0
+buzzword|Kultur / Kunst,buzzword|Migration / Flucht,Cusanuswerk,Undirected,0.5,1,0.5
+buzzword|Kultur / Kunst,buzzword|Religion / Glaube,Cusanuswerk,Undirected,0.5,1,0.5
+buzzword|Kultur / Kunst,buzzword|Verantwortung / Ethik,Cusanuswerk,Undirected,0.5,1,0.5
+buzzword|Migration / Flucht,buzzword|Religion / Glaube,Cusanuswerk,Undirected,0.5,1,1.0
+buzzword|Migration / Flucht,buzzword|Verantwortung / Ethik,Cusanuswerk,Undirected,0.5,1,1.0
+buzzword|Religion / Glaube,buzzword|Verantwortung / Ethik,Cusanuswerk,Undirected,0.5,1,1.0
+buzzword|Bildung / Universität,buzzword|Demokratie,Ernst-Ludwig-Ehrlich-Studienwerk (ELES),Undirected,0.125,1,0.1667
+buzzword|Bildung / Universität,buzzword|Kultur / Kunst,Ernst-Ludwig-Ehrlich-Studienwerk (ELES),Undirected,0.125,1,0.125
+buzzword|Demokratie,buzzword|Wirtschaft,Ernst-Ludwig-Ehrlich-Studienwerk (ELES),Undirected,0.125,1,0.1667
+buzzword|Kultur / Kunst,buzzword|Wirtschaft,Ernst-Ludwig-Ehrlich-Studienwerk (ELES),Undirected,0.125,1,0.125
+buzzword|Arbeit / Arbeitswelt,buzzword|China,Evangelisches Studienwerk Villigst,Undirected,0.0049,1,0.0078
+buzzword|China,buzzword|Digitalisierung,Evangelisches Studienwerk Villigst,Undirected,0.0049,1,0.0217
+buzzword|China,buzzword|Energie,Evangelisches Studienwerk Villigst,Undirected,0.0049,1,0.3333
+buzzword|China,buzzword|KI / Künstl. Intelligenz,Evangelisches Studienwerk Villigst,Undirected,0.0049,1,0.1429
+buzzword|China,buzzword|Klima,Evangelisches Studienwerk Villigst,Undirected,0.0049,1,0.04
+buzzword|China,buzzword|Krieg / Konflikt,Evangelisches Studienwerk Villigst,Undirected,0.0049,1,0.0526
+buzzword|China,buzzword|Nachhaltigkeit / Umwelt,Evangelisches Studienwerk Villigst,Undirected,0.0049,1,0.0769
+buzzword|Digitalisierung,buzzword|Energie,Evangelisches Studienwerk Villigst,Undirected,0.0049,1,0.0208
+buzzword|Digitalisierung,buzzword|Krieg / Konflikt,Evangelisches Studienwerk Villigst,Undirected,0.0049,1,0.0156
+buzzword|Energie,buzzword|KI / Künstl. Intelligenz,Evangelisches Studienwerk Villigst,Undirected,0.0049,1,0.1111
+buzzword|Energie,buzzword|Krieg / Konflikt,Evangelisches Studienwerk Villigst,Undirected,0.0049,1,0.0476
+buzzword|Energie,buzzword|Nachhaltigkeit / Umwelt,Evangelisches Studienwerk Villigst,Undirected,0.0049,1,0.0667
+buzzword|KI / Künstl. Intelligenz,buzzword|Klima,Evangelisches Studienwerk Villigst,Undirected,0.0049,1,0.0323
+buzzword|KI / Künstl. Intelligenz,buzzword|Krieg / Konflikt,Evangelisches Studienwerk Villigst,Undirected,0.0049,1,0.04
+buzzword|KI / Künstl. Intelligenz,buzzword|Nachhaltigkeit / Umwelt,Evangelisches Studienwerk Villigst,Undirected,0.0049,1,0.0526
+buzzword|Europa,buzzword|Nachhaltigkeit / Umwelt,Evangelisches Studienwerk Villigst,Undirected,0.0049,1,0.0385
+buzzword|Gender / Feminismus,buzzword|Klima,Evangelisches Studienwerk Villigst,Undirected,0.0049,1,0.0182
+buzzword|Digitalisierung,buzzword|Recht / Justiz,Evangelisches Studienwerk Villigst,Undirected,0.0049,1,0.02
+buzzword|Europa,buzzword|Leistung / Meritokratie,Evangelisches Studienwerk Villigst,Undirected,0.0049,1,0.0588
+buzzword|Gesundheit / Medizin,buzzword|Leistung / Meritokratie,Evangelisches Studienwerk Villigst,Undirected,0.0049,1,0.0417
+buzzword|Leistung / Meritokratie,buzzword|Religion / Glaube,Evangelisches Studienwerk Villigst,Undirected,0.0049,1,0.0256
+buzzword|Migration / Flucht,buzzword|Wirtschaft,Evangelisches Studienwerk Villigst,Undirected,0.0049,1,0.0256
+buzzword|Klima,buzzword|Migration / Flucht,Evangelisches Studienwerk Villigst,Undirected,0.0049,1,0.0244
+buzzword|Demokratie,buzzword|Gesundheit / Medizin,Evangelisches Studienwerk Villigst,Undirected,0.0049,1,0.0169
+buzzword|Digitalisierung,buzzword|Europa,Evangelisches Studienwerk Villigst,Undirected,0.0049,1,0.0169
+buzzword|Gesundheit / Medizin,buzzword|Migration / Flucht,Evangelisches Studienwerk Villigst,Undirected,0.0049,1,0.027
+buzzword|KI / Künstl. Intelligenz,buzzword|Migration / Flucht,Evangelisches Studienwerk Villigst,Undirected,0.0049,1,0.0435
+buzzword|Energie,buzzword|Wirtschaft,Evangelisches Studienwerk Villigst,Undirected,0.0049,1,0.04
+buzzword|Bildung / Universität,buzzword|Energie,Evangelisches Studienwerk Villigst,Undirected,0.0049,1,0.0159
+buzzword|Energie,buzzword|Gesundheit / Medizin,Evangelisches Studienwerk Villigst,Undirected,0.0049,1,0.0435
+buzzword|Energie,buzzword|Kultur / Kunst,Evangelisches Studienwerk Villigst,Undirected,0.0049,1,0.0204
+buzzword|Kultur / Kunst,buzzword|Recht / Justiz,Evangelisches Studienwerk Villigst,Undirected,0.0049,1,0.0196
+buzzword|Bildung / Universität,buzzword|Leistung / Meritokratie,Evangelisches Studienwerk Villigst,Undirected,0.0049,1,0.0156
+buzzword|Digitalisierung,buzzword|Leistung / Meritokratie,Evangelisches Studienwerk Villigst,Undirected,0.0049,1,0.0204
+buzzword|Leistung / Meritokratie,buzzword|Wirtschaft,Evangelisches Studienwerk Villigst,Undirected,0.0049,1,0.0385
+buzzword|Bildung / Universität,buzzword|Klima,Evangelisches Studienwerk Villigst,Undirected,0.0049,1,0.0118
+buzzword|Verantwortung / Ethik,buzzword|Wirtschaft,Evangelisches Studienwerk Villigst,Undirected,0.0049,1,0.0233
+buzzword|Recht / Justiz,buzzword|Verantwortung / Ethik,Evangelisches Studienwerk Villigst,Undirected,0.0049,1,0.04
+buzzword|Klima,buzzword|Religion / Glaube,Evangelisches Studienwerk Villigst,Undirected,0.0049,1,0.0167
+buzzword|China,buzzword|Verantwortung / Ethik,Friedrich-Ebert-Stiftung,Undirected,0.004,1,0.0435
+buzzword|Energie,buzzword|Kultur / Kunst,Friedrich-Ebert-Stiftung,Undirected,0.004,1,0.0133
+buzzword|Energie,buzzword|Migration / Flucht,Friedrich-Ebert-Stiftung,Undirected,0.004,1,0.0175
+buzzword|Bildung / Universität,buzzword|China,Friedrich-Ebert-Stiftung,Undirected,0.004,1,0.0097
+buzzword|Religion / Glaube,buzzword|Wirtschaft,Friedrich-Ebert-Stiftung,Undirected,0.004,1,0.0256
+buzzword|Klima,buzzword|Recht / Justiz,Friedrich-Ebert-Stiftung,Undirected,0.004,1,0.0278
+buzzword|Nachhaltigkeit / Umwelt,buzzword|Recht / Justiz,Friedrich-Ebert-Stiftung,Undirected,0.004,1,0.0345
+buzzword|Gesundheit / Medizin,buzzword|Nachhaltigkeit / Umwelt,Friedrich-Ebert-Stiftung,Undirected,0.004,1,0.0303
+buzzword|Recht / Justiz,buzzword|Religion / Glaube,Friedrich-Ebert-Stiftung,Undirected,0.004,1,0.0476
+buzzword|Gender / Feminismus,buzzword|Recht / Justiz,Friedrich-Ebert-Stiftung,Undirected,0.004,1,0.0222
+buzzword|KI / Künstl. Intelligenz,buzzword|Migration / Flucht,Friedrich-Ebert-Stiftung,Undirected,0.004,1,0.0164
+buzzword|Europa,buzzword|Recht / Justiz,Friedrich-Ebert-Stiftung,Undirected,0.004,1,0.0217
+buzzword|Energie,buzzword|Gesundheit / Medizin,Friedrich-Ebert-Stiftung,Undirected,0.004,1,0.04
+buzzword|China,buzzword|Wirtschaft,Friedrich-Ebert-Stiftung,Undirected,0.004,1,0.0303
+buzzword|KI / Künstl. Intelligenz,buzzword|Wirtschaft,Friedrich-Ebert-Stiftung,Undirected,0.004,1,0.0233
+buzzword|Digitalisierung,buzzword|Leistung / Meritokratie,Friedrich-Ebert-Stiftung,Undirected,0.004,1,0.0175
+buzzword|Europa,buzzword|Leistung / Meritokratie,Friedrich-Ebert-Stiftung,Undirected,0.004,1,0.0244
+buzzword|KI / Künstl. Intelligenz,buzzword|Leistung / Meritokratie,Friedrich-Ebert-Stiftung,Undirected,0.004,1,0.05
+buzzword|Klima,buzzword|Leistung / Meritokratie,Friedrich-Ebert-Stiftung,Undirected,0.004,1,0.0323
+buzzword|Leistung / Meritokratie,buzzword|Migration / Flucht,Friedrich-Ebert-Stiftung,Undirected,0.004,1,0.0179
+buzzword|Gesundheit / Medizin,buzzword|KI / Künstl. Intelligenz,Friedrich-Ebert-Stiftung,Undirected,0.004,1,0.0345
+buzzword|KI / Künstl. Intelligenz,buzzword|Religion / Glaube,Friedrich-Naumann-Stiftung,Undirected,0.0004,1,0.0046
+buzzword|Gesundheit / Medizin,buzzword|Nachhaltigkeit / Umwelt,Hanns-Seidel-Stiftung,Undirected,0.1,1,0.5
+buzzword|Arbeit / Arbeitswelt,buzzword|Digitalisierung,Hanns-Seidel-Stiftung,Undirected,0.1,1,0.5
+buzzword|Arbeit / Arbeitswelt,buzzword|Kultur / Kunst,Hanns-Seidel-Stiftung,Undirected,0.1,1,1.0
+buzzword|Digitalisierung,buzzword|Kultur / Kunst,Hanns-Seidel-Stiftung,Undirected,0.1,1,0.5
+buzzword|Gesundheit / Medizin,buzzword|Klima,Hanns-Seidel-Stiftung,Undirected,0.1,1,0.5
+buzzword|Gesundheit / Medizin,buzzword|Migration / Flucht,Hanns-Seidel-Stiftung,Undirected,0.1,1,0.5
+buzzword|Klima,buzzword|Migration / Flucht,Hanns-Seidel-Stiftung,Undirected,0.1,1,1.0
+buzzword|Energie,buzzword|Europa,Hans-Böckler-Stiftung,Undirected,0.1111,1,0.25
+buzzword|Energie,buzzword|Klima,Hans-Böckler-Stiftung,Undirected,0.1111,1,0.5
+buzzword|Arbeit / Arbeitswelt,buzzword|Digitalisierung,Hans-Böckler-Stiftung,Undirected,0.1111,1,0.1667
+buzzword|Arbeit / Arbeitswelt,buzzword|KI / Künstl. Intelligenz,Hans-Böckler-Stiftung,Undirected,0.1111,1,0.1667
+buzzword|Digitalisierung,buzzword|Gesundheit / Medizin,Hans-Böckler-Stiftung,Undirected,0.1111,1,0.3333
+buzzword|Digitalisierung,buzzword|KI / Künstl. Intelligenz,Hans-Böckler-Stiftung,Undirected,0.1111,1,1.0
+buzzword|Digitalisierung,buzzword|Kultur / Kunst,Hans-Böckler-Stiftung,Undirected,0.1111,1,0.5
+buzzword|Gesundheit / Medizin,buzzword|KI / Künstl. Intelligenz,Hans-Böckler-Stiftung,Undirected,0.1111,1,0.3333
+buzzword|Gesundheit / Medizin,buzzword|Kultur / Kunst,Hans-Böckler-Stiftung,Undirected,0.1111,1,0.25
+buzzword|KI / Künstl. Intelligenz,buzzword|Kultur / Kunst,Hans-Böckler-Stiftung,Undirected,0.1111,1,0.5
+buzzword|Europa,buzzword|Krieg / Konflikt,Hans-Böckler-Stiftung,Undirected,0.1111,1,0.25
+buzzword|Europa,buzzword|Nachhaltigkeit / Umwelt,Hans-Böckler-Stiftung,Undirected,0.1111,1,0.25
+buzzword|Gender / Feminismus,buzzword|Klima,Hans-Böckler-Stiftung,Undirected,0.1111,1,0.3333
+buzzword|Gender / Feminismus,buzzword|Krieg / Konflikt,Hans-Böckler-Stiftung,Undirected,0.1111,1,0.5
+buzzword|Gender / Feminismus,buzzword|Nachhaltigkeit / Umwelt,Hans-Böckler-Stiftung,Undirected,0.1111,1,0.5
+buzzword|Klima,buzzword|Krieg / Konflikt,Hans-Böckler-Stiftung,Undirected,0.1111,1,0.5
+buzzword|Klima,buzzword|Nachhaltigkeit / Umwelt,Hans-Böckler-Stiftung,Undirected,0.1111,1,0.5
+buzzword|Krieg / Konflikt,buzzword|Nachhaltigkeit / Umwelt,Hans-Böckler-Stiftung,Undirected,0.1111,1,1.0
+buzzword|Bildung / Universität,buzzword|Wirtschaft,Hans-Böckler-Stiftung,Undirected,0.1111,1,0.25
+buzzword|Demokratie,buzzword|Wirtschaft,Hans-Böckler-Stiftung,Undirected,0.1111,1,0.3333
+buzzword|Arbeit / Arbeitswelt,buzzword|Gender / Feminismus,Hans-Böckler-Stiftung,Undirected,0.1111,1,0.1429
+buzzword|Bildung / Universität,buzzword|Europa,Hans-Böckler-Stiftung,Undirected,0.1111,1,0.1667
+buzzword|Bildung / Universität,buzzword|Gender / Feminismus,Hans-Böckler-Stiftung,Undirected,0.1111,1,0.25
+buzzword|Bildung / Universität,buzzword|Kultur / Kunst,Hans-Böckler-Stiftung,Undirected,0.1111,1,0.25
+buzzword|Demokratie,buzzword|Europa,Hans-Böckler-Stiftung,Undirected,0.1111,1,0.2
+buzzword|Demokratie,buzzword|Gender / Feminismus,Hans-Böckler-Stiftung,Undirected,0.1111,1,0.3333
+buzzword|Demokratie,buzzword|Kultur / Kunst,Hans-Böckler-Stiftung,Undirected,0.1111,1,0.3333
+buzzword|Europa,buzzword|Kultur / Kunst,Hans-Böckler-Stiftung,Undirected,0.1111,1,0.2
+buzzword|Gender / Feminismus,buzzword|Kultur / Kunst,Hans-Böckler-Stiftung,Undirected,0.1111,1,0.3333
+buzzword|Arbeit / Arbeitswelt,buzzword|Leistung / Meritokratie,Hans-Böckler-Stiftung,Undirected,0.1111,1,0.1667
+buzzword|Arbeit / Arbeitswelt,buzzword|Recht / Justiz,Hans-Böckler-Stiftung,Undirected,0.1111,1,0.1667
+buzzword|Gesundheit / Medizin,buzzword|Leistung / Meritokratie,Hans-Böckler-Stiftung,Undirected,0.1111,1,0.3333
+buzzword|Gesundheit / Medizin,buzzword|Recht / Justiz,Hans-Böckler-Stiftung,Undirected,0.1111,1,0.3333
+buzzword|Leistung / Meritokratie,buzzword|Recht / Justiz,Hans-Böckler-Stiftung,Undirected,0.1111,1,1.0
+buzzword|Europa,buzzword|Wirtschaft,Hans-Böckler-Stiftung,Undirected,0.1111,1,0.2
+buzzword|China,buzzword|Krieg / Konflikt,Heinrich-Böll-Stiftung,Undirected,0.0009,1,0.0118
+buzzword|Arbeit / Arbeitswelt,buzzword|Religion / Glaube,Heinrich-Böll-Stiftung,Undirected,0.0009,1,0.0075
+buzzword|Digitalisierung,buzzword|Energie,Heinrich-Böll-Stiftung,Undirected,0.0009,1,0.0143
+buzzword|Krieg / Konflikt,buzzword|Religion / Glaube,Heinrich-Böll-Stiftung,Undirected,0.0009,1,0.0109
+buzzword|Klima,buzzword|Krieg / Konflikt,Heinrich-Böll-Stiftung,Undirected,0.0009,1,0.0063
+buzzword|Arbeit / Arbeitswelt,buzzword|Leistung / Meritokratie,Heinrich-Böll-Stiftung,Undirected,0.0009,1,0.0079
+buzzword|Leistung / Meritokratie,buzzword|Migration / Flucht,Heinrich-Böll-Stiftung,Undirected,0.0009,1,0.0128
+buzzword|Digitalisierung,buzzword|Nachhaltigkeit / Umwelt,Heinrich-Böll-Stiftung,Undirected,0.0009,1,0.0102
+buzzword|Arbeit / Arbeitswelt,buzzword|Recht / Justiz,Heinrich-Böll-Stiftung,Undirected,0.0009,1,0.0071
+buzzword|Kultur / Kunst,buzzword|Recht / Justiz,Heinrich-Böll-Stiftung,Undirected,0.0009,1,0.0081
+buzzword|Digitalisierung,buzzword|Gesundheit / Medizin,Heinrich-Böll-Stiftung,Undirected,0.0009,1,0.0204
+buzzword|Gesundheit / Medizin,buzzword|Nachhaltigkeit / Umwelt,Heinrich-Böll-Stiftung,Undirected,0.0009,1,0.0125
+buzzword|Gesundheit / Medizin,buzzword|Recht / Justiz,Heinrich-Böll-Stiftung,Undirected,0.0009,1,0.0294
+buzzword|Bildung / Universität,buzzword|KI / Künstl. Intelligenz,Heinrich-Böll-Stiftung,Undirected,0.0009,1,0.0103
+buzzword|Demokratie,buzzword|KI / Künstl. Intelligenz,Heinrich-Böll-Stiftung,Undirected,0.0009,1,0.0093
+buzzword|Europa,buzzword|KI / Künstl. Intelligenz,Heinrich-Böll-Stiftung,Undirected,0.0009,1,0.0111
+buzzword|China,buzzword|Europa,Heinrich-Böll-Stiftung,Undirected,0.0009,1,0.0115
+buzzword|China,buzzword|Klima,Heinrich-Böll-Stiftung,Undirected,0.0009,1,0.0122
+buzzword|China,buzzword|Wirtschaft,Heinrich-Böll-Stiftung,Undirected,0.0009,1,0.013
+buzzword|Digitalisierung,buzzword|Migration / Flucht,Heinrich-Böll-Stiftung,Undirected,0.0009,1,0.0093
+buzzword|Arbeit / Arbeitswelt,buzzword|Verantwortung / Ethik,Heinrich-Böll-Stiftung,Undirected,0.0009,1,0.0074
+buzzword|Nachhaltigkeit / Umwelt,buzzword|Verantwortung / Ethik,Heinrich-Böll-Stiftung,Undirected,0.0009,1,0.013
+buzzword|Energie,buzzword|Leistung / Meritokratie,Heinrich-Böll-Stiftung,Undirected,0.0009,1,0.0244
+buzzword|Kultur / Kunst,buzzword|Leistung / Meritokratie,Heinrich-Böll-Stiftung,Undirected,0.0009,1,0.0091
+buzzword|Leistung / Meritokratie,buzzword|Nachhaltigkeit / Umwelt,Heinrich-Böll-Stiftung,Undirected,0.0009,1,0.0145
+buzzword|Europa,buzzword|Verantwortung / Ethik,Heinrich-Böll-Stiftung,Undirected,0.0009,1,0.0104
+buzzword|Krieg / Konflikt,buzzword|Verantwortung / Ethik,Heinrich-Böll-Stiftung,Undirected,0.0009,1,0.0106
+buzzword|Bildung / Universität,buzzword|Verantwortung / Ethik,Heinrich-Böll-Stiftung,Undirected,0.0009,1,0.0097
+buzzword|Nachhaltigkeit / Umwelt,buzzword|Recht / Justiz,Heinrich-Böll-Stiftung,Undirected,0.0009,1,0.012
+buzzword|Energie,buzzword|Religion / Glaube,Heinrich-Böll-Stiftung,Undirected,0.0009,1,0.0213
+buzzword|Klima,buzzword|Religion / Glaube,Heinrich-Böll-Stiftung,Undirected,0.0009,1,0.0112
+buzzword|China,buzzword|Kultur / Kunst,Heinrich-Böll-Stiftung,Undirected,0.0009,1,0.0092
+buzzword|China,buzzword|Verantwortung / Ethik,Heinrich-Böll-Stiftung,Undirected,0.0009,1,0.0625
+buzzword|Gender / Feminismus,buzzword|Verantwortung / Ethik,Heinrich-Böll-Stiftung,Undirected,0.0009,1,0.0053
+buzzword|Migration / Flucht,buzzword|Verantwortung / Ethik,Heinrich-Böll-Stiftung,Undirected,0.0009,1,0.0116
+buzzword|KI / Künstl. Intelligenz,buzzword|Migration / Flucht,Heinrich-Böll-Stiftung,Undirected,0.0009,1,0.0125
+buzzword|KI / Künstl. Intelligenz,buzzword|Nachhaltigkeit / Umwelt,Heinrich-Böll-Stiftung,Undirected,0.0009,1,0.0141
+buzzword|KI / Künstl. Intelligenz,buzzword|Verantwortung / Ethik,Heinrich-Böll-Stiftung,Undirected,0.0009,1,0.0526
+buzzword|KI / Künstl. Intelligenz,buzzword|Klima,Heinrich-Böll-Stiftung,Undirected,0.0009,1,0.0118
+buzzword|Gesundheit / Medizin,buzzword|Krieg / Konflikt,Heinrich-Böll-Stiftung,Undirected,0.0009,1,0.0103
+buzzword|Digitalisierung,buzzword|Recht / Justiz,Heinrich-Böll-Stiftung,Undirected,0.0009,1,0.0192
+buzzword|China,buzzword|Verantwortung / Ethik,Rosa-Luxemburg-Stiftung,Undirected,0.0012,1,0.0185
+buzzword|China,buzzword|Recht / Justiz,Rosa-Luxemburg-Stiftung,Undirected,0.0012,1,0.0128
+buzzword|Digitalisierung,buzzword|Verantwortung / Ethik,Rosa-Luxemburg-Stiftung,Undirected,0.0012,1,0.0132
+buzzword|KI / Künstl. Intelligenz,buzzword|Verantwortung / Ethik,Rosa-Luxemburg-Stiftung,Undirected,0.0012,1,0.0227
+buzzword|China,buzzword|Religion / Glaube,Rosa-Luxemburg-Stiftung,Undirected,0.0012,1,0.0143
+buzzword|Energie,buzzword|Religion / Glaube,Rosa-Luxemburg-Stiftung,Undirected,0.0012,1,0.0108
+buzzword|Energie,buzzword|Leistung / Meritokratie,Rosa-Luxemburg-Stiftung,Undirected,0.0012,1,0.0152
+buzzword|KI / Künstl. Intelligenz,buzzword|Leistung / Meritokratie,Rosa-Luxemburg-Stiftung,Undirected,0.0012,1,0.0303
+buzzword|Klima,buzzword|Leistung / Meritokratie,Rosa-Luxemburg-Stiftung,Undirected,0.0012,1,0.0128
+buzzword|Leistung / Meritokratie,buzzword|Verantwortung / Ethik,Rosa-Luxemburg-Stiftung,Undirected,0.0012,1,0.0161
+buzzword|KI / Künstl. Intelligenz,buzzword|Migration / Flucht,Rosa-Luxemburg-Stiftung,Undirected,0.0012,1,0.0068
+buzzword|Gesundheit / Medizin,buzzword|KI / Künstl. Intelligenz,Rosa-Luxemburg-Stiftung,Undirected,0.0012,1,0.0147
+buzzword|China,buzzword|Digitalisierung,Rosa-Luxemburg-Stiftung,Undirected,0.0012,1,0.0175
+buzzword|Energie,buzzword|Verantwortung / Ethik,Rosa-Luxemburg-Stiftung,Undirected,0.0012,1,0.013
+buzzword|Energie,buzzword|Recht / Justiz,Studienstiftung des deutschen Volkes,Undirected,0.0005,1,0.0049

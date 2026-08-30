@@ -56,8 +56,16 @@ bertopic>=0.16
 # --- plotting ----------------------------------------------------------------
 plotly>=5.24
 
-# --- Ollama calls in topic_analysis.ipynb §5 (plain HTTP, no client lib) ------
+# --- HTTP / scraping ---------------------------------------------------------
 requests>=2.32
+
+# --- data pipeline (scripts/scrape|process|export) ---------------------------
+beautifulsoup4>=4.12
+matplotlib>=3.8
+PyMuPDF>=1.24
+
+# --- LLM topic labels (run_all_werke.py / run_stusti_smp.py, optional) --------
+openai>=1.30
 
 # --- notebook UI: only needed if the hub image lacks them (most ship both) ----
 ipywidgets>=8.1

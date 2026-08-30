@@ -1,0 +1,64 @@
+﻿Id,Label,type,color,n_events_total,n_werke,n_avicenna_studienwerk,n_cusanuswerk,n_ernst_ludwig_ehrlich_studienwerk_eles,n_evangelisches_studienwerk_villigst,n_friedrich_ebert_stiftung,n_friedrich_naumann_stiftung,n_hanns_seidel_stiftung,n_hans_boeckler_stiftung,n_heinrich_boell_stiftung,n_rosa_luxemburg_stiftung,n_studienstiftung_des_deutschen_volkes
+topic|Künstliche Intelligenz,Künstliche Intelligenz,topic,#54A24B,268,9,2,0,0,7,13,59,1,1,7,8,170
+topic|Digitalisierung,Digitalisierung,topic,#54A24B,193,10,1,1,0,2,4,87,1,1,6,15,75
+topic|Daten & Datenschutz,Daten & Datenschutz,topic,#54A24B,167,8,0,2,0,1,6,50,0,1,3,18,86
+topic|Plattformökonomie,Plattformökonomie,topic,#54A24B,4,2,0,0,0,0,0,0,0,0,0,3,1
+topic|Cyber & Überwachung,Cyber & Überwachung,topic,#54A24B,78,4,0,0,0,0,1,42,0,0,0,11,24
+topic|Medien & Journalismus,Medien & Journalismus,topic,#54A24B,800,8,11,0,0,17,47,347,1,0,49,143,185
+topic|Social Media,Social Media,topic,#54A24B,234,8,22,0,0,4,11,96,1,0,16,34,50
+topic|Klimakrise,Klimakrise,topic,#54A24B,442,8,1,0,0,19,19,115,1,0,66,31,190
+topic|Energiewende,Energiewende,topic,#54A24B,108,7,1,0,0,1,3,39,0,0,15,12,37
+topic|Atomenergie,Atomenergie,topic,#54A24B,23,5,0,0,0,0,1,10,0,0,3,4,5
+topic|Wasserstoff,Wasserstoff,topic,#54A24B,31,4,0,0,0,0,0,15,0,0,3,2,11
+topic|Umwelt & Natur,Umwelt & Natur,topic,#54A24B,386,8,12,0,0,12,12,83,2,0,49,61,155
+topic|Nachhaltigkeit,Nachhaltigkeit,topic,#54A24B,209,8,7,0,0,3,7,61,0,1,17,11,102
+topic|Verkehr & Mobilität,Verkehr & Mobilität,topic,#54A24B,197,7,3,0,0,4,6,90,0,0,24,28,42
+topic|Demokratie & Wahlen,Demokratie & Wahlen,topic,#54A24B,1137,8,12,0,0,35,80,546,0,2,78,167,217
+topic|Rechtsextremismus,Rechtsextremismus,topic,#54A24B,221,7,3,0,0,4,19,79,0,0,21,84,11
+topic|Populismus & Autokratie,Populismus & Autokratie,topic,#54A24B,291,7,1,0,0,9,12,155,0,0,24,50,40
+topic|Links & Kapitalismuskritik,Links & Kapitalismuskritik,topic,#54A24B,279,6,0,0,0,2,5,114,0,0,8,136,14
+topic|Verfassung & Rechtsstaat,Verfassung & Rechtsstaat,topic,#54A24B,315,8,4,0,0,4,14,191,0,1,12,32,57
+topic|Justiz & Strafrecht,Justiz & Strafrecht,topic,#54A24B,317,7,8,0,0,8,9,181,0,0,10,35,66
+topic|Menschenrechte,Menschenrechte,topic,#54A24B,182,7,3,0,0,1,3,106,0,0,11,28,30
+topic|Zivilgesellschaft & Protest,Zivilgesellschaft & Protest,topic,#54A24B,764,9,40,1,6,24,68,325,0,0,70,123,107
+topic|Föderalismus & Kommunen,Föderalismus & Kommunen,topic,#54A24B,384,8,2,0,0,2,43,177,1,0,29,79,51
+topic|Europa & EU,Europa & EU,topic,#54A24B,1139,9,15,2,0,14,34,525,0,4,84,135,326
+topic|China,China,topic,#54A24B,241,7,2,0,0,1,3,106,0,0,4,18,107
+topic|Russland,Russland,topic,#54A24B,324,9,1,0,1,1,5,216,0,1,18,38,43
+topic|USA & Transatlantik,USA & Transatlantik,topic,#54A24B,437,8,8,0,1,8,16,182,0,0,32,69,121
+topic|Globaler Süden,Globaler Süden,topic,#54A24B,80,7,0,1,0,5,4,15,0,0,3,12,40
+topic|NATO & Sicherheitspolitik,NATO & Sicherheitspolitik,topic,#54A24B,251,7,5,0,0,4,7,127,0,0,15,57,36
+topic|Frieden & Abrüstung,Frieden & Abrüstung,topic,#54A24B,96,7,2,0,0,1,8,38,0,0,8,27,12
+topic|Ukraine-Krieg,Ukraine-Krieg,topic,#54A24B,311,7,1,0,0,1,8,205,0,0,24,10,62
+topic|Nahost,Nahost,topic,#54A24B,165,8,4,0,1,4,8,81,0,0,16,16,35
+topic|Militär & Bundeswehr,Militär & Bundeswehr,topic,#54A24B,259,6,0,0,0,2,7,122,0,0,8,60,60
+topic|Migration & Flucht,Migration & Flucht,topic,#54A24B,544,7,76,0,0,9,37,192,0,0,46,87,97
+topic|Gender & Feminismus,Gender & Feminismus,topic,#54A24B,452,9,5,1,0,29,18,87,0,2,94,121,95
+topic|Queer & LGBTQ,Queer & LGBTQ,topic,#54A24B,140,7,3,0,0,6,2,22,0,0,19,30,58
+topic|Rassismus & Antisemitismus,Rassismus & Antisemitismus,topic,#54A24B,405,8,21,0,6,11,8,191,0,0,53,78,37
+topic|Armut & Ungleichheit,Armut & Ungleichheit,topic,#54A24B,206,9,1,1,0,6,13,62,0,4,17,58,44
+topic|Sozialpolitik & Rente,Sozialpolitik & Rente,topic,#54A24B,42,4,0,0,0,0,3,23,0,0,0,10,6
+topic|Gesundheit & Pflege,Gesundheit & Pflege,topic,#54A24B,569,10,16,1,0,14,23,223,2,2,35,49,204
+topic|Psychische Gesundheit,Psychische Gesundheit,topic,#54A24B,75,6,0,1,0,10,2,17,0,0,0,6,39
+topic|Wohnen & Stadt,Wohnen & Stadt,topic,#54A24B,121,8,1,1,0,2,13,41,0,0,19,24,20
+topic|Familie & Kinder,Familie & Kinder,topic,#54A24B,492,8,43,0,1,20,26,201,0,0,43,92,66
+topic|Wirtschaftspolitik,Wirtschaftspolitik,topic,#54A24B,1210,9,11,0,1,20,31,548,0,3,67,143,386
+topic|Finanzen & Kapitalismus,Finanzen & Kapitalismus,topic,#54A24B,185,7,4,0,0,2,6,51,0,0,10,79,33
+topic|Inflation & Preise,Inflation & Preise,topic,#54A24B,107,6,1,0,0,0,5,53,0,0,5,7,36
+topic|Arbeit & Arbeitsmarkt,Arbeit & Arbeitsmarkt,topic,#54A24B,2176,9,62,2,0,95,88,530,0,6,77,308,1008
+topic|Gewerkschaft & Mitbestimmung,Gewerkschaft & Mitbestimmung,topic,#54A24B,134,7,0,0,0,7,17,17,0,5,4,75,9
+topic|Industrie & Mittelstand,Industrie & Mittelstand,topic,#54A24B,674,8,11,0,0,12,19,255,0,3,23,123,228
+topic|Schule & Bildung,Schule & Bildung,topic,#54A24B,545,8,24,1,0,28,63,172,0,0,21,141,95
+topic|Hochschule & Wissenschaft,Hochschule & Wissenschaft,topic,#54A24B,2267,11,84,2,5,116,51,486,1,4,43,254,1221
+topic|Weiterbildung,Weiterbildung,topic,#54A24B,109,8,4,1,0,0,39,27,0,1,12,20,5
+topic|Kultur & Kunst,Kultur & Kunst,topic,#54A24B,950,10,47,1,6,22,47,263,1,0,89,160,314
+topic|Literatur,Literatur,topic,#54A24B,936,8,16,0,2,31,30,373,0,0,43,198,243
+topic|Musik,Musik,topic,#54A24B,294,8,11,2,0,5,9,61,0,0,10,81,115
+topic|Film & Kino,Film & Kino,topic,#54A24B,299,8,2,0,0,10,18,94,0,1,37,89,48
+topic|Geschichte & Erinnerung,Geschichte & Erinnerung,topic,#54A24B,1516,9,35,2,2,54,43,594,0,0,101,282,403
+topic|DDR & Ostdeutschland,DDR & Ostdeutschland,topic,#54A24B,174,5,0,0,0,0,19,77,0,0,13,47,18
+topic|Ethik & Werte,Ethik & Werte,topic,#54A24B,573,8,17,1,0,24,25,227,0,0,16,42,221
+topic|Religion & Glaube,Religion & Glaube,topic,#54A24B,450,8,87,1,0,36,12,162,0,0,9,43,100
+topic|Philosophie,Philosophie,topic,#54A24B,513,8,9,0,0,22,18,157,0,1,26,70,210
+topic|Leistung & Meritokratie,Leistung & Meritokratie,topic,#54A24B,169,8,7,0,0,3,7,48,0,1,4,16,83
+topic|Bildungschancen & Aufstieg,Bildungschancen & Aufstieg,topic,#54A24B,107,7,5,0,0,1,6,38,0,0,3,22,32

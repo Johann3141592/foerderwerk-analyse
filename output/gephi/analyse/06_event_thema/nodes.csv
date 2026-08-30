@@ -1,0 +1,1770 @@
+﻿Id,Label,type,color,n_events,jahr,n_themen
+thema|100 Jahre Studienstiftung,100 Jahre Studienstiftung,thema,#54A24B,156,,
+thema|Architektur,Architektur,thema,#54A24B,5,,
+thema|Berufseinstieg,Berufseinstieg,thema,#54A24B,119,,
+thema|Bewegung,Bewegung,thema,#54A24B,2,,
+thema|Bildung/Schule,Bildung/Schule,thema,#54A24B,46,,
+thema|Biologie,Biologie,thema,#54A24B,3,,
+thema|Chancengerechtigkeit,Chancengerechtigkeit,thema,#54A24B,46,,
+thema|Chemie,Chemie,thema,#54A24B,5,,
+thema|Demokratie,Demokratie,thema,#54A24B,145,,
+thema|Digital,Digital,thema,#54A24B,169,,
+thema|Einsteigen,Einsteigen,thema,#54A24B,11,,
+thema|Engagement,Engagement,thema,#54A24B,51,,
+thema|Ethik,Ethik,thema,#54A24B,49,,
+thema|Europa,Europa,thema,#54A24B,127,,
+thema|Frauen,Frauen,thema,#54A24B,27,,
+thema|Führung,Führung,thema,#54A24B,32,,
+thema|Geschichte,Geschichte,thema,#54A24B,189,,
+thema|Gesellschaft,Gesellschaft,thema,#54A24B,489,,
+thema|Gesundheit,Gesundheit,thema,#54A24B,24,,
+thema|Innovation,Innovation,thema,#54A24B,112,,
+thema|Internationales,Internationales,thema,#54A24B,300,,
+thema|KI,KI,thema,#54A24B,102,,
+thema|Klima,Klima,thema,#54A24B,108,,
+thema|Kommunikation,Kommunikation,thema,#54A24B,155,,
+thema|Kultur,Kultur,thema,#54A24B,243,,
+thema|Kunst,Kunst,thema,#54A24B,131,,
+thema|Literatur,Literatur,thema,#54A24B,87,,
+thema|Mathematik,Mathematik,thema,#54A24B,66,,
+thema|Medien,Medien,thema,#54A24B,87,,
+thema|Medizin,Medizin,thema,#54A24B,136,,
+thema|Mensch,Mensch,thema,#54A24B,216,,
+thema|Migration,Migration,thema,#54A24B,26,,
+thema|Mobilität,Mobilität,thema,#54A24B,13,,
+thema|Musik,Musik,thema,#54A24B,54,,
+thema|Nachhaltigkeit,Nachhaltigkeit,thema,#54A24B,130,,
+thema|Natur,Natur,thema,#54A24B,158,,
+thema|Philosophie,Philosophie,thema,#54A24B,76,,
+thema|Physik,Physik,thema,#54A24B,30,,
+thema|Politik,Politik,thema,#54A24B,417,,
+thema|Psychologie,Psychologie,thema,#54A24B,89,,
+thema|Recht,Recht,thema,#54A24B,121,,
+thema|Religion,Religion,thema,#54A24B,4,,
+thema|Softskills,Softskills,thema,#54A24B,72,,
+thema|Soziales,Soziales,thema,#54A24B,94,,
+thema|Sprache,Sprache,thema,#54A24B,110,,
+thema|Technik,Technik,thema,#54A24B,167,,
+thema|Umwelt,Umwelt,thema,#54A24B,115,,
+thema|Vernetzung,Vernetzung,thema,#54A24B,35,,
+thema|Vielfalt,Vielfalt,thema,#54A24B,105,,
+thema|Wirtschaft,Wirtschaft,thema,#54A24B,204,,
+thema|Wissenschaft,Wissenschaft,thema,#54A24B,381,,
+event|3168,Demokratie | Vernetzung | 100 Jahre Studienstiftung | Vielfalt | Kommunikation,event,#B279A2,,2025,5
+event|3170,Gesellschaft | Politik | Mensch,event,#B279A2,,2025,3
+event|3171,Kunst | Kultur | Literatur,event,#B279A2,,2025,3
+event|3172,Gesellschaft | Philosophie | Sprache,event,#B279A2,,2025,3
+event|3174,Gesellschaft | Geschichte | Kultur,event,#B279A2,,2025,3
+event|3175,Gesellschaft | Politik | Kultur | Sprache,event,#B279A2,,2025,4
+event|3176,Geschichte | Wissenschaft | Kultur,event,#B279A2,,2025,3
+event|3177,Politik | Geschichte | Kultur,event,#B279A2,,2025,3
+event|3178,Politik | Kommunikation | Psychologie | Mensch,event,#B279A2,,2025,4
+event|3179,Mensch | Medizin,event,#B279A2,,2025,2
+event|3180,Mensch | Medizin | Natur,event,#B279A2,,2021,3
+event|3181,Internationales | Medizin,event,#B279A2,,2025,2
+event|3182,Mensch | Medizin | Ethik,event,#B279A2,,2025,3
+event|3183,Digital | Medizin | Technik,event,#B279A2,,2025,3
+event|3184,KI | Recht | Gesundheit,event,#B279A2,,2025,3
+event|3185,Umwelt | Wissenschaft | Klima,event,#B279A2,,2025,3
+event|3187,Technik | Nachhaltigkeit | Klima,event,#B279A2,,2025,3
+event|3188,KI | Technik,event,#B279A2,,2025,2
+event|3189,KI | Psychologie | Sprache,event,#B279A2,,2025,3
+event|3191,Technik | Nachhaltigkeit | Klima,event,#B279A2,,2025,3
+event|3192,Mensch | Medizin,event,#B279A2,,2025,2
+event|3193,Mathematik | Physik,event,#B279A2,,2025,2
+event|3194,KI | Mensch | Physik,event,#B279A2,,2025,3
+event|3195,Innovation | Wissenschaft | Physik,event,#B279A2,,2025,3
+event|3197,Gesellschaft | Internationales | Politik,event,#B279A2,,2025,3
+event|3198,Internationales | Politik | Recht,event,#B279A2,,2025,3
+event|3199,Internationales | Politik,event,#B279A2,,2025,2
+event|3200,Nachhaltigkeit | Klima | Demokratie,event,#B279A2,,2025,3
+event|3201,Gesellschaft | Politik | Recht | Europa,event,#B279A2,,2025,4
+event|3203,Gesellschaft | Kommunikation | Mensch,event,#B279A2,,2025,3
+event|3204,Internationales | Wirtschaft | Politik | Europa,event,#B279A2,,2025,4
+event|3205,Digital | Politik | Technik | Europa,event,#B279A2,,2025,4
+event|3207,Wirtschaft | Klima | Demokratie,event,#B279A2,,2025,3
+event|3208,Umwelt | Politik | Mensch | Recht,event,#B279A2,,2025,4
+event|3209,Gesellschaft | Politik | Recht,event,#B279A2,,2025,3
+event|3210,Gesellschaft | Geschichte | Kultur,event,#B279A2,,2025,3
+event|3211,Mensch | Geschichte | Recht | Europa,event,#B279A2,,2025,4
+event|3212,Wirtschaft | Softskills | Führung,event,#B279A2,,2025,3
+event|3213,Wirtschaft | Politik,event,#B279A2,,2025,2
+event|3214,Politik | Recht,event,#B279A2,,2025,2
+event|3215,Gesellschaft | Politik | Demokratie,event,#B279A2,,2025,3
+event|3216,Demokratie | Internationales | Politik | Gesellschaft,event,#B279A2,,2026,4
+event|3217,Wirtschaft | Psychologie,event,#B279A2,,2025,2
+event|3218,Wirtschaft | Führung,event,#B279A2,,2025,2
+event|3219,Politik | Demokratie | Europa,event,#B279A2,,2025,3
+event|3220,Gesellschaft | Politik | Sprache | Demokratie | Europa,event,#B279A2,,2025,5
+event|3221,Gesellschaft | Mensch | Medizin,event,#B279A2,,2025,3
+event|3222,KI | Technik,event,#B279A2,,2025,2
+event|3223,Psychologie | Mensch | Medizin,event,#B279A2,,2023,3
+event|3224,Wirtschaft | Innovation | Technik,event,#B279A2,,2025,3
+event|3226,KI | Technik | Recht | Europa,event,#B279A2,,2025,4
+event|3227,Europa | Klima | Nachhaltigkeit,event,#B279A2,,2025,3
+event|3228,Psychologie | Technik | Mathematik,event,#B279A2,,2025,3
+event|3229,Gesellschaft | Politik | Geschichte,event,#B279A2,,2025,3
+event|3230,Politik | Geschichte | Demokratie,event,#B279A2,,2025,3
+event|3231,Innovation | Natur | Mensch | Medizin,event,#B279A2,,2025,4
+event|3233,Europa,event,#B279A2,,2025,1
+event|3234,Mensch | Medizin | Wissenschaft,event,#B279A2,,2025,3
+event|3236,Gesellschaft | Kommunikation | Technik,event,#B279A2,,2025,3
+event|3237,Natur | Umwelt | Nachhaltigkeit,event,#B279A2,,2025,3
+event|3239,Gesellschaft | Kommunikation | Wissenschaft,event,#B279A2,,2025,3
+event|3240,Gesundheit | Technik | Gesellschaft,event,#B279A2,,2025,3
+event|3242,Kunst | Literatur,event,#B279A2,,2025,2
+event|3243,Gesellschaft | Geschichte | Wissenschaft,event,#B279A2,,2025,3
+event|3244,KI | Technik | Recht,event,#B279A2,,2025,3
+event|3245,Europa | Demokratie | Politik,event,#B279A2,,2025,3
+event|3246,Wirtschaft | Kultur | Literatur | Sprache,event,#B279A2,,2025,4
+event|3247,Internationales | Politik | Kultur,event,#B279A2,,2025,3
+event|3248,Wirtschaft | Innovation | Natur | Technik | Nachhaltigkeit,event,#B279A2,,2025,5
+event|3249,Kunst | Mathematik,event,#B279A2,,2025,2
+event|3250,Innovation | Umwelt | Technik | Europa,event,#B279A2,,2025,4
+event|3251,Gesellschaft | Softskills,event,#B279A2,,2025,2
+event|3253,Psychologie | Softskills,event,#B279A2,,2025,2
+event|3254,Berufseinstieg | Kommunikation | Sprache | Softskills,event,#B279A2,,2025,4
+event|3255,Gesellschaft | Kultur | Klima,event,#B279A2,,2025,3
+event|3256,Mensch | Medizin | Technik,event,#B279A2,,2025,3
+event|3257,Medien | Wissenschaft | Technik | Literatur,event,#B279A2,,2025,4
+event|3258,Natur | Umwelt | Nachhaltigkeit,event,#B279A2,,2025,3
+event|3259,Internationales | Politik | Demokratie | Europa,event,#B279A2,,2025,4
+event|3260,Geschichte | Wissenschaft | Recht,event,#B279A2,,2025,3
+event|3261,KI | Technik | Recht,event,#B279A2,,2025,3
+event|3262,Umwelt | Mensch | Nachhaltigkeit,event,#B279A2,,2025,3
+event|3263,Gesellschaft | Politik | Klima,event,#B279A2,,2025,3
+event|3264,Gesellschaft | Politik | Geschichte,event,#B279A2,,2025,3
+event|3265,Gesellschaft | Politik | Wissenschaft,event,#B279A2,,2025,3
+event|3266,Kultur | Musik | Europa,event,#B279A2,,2025,3
+event|3268,Kultur | Musik | Europa,event,#B279A2,,2025,3
+event|3270,Kunst | Musik,event,#B279A2,,2025,2
+event|3271,Kultur | Kunst | Literatur,event,#B279A2,,2025,3
+event|3272,Technik | Kultur | Musik,event,#B279A2,,2025,3
+event|3323,Berufseinstieg | Softskills | Wirtschaft | Psychologie,event,#B279A2,,2023,4
+event|3352,Politik | Gesellschaft,event,#B279A2,,2025,2
+event|3353,Gesellschaft | Medizin | Geschichte,event,#B279A2,,2025,3
+event|3354,Geschichte | Frauen | Wirtschaft,event,#B279A2,,2025,3
+event|3357,Klima | Wissenschaft | Umwelt | Natur | Politik,event,#B279A2,,2025,5
+event|3358,Wissenschaft | Physik,event,#B279A2,,2025,2
+event|3359,Kunst | Geschichte | Internationales,event,#B279A2,,2025,3
+event|3360,Gesundheit | Internationales | Wirtschaft | Wissenschaft,event,#B279A2,,2025,4
+event|3373,100 Jahre Studienstiftung,event,#B279A2,,2025,1
+event|3413,Wissenschaft | 100 Jahre Studienstiftung | Musik,event,#B279A2,,2025,3
+event|3443,100 Jahre Studienstiftung,event,#B279A2,,2025,1
+event|3470,Kommunikation | Medien | Wissenschaft | Nachhaltigkeit | Klima,event,#B279A2,,2022,5
+event|3551,100 Jahre Studienstiftung,event,#B279A2,,2025,1
+event|3603,100 Jahre Studienstiftung,event,#B279A2,,2025,1
+event|3608,100 Jahre Studienstiftung,event,#B279A2,,2025,1
+event|3661,100 Jahre Studienstiftung,event,#B279A2,,2025,1
+event|3668,Internationales,event,#B279A2,,2026,1
+event|3669,Internationales,event,#B279A2,,2026,1
+event|3670,Internationales,event,#B279A2,,2026,1
+event|3671,Internationales,event,#B279A2,,2026,1
+event|3672,Internationales,event,#B279A2,,2026,1
+event|3700,100 Jahre Studienstiftung,event,#B279A2,,2025,1
+event|3750,Wissenschaft | Kultur | Klima | Nachhaltigkeit,event,#B279A2,,2024,4
+event|3751,Wissenschaft | Kultur | Literatur | Geschichte,event,#B279A2,,2024,4
+event|3752,Wissenschaft | Kultur | Geschichte,event,#B279A2,,2024,3
+event|3753,Wissenschaft | Kultur | Geschichte | Recht,event,#B279A2,,2024,4
+event|3762,Gesellschaft | Psychologie | Wissenschaft | Recht,event,#B279A2,,2024,4
+event|3763,Gesellschaft | Politik | Wissenschaft | Demokratie,event,#B279A2,,2024,4
+event|3764,Gesellschaft | Kommunikation | Wissenschaft | Recht,event,#B279A2,,2024,4
+event|3765,Gesellschaft | Wirtschaft | Wissenschaft | Demokratie,event,#B279A2,,2024,4
+event|3773,Wissenschaft | Innovation | Natur | Umwelt,event,#B279A2,,2024,4
+event|3774,Wissenschaft | Innovation | Medizin | Gesellschaft | Politik,event,#B279A2,,2024,5
+event|3775,Wissenschaft | Innovation | Natur | Gesellschaft,event,#B279A2,,2024,4
+event|3776,Wissenschaft | Innovation | Umwelt | Technik,event,#B279A2,,2024,4
+event|3784,Wissenschaft | Natur | Mathematik,event,#B279A2,,2024,3
+event|3785,Wissenschaft | Natur,event,#B279A2,,2024,2
+event|3786,Natur | Wissenschaft | Mathematik,event,#B279A2,,2024,3
+event|3787,Natur | Wissenschaft | Nachhaltigkeit | Klima,event,#B279A2,,2024,4
+event|3791,100 Jahre Studienstiftung,event,#B279A2,,2025,1
+event|3799,100 Jahre Studienstiftung,event,#B279A2,,2025,1
+event|3801,Gesellschaft | Internationales,event,#B279A2,,2025,2
+event|3802,Gesellschaft | Internationales | Kultur,event,#B279A2,,2025,3
+event|3807,Politik | Gesellschaft,event,#B279A2,,2025,2
+event|3815,Internationales | Gesellschaft | Politik | Geschichte | Demokratie | Frauen | Religion,event,#B279A2,,2025,7
+event|3816,Geschichte | Internationales | Gesellschaft | Politik | Wirtschaft | Kultur,event,#B279A2,,2025,6
+event|3829,Internationales | Politik | Geschichte,event,#B279A2,,2025,3
+event|3830,Internationales | Politik,event,#B279A2,,2025,2
+event|3831,Internationales | Politik | Geschichte | Kultur,event,#B279A2,,2025,4
+event|3921,100 Jahre Studienstiftung,event,#B279A2,,2025,1
+event|3925,100 Jahre Studienstiftung,event,#B279A2,,2025,1
+event|3926,100 Jahre Studienstiftung,event,#B279A2,,2025,1
+event|3974,100 Jahre Studienstiftung,event,#B279A2,,2025,1
+event|3976,100 Jahre Studienstiftung,event,#B279A2,,2025,1
+event|3978,100 Jahre Studienstiftung,event,#B279A2,,2025,1
+event|3979,100 Jahre Studienstiftung,event,#B279A2,,2025,1
+event|4025,100 Jahre Studienstiftung,event,#B279A2,,2025,1
+event|4050,Digital | Technik,event,#B279A2,,2025,2
+event|4052,Wirtschaft | Innovation | Umwelt,event,#B279A2,,2025,3
+event|4053,Gesellschaft | Soziales | Medizin,event,#B279A2,,2025,3
+event|4055,Digital | Medizin | Technik,event,#B279A2,,2025,3
+event|4056,Medizin | Psychologie | Kunst,event,#B279A2,,2025,3
+event|4057,Kunst | Politik | Kommunikation,event,#B279A2,,2025,3
+event|4058,Technik | Klima | Physik,event,#B279A2,,2025,3
+event|4059,Geschichte | Kultur | Literatur,event,#B279A2,,2025,3
+event|4060,Digital | Medien | Technik,event,#B279A2,,2025,3
+event|4061,Gesellschaft | Geschichte | Medizin,event,#B279A2,,2025,3
+event|4062,Digital | Gesellschaft | Technik,event,#B279A2,,2025,3
+event|4063,Wirtschaft | Politik | Klima | Migration,event,#B279A2,,2025,4
+event|4064,Internationales | Politik | Geschichte | Europa,event,#B279A2,,2025,4
+event|4078,KI | Gesellschaft | Politik | Wirtschaft,event,#B279A2,,2025,4
+event|4108,100 Jahre Studienstiftung,event,#B279A2,,2025,1
+event|4120,Berufseinstieg | Wirtschaft | Technik | Innovation,event,#B279A2,,2024,4
+event|4121,Berufseinstieg | Gesellschaft | Innovation | Soziales,event,#B279A2,,2024,4
+event|4122,Berufseinstieg | Mensch | Medizin | Gesellschaft | Soziales,event,#B279A2,,2024,5
+event|4123,Berufseinstieg | Recht | Wirtschaft | Politik,event,#B279A2,,2024,4
+event|4124,Berufseinstieg | Kommunikation | Medien,event,#B279A2,,2026,3
+event|4125,Wissenschaft | Recht | Gesellschaft | Soziales,event,#B279A2,,2024,4
+event|4126,Kunst | Mathematik,event,#B279A2,,2025,2
+event|4127,Wissenschaft | Kunst | Gesellschaft | Kultur | Philosophie,event,#B279A2,,2024,5
+event|4128,Wissenschaft | Kommunikation | Gesellschaft | Medizin,event,#B279A2,,2024,4
+event|4129,Wissenschaft | Kommunikation | Philosophie | Gesellschaft,event,#B279A2,,2024,4
+event|4130,Wissenschaft | Geschichte | Gesellschaft | Politik,event,#B279A2,,2024,4
+event|4131,Musik,event,#B279A2,,2024,1
+event|4132,Musik,event,#B279A2,,2023,1
+event|4133,Wissenschaft | Kunst | Gesellschaft,event,#B279A2,,2024,3
+event|4134,Mensch | Medizin | Wissenschaft | Recht,event,#B279A2,,2024,4
+event|4138,Mensch | Medizin | Wissenschaft,event,#B279A2,,2024,3
+event|4139,Wissenschaft | Recht,event,#B279A2,,2024,2
+event|4140,Gesellschaft | Politik | Wissenschaft,event,#B279A2,,2024,3
+event|4141,Gesellschaft | KI | Wissenschaft,event,#B279A2,,2024,3
+event|4142,Wissenschaft | Technik | Physik,event,#B279A2,,2024,3
+event|4143,Gesellschaft | Wissenschaft | Philosophie,event,#B279A2,,2024,3
+event|4144,Gesellschaft | Wissenschaft,event,#B279A2,,2024,2
+event|4145,Gesellschaft | Geschichte | Wissenschaft | Kultur,event,#B279A2,,2024,4
+event|4146,Gesellschaft | Politik | Wissenschaft,event,#B279A2,,2024,3
+event|4147,Gesellschaft | Politik | Wissenschaft,event,#B279A2,,2024,3
+event|4151,Wissenschaft | Geschichte | Gesellschaft | Sprache,event,#B279A2,,2024,4
+event|4154,Wissenschaft | Geschichte | Politik | Internationales,event,#B279A2,,2024,4
+event|4157,Wissenschaft | Gesellschaft | Politik | Soziales,event,#B279A2,,2024,4
+event|4158,Gesellschaft | Politik | Wissenschaft,event,#B279A2,,2024,3
+event|4159,Wissenschaft | Musik | Mensch,event,#B279A2,,2024,3
+event|4160,Wirtschaft | Umwelt | Wissenschaft | Klima,event,#B279A2,,2024,4
+event|4161,Gesellschaft | Wissenschaft | Sprache,event,#B279A2,,2024,3
+event|4162,Wissenschaft | Gesellschaft | Philosophie,event,#B279A2,,2024,3
+event|4163,Gesellschaft | Berufseinstieg | Mensch | Technik,event,#B279A2,,2024,4
+event|4164,Berufseinstieg | KI | Technik,event,#B279A2,,2024,3
+event|4165,Berufseinstieg | Philosophie | Politik,event,#B279A2,,2024,3
+event|4166,Gesellschaft | Berufseinstieg | Mensch,event,#B279A2,,2024,3
+event|4167,Gesellschaft | Berufseinstieg | Literatur | Philosophie,event,#B279A2,,2024,4
+event|4168,Berufseinstieg | Mensch | Geschichte,event,#B279A2,,2024,3
+event|4169,Geschichte | Wissenschaft | Gesellschaft,event,#B279A2,,2024,3
+event|4170,Gesellschaft | Politik | Wissenschaft | Sprache,event,#B279A2,,2024,4
+event|4172,Wissenschaft | Physik | Mathematik,event,#B279A2,,2024,3
+event|4173,Wissenschaft | Politik | Internationales | Demokratie,event,#B279A2,,2024,4
+event|4174,Wissenschaft | Philosophie | Sprache,event,#B279A2,,2024,3
+event|4175,Wissenschaft | Klima | Umwelt | Technik,event,#B279A2,,2024,4
+event|4176,Wissenschaft | Medizin | Mensch | Gesellschaft,event,#B279A2,,2024,4
+event|4177,Gesellschaft | Politik | Wissenschaft,event,#B279A2,,2024,3
+event|4178,Gesellschaft | KI | Wissenschaft | Technik,event,#B279A2,,2024,4
+event|4179,Natur | Umwelt | Wissenschaft,event,#B279A2,,2024,3
+event|4180,Gesellschaft | Wissenschaft | Literatur,event,#B279A2,,2024,3
+event|4181,Gesellschaft | Politik | Wissenschaft | Demokratie,event,#B279A2,,2024,4
+event|4183,Gesellschaft | Politik | Mensch | Medizin | Wissenschaft,event,#B279A2,,2024,5
+event|4184,Internationales | Berufseinstieg | Politik,event,#B279A2,,2024,3
+event|4185,Internationales | Berufseinstieg | Politik,event,#B279A2,,2024,3
+event|4186,Berufseinstieg | Innovation | Technik,event,#B279A2,,2024,3
+event|4187,Gesellschaft | Berufseinstieg | Wirtschaft | Politik,event,#B279A2,,2024,4
+event|4188,Recht | Soziales | Wirtschaft,event,#B279A2,,2026,3
+event|4190,Wissenschaft | Politik | Recht | Gesellschaft,event,#B279A2,,2024,4
+event|4191,Wissenschaft | Politik | Recht | Internationales,event,#B279A2,,2024,4
+event|4192,Wissenschaft | Wirtschaft | Geschichte | Frauen,event,#B279A2,,2024,4
+event|4193,Wissenschaft | Politik | Gesellschaft | Mathematik,event,#B279A2,,2024,4
+event|4194,Wissenschaft | Natur | Mensch | Medizin,event,#B279A2,,2024,4
+event|4195,Wissenschaft | Technik | Medizin | Philosophie,event,#B279A2,,2024,4
+event|4196,Mathematik | Wissenschaft,event,#B279A2,,2024,2
+event|4198,Wissenschaft | Klima | Politik,event,#B279A2,,2024,3
+event|4199,Wissenschaft | Klima | Mensch | Soziales,event,#B279A2,,2024,4
+event|4201,Wissenschaft | Philosophie | Literatur,event,#B279A2,,2024,3
+event|4202,Wissenschaft | Umwelt | Natur | Mensch,event,#B279A2,,2024,4
+event|4203,Gesellschaft | Soziales | Wissenschaft | Kultur,event,#B279A2,,2024,4
+event|4204,Politik | Geschichte | Wissenschaft | Demokratie | Kultur,event,#B279A2,,2024,5
+event|4205,Wissenschaft | Geschichte | Politik | Gesellschaft | Kultur,event,#B279A2,,2024,5
+event|4207,Wissenschaft | Kunst | Literatur | Gesellschaft | Kultur,event,#B279A2,,2024,5
+event|4216,Wissenschaft | Politik | Internationales | Gesellschaft,event,#B279A2,,2024,4
+event|4217,Wissenschaft | Internationales | Politik,event,#B279A2,,2024,3
+event|4218,Wissenschaft | Medien | KI,event,#B279A2,,2024,3
+event|4219,Wissenschaft | KI | Physik,event,#B279A2,,2024,3
+event|4220,Wissenschaft | Geschichte | Politik,event,#B279A2,,2024,3
+event|4221,Wissenschaft | Medizin | Mensch | Technik,event,#B279A2,,2024,4
+event|4222,Wissenschaft | Wirtschaft | Chancengerechtigkeit | Gesellschaft,event,#B279A2,,2024,4
+event|4223,Wissenschaft | Klima | Natur | Umwelt,event,#B279A2,,2024,4
+event|4224,Wissenschaft | Geschichte | Politik | Gesellschaft,event,#B279A2,,2024,4
+event|4225,Wissenschaft | Philosophie | Mensch | Soziales,event,#B279A2,,2024,4
+event|4226,Wissenschaft | Gesellschaft | Digital,event,#B279A2,,2024,3
+event|4227,Umwelt | Wissenschaft | Literatur,event,#B279A2,,2024,3
+event|4228,Natur | Umwelt | Wissenschaft,event,#B279A2,,2024,3
+event|4232,Mensch | Medizin | Wissenschaft | Philosophie,event,#B279A2,,2024,4
+event|4314,Gesellschaft | Mensch | Psychologie,event,#B279A2,,2024,3
+event|4315,Gesellschaft | Philosophie | Wissenschaft,event,#B279A2,,2024,3
+event|4316,KI | Digital | Wissenschaft,event,#B279A2,,2024,3
+event|4332,100 Jahre Studienstiftung,event,#B279A2,,2025,1
+event|4346,Kommunikation | Wissenschaft | Kultur | Softskills,event,#B279A2,,2022,4
+event|4363,100 Jahre Studienstiftung,event,#B279A2,,2025,1
+event|4379,100 Jahre Studienstiftung,event,#B279A2,,2025,1
+event|4381,100 Jahre Studienstiftung,event,#B279A2,,2025,1
+event|4390,Umwelt | Klima | Nachhaltigkeit,event,#B279A2,,2024,3
+event|4391,Umwelt | Klima | Nachhaltigkeit,event,#B279A2,,2024,3
+event|4392,Umwelt | Klima | Nachhaltigkeit,event,#B279A2,,2024,3
+event|4393,Umwelt | Klima | Nachhaltigkeit,event,#B279A2,,2024,3
+event|4394,Nachhaltigkeit | Digital | Gesellschaft,event,#B279A2,,2024,3
+event|4395,Klima | Nachhaltigkeit | Umwelt,event,#B279A2,,2024,3
+event|4406,Klima | Ethik | Nachhaltigkeit | Politik | Philosophie,event,#B279A2,,2020,5
+event|4521,100 Jahre Studienstiftung,event,#B279A2,,2025,1
+event|4529,100 Jahre Studienstiftung,event,#B279A2,,2025,1
+event|4639,Internationales | Kommunikation | Kultur | Vernetzung | Softskills,event,#B279A2,,2026,5
+event|4654,Internationales,event,#B279A2,,2026,1
+event|4657,Internationales | Politik | Geschichte | Gesellschaft,event,#B279A2,,2024,4
+event|4658,Politik | Kultur | Geschichte,event,#B279A2,,2024,3
+event|4659,Geschichte | Politik | Gesellschaft,event,#B279A2,,2024,3
+event|4661,Internationales | Politik | Geschichte,event,#B279A2,,2024,3
+event|4726,100 Jahre Studienstiftung,event,#B279A2,,2025,1
+event|4728,Internationales | Politik | Gesellschaft,event,#B279A2,,2024,3
+event|4730,Internationales | Politik | Gesellschaft,event,#B279A2,,2024,3
+event|4733,Gesellschaft | Internationales,event,#B279A2,,2024,2
+event|4802,Gesellschaft | Politik | Kommunikation | Wissenschaft | Demokratie,event,#B279A2,,2024,5
+event|4803,Wissenschaft | Politik | Internationales | Demokratie,event,#B279A2,,2024,4
+event|4804,Gesellschaft | Soziales | Psychologie | Wissenschaft,event,#B279A2,,2024,4
+event|4805,Gesellschaft | KI | Innovation | Wissenschaft | Technik,event,#B279A2,,2024,5
+event|4806,Wissenschaft,event,#B279A2,,2024,1
+event|4807,Wissenschaft,event,#B279A2,,2024,1
+event|4808,Wissenschaft,event,#B279A2,,2024,1
+event|4809,Wissenschaft | KI | Digital,event,#B279A2,,2024,3
+event|4810,Gesellschaft | Politik | Wissenschaft,event,#B279A2,,2024,3
+event|4811,Wissenschaft | KI | Gesellschaft,event,#B279A2,,2024,3
+event|4812,Wissenschaft | Technik | KI | Gesellschaft,event,#B279A2,,2024,4
+event|4813,Wissenschaft | Geschichte | Politik,event,#B279A2,,2024,3
+event|4814,Wissenschaft | Gesellschaft | Politik | Demokratie,event,#B279A2,,2024,4
+event|4816,Wissenschaft | Sprache | KI | Mathematik,event,#B279A2,,2024,4
+event|4817,Wissenschaft | Geschichte | Internationales,event,#B279A2,,2024,3
+event|4886,Umwelt | Klima | Nachhaltigkeit,event,#B279A2,,2024,3
+event|4891,Psychologie | Mensch | Medizin | Medien,event,#B279A2,,2023,4
+event|4892,Kultur | Kunst | Sprache | Wissenschaft,event,#B279A2,,2023,4
+event|4893,Migration | Soziales | Gesellschaft | Politik,event,#B279A2,,2023,4
+event|4894,Gesellschaft | Kunst | Medizin | Kultur | Literatur,event,#B279A2,,2023,5
+event|4895,Internationales | Politik | Europa | Kultur | Literatur,event,#B279A2,,2023,5
+event|4896,Technik | Kultur | Literatur | Sprache,event,#B279A2,,2023,4
+event|4897,Kommunikation | Sprache | Wissenschaft | Medien,event,#B279A2,,2023,4
+event|4898,Psychologie | Mensch | Medizin,event,#B279A2,,2023,3
+event|4899,Geschichte | Medien | Digital | Kommunikation,event,#B279A2,,2023,4
+event|4900,Gesellschaft | Vielfalt | Politik | Kultur | Literatur,event,#B279A2,,2023,5
+event|4901,Literatur | Geschichte | Kunst | Kultur,event,#B279A2,,2023,4
+event|4902,Kommunikation | Mensch | Kultur | Literatur | Sprache,event,#B279A2,,2023,5
+event|4903,Soziales | Kultur | Gesellschaft,event,#B279A2,,2023,3
+event|4904,Literatur | Philosophie | Geschichte | Sprache | Mensch,event,#B279A2,,2023,5
+event|4905,Geschichte | Internationales | Politik | Europa | Medien,event,#B279A2,,2023,5
+event|4906,Internationales | Politik | Geschichte | Kultur,event,#B279A2,,2023,4
+event|4907,Gesellschaft | Innovation | Politik | Mensch | Medizin,event,#B279A2,,2023,5
+event|4908,Psychologie | Medizin | Wissenschaft,event,#B279A2,,2023,3
+event|4909,Internationales | Soziales | Politik | Medizin | Migration,event,#B279A2,,2023,5
+event|4910,Natur | Medizin | Mensch,event,#B279A2,,2023,3
+event|4911,Medizin | Umwelt | Mensch | Natur | Klima,event,#B279A2,,2023,5
+event|4912,Natur | Mathematik | Philosophie | Mensch,event,#B279A2,,2023,4
+event|4913,Natur | Wissenschaft | Mathematik,event,#B279A2,,2023,3
+event|4914,Digital | Natur | Technik,event,#B279A2,,2023,3
+event|4915,Technik | Digital | Natur,event,#B279A2,,2023,3
+event|4916,Natur | Technik,event,#B279A2,,2023,2
+event|4917,Natur | Wissenschaft | Digital,event,#B279A2,,2023,3
+event|4918,Natur | Umwelt | Medizin,event,#B279A2,,2023,3
+event|4919,Mathematik | Digital | Natur | Technik,event,#B279A2,,2023,4
+event|4920,Mensch | Natur | Physik | Umwelt | Wissenschaft,event,#B279A2,,2026,5
+event|4921,Natur | Technik | Mathematik,event,#B279A2,,2023,3
+event|4922,Natur | Mathematik | Wissenschaft,event,#B279A2,,2023,3
+event|4923,Digital | Kommunikation | Medien,event,#B279A2,,2023,3
+event|4924,Digital | KI | Recht | Mathematik | Ethik,event,#B279A2,,2023,5
+event|4925,Gesellschaft | Politik | Mensch | Recht,event,#B279A2,,2023,4
+event|4926,Migration | Gesellschaft | Soziales | Internationales | Politik,event,#B279A2,,2022,5
+event|4927,Internationales | Wirtschaft | Politik,event,#B279A2,,2023,3
+event|4928,Mensch | Recht | Demokratie | Migration,event,#B279A2,,2023,4
+event|4930,Wirtschaft | Demokratie | Gesellschaft | Politik,event,#B279A2,,2023,4
+event|4931,Politik | Internationales | Gesellschaft,event,#B279A2,,2023,3
+event|4932,Wirtschaft | Politik | Psychologie | Nachhaltigkeit | Klima,event,#B279A2,,2023,5
+event|4934,Medizin | Ethik | Kunst | Kultur | Mensch,event,#B279A2,,2023,5
+event|4935,Nachhaltigkeit | Wirtschaft | Klima | Umwelt,event,#B279A2,,2023,4
+event|4936,Europa | Digital,event,#B279A2,,2023,2
+event|4937,Recht | Wirtschaft | Medizin,event,#B279A2,,2023,3
+event|4938,Soziales | Mensch | Politik | Gesellschaft,event,#B279A2,,2023,4
+event|4939,Philosophie | Ethik | Politik | Medien,event,#B279A2,,2023,4
+event|4940,Wirtschaft | Innovation | Nachhaltigkeit | Umwelt,event,#B279A2,,2023,4
+event|4943,Gesellschaft | Politik | Kommunikation | Medien,event,#B279A2,,2023,4
+event|4944,Recht | Wirtschaft | Nachhaltigkeit | Gesellschaft,event,#B279A2,,2023,4
+event|4945,Digital | KI | Innovation | Europa | Sprache,event,#B279A2,,2023,5
+event|4947,Ethik | KI | Medizin,event,#B279A2,,2023,3
+event|4948,Geschichte | Europa | Politik | Gesellschaft,event,#B279A2,,2023,4
+event|4949,Digital | KI | Politik | Europa | Demokratie,event,#B279A2,,2023,5
+event|4950,Wirtschaft | Kommunikation | Softskills | Führung,event,#B279A2,,2023,4
+event|4951,Digital | Wirtschaft | Politik | Technik | Recht,event,#B279A2,,2023,5
+event|4952,Kunst | Medien | Kommunikation | Psychologie | Mensch,event,#B279A2,,2023,5
+event|4953,Europa | Geschichte | Kultur,event,#B279A2,,2023,3
+event|4954,KI | Philosophie | Ethik,event,#B279A2,,2023,3
+event|4955,Kultur | Geschichte | Mensch | Internationales | Literatur,event,#B279A2,,2023,5
+event|4956,Medien | Digital | Gesellschaft | Kommunikation,event,#B279A2,,2023,4
+event|4957,Gesellschaft | Internationales | Soziales | Mensch,event,#B279A2,,2023,4
+event|4960,KI | Technik | Natur,event,#B279A2,,2023,3
+event|4961,Europa | Digital | Wirtschaft | Innovation | Mensch,event,#B279A2,,2023,5
+event|4962,Mobilität | Technik | Innovation | Wirtschaft,event,#B279A2,,2023,4
+event|4963,Internationales | Politik | Recht | Demokratie,event,#B279A2,,2023,4
+event|4964,Mensch | Umwelt | Gesellschaft | Kultur,event,#B279A2,,2023,4
+event|4965,Medizin | Psychologie | Recht | Gesellschaft | Politik,event,#B279A2,,2023,5
+event|4966,Politik | Medien | Kommunikation | Kultur | Gesellschaft,event,#B279A2,,2023,5
+event|4967,Gesellschaft | Kultur | Philosophie | Literatur | Mensch,event,#B279A2,,2023,5
+event|4968,Medizin | Mensch | Wissenschaft | Psychologie,event,#B279A2,,2022,4
+event|4969,Europa | Kultur | Politik,event,#B279A2,,2023,3
+event|4970,Technik | Mathematik,event,#B279A2,,2023,2
+event|4971,Philosophie | Literatur | Mathematik | Wissenschaft | Kunst,event,#B279A2,,2023,5
+event|4972,Medien | Wissenschaft | Literatur | Softskills,event,#B279A2,,2023,4
+event|4973,Berufseinstieg | Mensch | Psychologie | Softskills,event,#B279A2,,2023,4
+event|4974,Gesellschaft | Geschichte | Europa,event,#B279A2,,2023,3
+event|4975,Mensch | Soziales | Politik | Mathematik | Natur,event,#B279A2,,2023,5
+event|4976,Gesellschaft | Kultur | Politik | Soziales | Geschichte,event,#B279A2,,2023,5
+event|4978,Demokratie | Politik | Medien | Philosophie,event,#B279A2,,2023,4
+event|4979,Geschichte | Kultur | Gesellschaft | Kommunikation,event,#B279A2,,2023,4
+event|4980,Natur | Mathematik | Technik | Gesellschaft | Psychologie,event,#B279A2,,2023,5
+event|4981,Digital | KI | Innovation | Politik | Europa,event,#B279A2,,2023,5
+event|4982,Wirtschaft | Innovation,event,#B279A2,,2023,2
+event|4983,Natur | Mensch | Wissenschaft,event,#B279A2,,2023,3
+event|4984,Kunst | Kultur | Medien | Mensch,event,#B279A2,,2023,4
+event|4985,Kultur | Musik | Europa,event,#B279A2,,2025,3
+event|4986,Kunst | Musik | Philosophie,event,#B279A2,,2023,3
+event|4987,Musik,event,#B279A2,,2026,1
+event|4988,Kunst | KI | Technik | Gesellschaft,event,#B279A2,,2023,4
+event|4989,Geschichte | Musik | Kunst | Literatur,event,#B279A2,,2023,4
+event|4990,Kunst | Kultur,event,#B279A2,,2023,2
+event|5067,Wirtschaft | Medizin | Wissenschaft,event,#B279A2,,2023,3
+event|5068,Geschichte | Umwelt | Wirtschaft | Wissenschaft,event,#B279A2,,2023,4
+event|5069,Gesellschaft | Soziales | Politik | Wissenschaft | Engagement,event,#B279A2,,2023,5
+event|5071,Digital | Politik | Wissenschaft,event,#B279A2,,2023,3
+event|5072,Vielfalt | Wissenschaft | Recht | Chancengerechtigkeit,event,#B279A2,,2023,4
+event|5073,Wirtschaft | Politik | Geschichte | Wissenschaft,event,#B279A2,,2023,4
+event|5074,Demokratie | Gesellschaft | Politik | Recht | Wissenschaft,event,#B279A2,,2023,5
+event|5075,Literatur | Sprache | Soziales | Gesellschaft | Wissenschaft,event,#B279A2,,2023,5
+event|5076,Chancengerechtigkeit | Demokratie | Politik | Gesellschaft | Wirtschaft,event,#B279A2,,2023,5
+event|5078,Recht | Politik | Gesellschaft | Wirtschaft | Wissenschaft,event,#B279A2,,2023,5
+event|5115,100 Jahre Studienstiftung,event,#B279A2,,2025,1
+event|5157,Wissenschaft | 100 Jahre Studienstiftung | Musik,event,#B279A2,,2025,3
+event|5159,Medizin | Nachhaltigkeit | Umwelt | Mensch,event,#B279A2,,2023,4
+event|5162,Klima | Natur | Nachhaltigkeit,event,#B279A2,,2023,3
+event|5166,Demokratie | Politik | Europa,event,#B279A2,,2023,3
+event|5168,Demokratie | Politik | Europa | Digital | KI,event,#B279A2,,2023,5
+event|5169,Demokratie | Politik,event,#B279A2,,2023,2
+event|5170,Demokratie | Politik,event,#B279A2,,2023,2
+event|5173,Europa | Klima | Nachhaltigkeit | Politik,event,#B279A2,,2023,4
+event|5175,Klima | Nachhaltigkeit | Politik,event,#B279A2,,2023,3
+event|5191,Klima | Nachhaltigkeit | Natur | Umwelt | Wirtschaft,event,#B279A2,,2023,5
+event|5228,KI | Gesellschaft | Politik | Wirtschaft,event,#B279A2,,2025,4
+event|5378,Internationales | Politik | Vernetzung | Softskills,event,#B279A2,,2024,4
+event|5444,Migration | Medien | Gesellschaft | Kultur,event,#B279A2,,2022,4
+event|5445,Geschichte | Gesellschaft | Literatur | Medien,event,#B279A2,,2022,4
+event|5446,Geschichte | Gesellschaft | Politik | Recht,event,#B279A2,,2022,4
+event|5454,Gesellschaft | Wirtschaft | Politik | Recht | Nachhaltigkeit,event,#B279A2,,2022,5
+event|5455,Gesellschaft | Wirtschaft | Innovation | Nachhaltigkeit | Klima,event,#B279A2,,2022,5
+event|5456,Gesellschaft | Soziales | Politik | Geschichte | Demokratie,event,#B279A2,,2022,5
+event|5457,Gesellschaft | Soziales | Wissenschaft | Europa | Demokratie,event,#B279A2,,2022,5
+event|5473,Klima | Nachhaltigkeit | Natur | Umwelt | Gesellschaft,event,#B279A2,,2022,5
+event|5474,Digital | KI | Innovation | Technik,event,#B279A2,,2022,4
+event|5475,Wissenschaft | Mathematik,event,#B279A2,,2022,2
+event|5483,Frauen | Gesellschaft | Kultur,event,#B279A2,,2023,3
+event|5484,Internationales | Umwelt | Soziales | Gesellschaft,event,#B279A2,,2023,4
+event|5489,100 Jahre Studienstiftung,event,#B279A2,,2025,1
+event|5497,Internationales | Wirtschaft | Politik,event,#B279A2,,2023,3
+event|5503,Internationales | Digital | Wirtschaft,event,#B279A2,,2023,3
+event|5504,Internationales | Wirtschaft | Gesellschaft | Soziales,event,#B279A2,,2023,4
+event|5505,Internationales | Umwelt | Gesellschaft | Soziales,event,#B279A2,,2023,4
+event|5513,Wirtschaft | Demokratie | Politik,event,#B279A2,,2023,3
+event|5514,Digital | Politik,event,#B279A2,,2023,2
+event|5545,Natur | Umwelt | Mensch | Technik | Nachhaltigkeit,event,#B279A2,,2023,5
+event|5546,Nachhaltigkeit | Klima | Natur | Umwelt | Technik,event,#B279A2,,2023,5
+event|5547,Wirtschaft | Innovation | Nachhaltigkeit,event,#B279A2,,2023,3
+event|5548,Nachhaltigkeit | Umwelt | Klima | Technik | Natur,event,#B279A2,,2023,5
+event|5549,Psychologie | Mensch | Nachhaltigkeit | Softskills,event,#B279A2,,2023,4
+event|5550,Digital | KI | Psychologie | Mathematik | Natur,event,#B279A2,,2023,5
+event|5551,Kommunikation | Psychologie | Mensch | Softskills,event,#B279A2,,2023,4
+event|5553,Recht | Kommunikation | Wirtschaft | Digital,event,#B279A2,,2023,4
+event|5554,Literatur | Mensch | Medien | Philosophie | Ethik,event,#B279A2,,2023,5
+event|5555,Technik | Digital,event,#B279A2,,2023,2
+event|5556,Geschichte | Technik | Vielfalt | Kunst,event,#B279A2,,2023,4
+event|5557,Recht | Digital,event,#B279A2,,2023,2
+event|5559,Internationales | Umwelt | Kunst | Medien,event,#B279A2,,2023,4
+event|5560,KI | Digital | Technik | Mensch,event,#B279A2,,2023,4
+event|5583,Klima | Berufseinstieg | Nachhaltigkeit | Politik | Umwelt,event,#B279A2,,2024,5
+event|5614,100 Jahre Studienstiftung,event,#B279A2,,2025,1
+event|5626,Wirtschaft | Innovation | Nachhaltigkeit | Politik,event,#B279A2,,2023,4
+event|5634,Kultur,event,#B279A2,,2022,1
+event|5637,Geschichte | Wissenschaft | Kultur | Literatur | Philosophie,event,#B279A2,,2022,5
+event|5638,Gesellschaft | Internationales | Politik | Medien | Kultur,event,#B279A2,,2022,5
+event|5639,Mensch | Gesellschaft | Geschichte | Kultur | Vielfalt,event,#B279A2,,2022,5
+event|5640,Geschichte | Kultur,event,#B279A2,,2022,2
+event|5641,Geschichte | Gesellschaft,event,#B279A2,,2022,2
+event|5642,Kultur | Gesellschaft | Geschichte,event,#B279A2,,2022,3
+event|5643,Medien | Literatur | Mensch | Vielfalt | Kommunikation,event,#B279A2,,2022,5
+event|5644,Kunst | Medien | Kultur | Literatur,event,#B279A2,,2022,4
+event|5645,Geschichte | Europa | Politik | Demokratie | Gesellschaft,event,#B279A2,,2022,5
+event|5646,Psychologie | Mensch | Kultur | Natur,event,#B279A2,,2022,4
+event|5647,Medizin | Politik | Wirtschaft,event,#B279A2,,2022,3
+event|5648,Medizin | Nachhaltigkeit | Internationales | Politik,event,#B279A2,,2022,4
+event|5649,Natur | Umwelt | Technik,event,#B279A2,,2022,3
+event|5650,Mathematik | Digital | Kunst,event,#B279A2,,2022,3
+event|5651,Mathematik | Digital,event,#B279A2,,2022,2
+event|5652,Digital | KI | Innovation | Technik | Mathematik,event,#B279A2,,2022,5
+event|5653,Psychologie | Mensch | Medizin | Natur | Wissenschaft,event,#B279A2,,2022,5
+event|5654,Mathematik | Natur | Wissenschaft,event,#B279A2,,2022,3
+event|5655,Natur | Mathematik | Philosophie,event,#B279A2,,2022,3
+event|5657,Klima | Nachhaltigkeit | Wirtschaft | Natur,event,#B279A2,,2022,4
+event|5658,Technik | Digital | KI | Medizin | Mensch,event,#B279A2,,2022,5
+event|5659,Digital | KI | Natur | Technik | Mathematik,event,#B279A2,,2022,5
+event|5660,Mathematik | Digital | KI,event,#B279A2,,2022,3
+event|5661,Natur | Technik | Medizin,event,#B279A2,,2022,3
+event|5662,Natur | Psychologie | Mensch | Medizin,event,#B279A2,,2022,4
+event|5663,Kultur | Musik,event,#B279A2,,2022,2
+event|5666,Musik | Kultur,event,#B279A2,,2022,2
+event|5667,Kunst | Kultur | Medien | Digital | Kommunikation,event,#B279A2,,2022,5
+event|5669,Kunst | Kultur | Medien | Kommunikation,event,#B279A2,,2022,4
+event|5670,Gesellschaft | Internationales | Politik | Geschichte | Demokratie,event,#B279A2,,2022,5
+event|5671,KI | Digital | Internationales | Politik,event,#B279A2,,2022,4
+event|5672,Politik | Recht | Internationales | Europa,event,#B279A2,,2022,4
+event|5673,Digital | Wirtschaft | Gesellschaft,event,#B279A2,,2022,3
+event|5674,Recht | Psychologie | Mensch | Medizin,event,#B279A2,,2022,4
+event|5675,Kommunikation | Medien | Recht | Demokratie,event,#B279A2,,2022,4
+event|5676,Europa | Politik | Wirtschaft | Recht | Internationales,event,#B279A2,,2022,5
+event|5677,Recht | Digital | Politik | Mensch,event,#B279A2,,2022,4
+event|5678,Wirtschaft | Recht | Soziales | Gesellschaft | Politik,event,#B279A2,,2022,5
+event|5679,Recht | Internationales | Wirtschaft,event,#B279A2,,2022,3
+event|5680,Gesellschaft | Wirtschaft | Politik | Geschichte | Kultur,event,#B279A2,,2022,5
+event|5681,Digital | Wirtschaft | Psychologie | Recht,event,#B279A2,,2022,4
+event|5682,Klima | Wirtschaft | Politik | Nachhaltigkeit | Demokratie,event,#B279A2,,2022,5
+event|5683,Gesellschaft | Vielfalt | Politik | Mensch | Recht,event,#B279A2,,2022,5
+event|5684,Politik | Demokratie | Internationales | Innovation,event,#B279A2,,2022,4
+event|5685,Gesellschaft | Politik | Kommunikation | Medien | Demokratie,event,#B279A2,,2022,5
+event|5686,Wirtschaft | Natur | Technik | Recht,event,#B279A2,,2022,4
+event|5687,Recht | Mensch | Politik | Geschichte | Philosophie,event,#B279A2,,2022,5
+event|5688,Wirtschaft | Psychologie | Mensch | Kommunikation,event,#B279A2,,2022,4
+event|5689,Politik | Nachhaltigkeit | Klima | Demokratie,event,#B279A2,,2022,4
+event|5690,Recht | Politik | Gesellschaft | Internationales | Nachhaltigkeit,event,#B279A2,,2022,5
+event|5691,Wirtschaft | Nachhaltigkeit | Gesellschaft | Soziales | Innovation,event,#B279A2,,2022,5
+event|5692,Bildung/Schule | Chancengerechtigkeit | Innovation | Digital | Psychologie,event,#B279A2,,2022,5
+event|5694,Literatur | Kunst | Politik,event,#B279A2,,2022,3
+event|5695,Europa | Geschichte | Kultur | Gesellschaft | Mensch,event,#B279A2,,2022,5
+event|5696,Natur | Politik | Recht | Nachhaltigkeit | Klima,event,#B279A2,,2022,5
+event|5697,Internationales | Politik | Demokratie | Ethik,event,#B279A2,,2022,4
+event|5698,Medizin | Natur | Mensch | Umwelt,event,#B279A2,,2022,4
+event|5699,Gesellschaft | Umwelt | Mensch | Klima,event,#B279A2,,2022,4
+event|5700,Natur | Umwelt,event,#B279A2,,2022,2
+event|5701,Literatur | Kunst | Kultur | Medien | Wirtschaft,event,#B279A2,,2022,5
+event|5702,Gesellschaft | Politik | Kommunikation | Medien,event,#B279A2,,2022,4
+event|5703,Gesellschaft | Medien | Internationales | Kultur | Geschichte,event,#B279A2,,2022,5
+event|5704,Technik | Klima | Nachhaltigkeit | Natur | Politik,event,#B279A2,,2022,5
+event|5705,Sprache | Literatur | Kultur | Umwelt | Kommunikation,event,#B279A2,,2022,5
+event|5707,Mensch | Medizin | Technik | Ethik,event,#B279A2,,2022,4
+event|5708,Wirtschaft | Innovation | Technik | Nachhaltigkeit,event,#B279A2,,2022,4
+event|5709,Internationales | Kunst | Wissenschaft | Kultur | Ethik,event,#B279A2,,2022,5
+event|5710,Natur | Umwelt | Psychologie | Mensch | Medizin,event,#B279A2,,2022,5
+event|5711,Kommunikation | Geschichte | Medien | Recht,event,#B279A2,,2022,4
+event|5712,Kommunikation | Recht | Geschichte | Ethik,event,#B279A2,,2022,4
+event|5714,Natur | Psychologie | Mensch | Medizin | Philosophie,event,#B279A2,,2022,5
+event|5715,Psychologie | Umwelt | Medizin | Mensch | Kultur,event,#B279A2,,2022,5
+event|5716,Mensch | Wirtschaft | Gesellschaft | Politik,event,#B279A2,,2022,4
+event|5717,Natur | Wissenschaft | Kultur | Philosophie,event,#B279A2,,2022,4
+event|5760,Wissenschaft | Berufseinstieg,event,#B279A2,,2024,2
+event|5795,Literatur | Geschichte | Gesellschaft | Vielfalt | Sprache,event,#B279A2,,2022,5
+event|5796,Internationales | Europa | Kultur | Kunst | Vielfalt,event,#B279A2,,2022,5
+event|5797,Wissenschaft | Chancengerechtigkeit | Soziales | Politik | Wirtschaft,event,#B279A2,,2022,5
+event|5798,Sprache | Frauen | Literatur | Mensch | Gesellschaft,event,#B279A2,,2022,5
+event|5799,Wissenschaft | Medizin | Natur,event,#B279A2,,2022,3
+event|5800,Frauen | Migration | Internationales | Politik | Kultur,event,#B279A2,,2022,5
+event|5801,Recht | Demokratie | Mensch | Ethik,event,#B279A2,,2022,4
+event|5802,Nachhaltigkeit | Mensch | Gesellschaft | Umwelt,event,#B279A2,,2022,4
+event|5803,Politik | Demokratie | Gesellschaft | Umwelt | Soziales,event,#B279A2,,2022,5
+event|5804,Wissenschaft,event,#B279A2,,2022,1
+event|5805,Wissenschaft | Kommunikation | Medien | Gesellschaft,event,#B279A2,,2022,4
+event|5806,Natur | Technik | Nachhaltigkeit | Umwelt,event,#B279A2,,2022,4
+event|5807,Wissenschaft | Literatur | Politik | Sprache | Internationales,event,#B279A2,,2022,5
+event|5809,Wissenschaft | Geschichte | Sprache | Literatur | Kultur,event,#B279A2,,2022,5
+event|5811,Engagement | Soziales,event,#B279A2,,2020,2
+event|5853,100 Jahre Studienstiftung,event,#B279A2,,2025,1
+event|5860,100 Jahre Studienstiftung,event,#B279A2,,2025,1
+event|5867,100 Jahre Studienstiftung,event,#B279A2,,2025,1
+event|5873,Wissenschaft | 100 Jahre Studienstiftung | Musik,event,#B279A2,,2025,3
+event|5894,100 Jahre Studienstiftung,event,#B279A2,,2025,1
+event|5899,100 Jahre Studienstiftung,event,#B279A2,,2025,1
+event|5931,Demokratie | Gesellschaft | Medien | Politik | Chancengerechtigkeit,event,#B279A2,,2022,5
+event|5990,100 Jahre Studienstiftung,event,#B279A2,,2025,1
+event|6010,100 Jahre Studienstiftung,event,#B279A2,,2025,1
+event|6176,Internationales | Politik | Geschichte | Kultur,event,#B279A2,,2022,4
+event|6177,Internationales | Politik | Digital | Innovation | Kommunikation,event,#B279A2,,2022,5
+event|6178,Internationales | Politik | Demokratie,event,#B279A2,,2022,3
+event|6199,Internationales | Gesellschaft | Soziales | Politik | Engagement,event,#B279A2,,2022,5
+event|6206,100 Jahre Studienstiftung,event,#B279A2,,2025,1
+event|6209,Internationales | Politik | Wissenschaft,event,#B279A2,,2024,3
+event|6216,Internationales | Gesellschaft | Medien | Wissenschaft,event,#B279A2,,2022,4
+event|6217,Internationales | Geschichte | Politik | Gesellschaft,event,#B279A2,,2022,4
+event|6222,100 Jahre Studienstiftung,event,#B279A2,,2025,1
+event|6226,Demokratie | Internationales | Politik | Gesellschaft,event,#B279A2,,2022,4
+event|6249,Natur | Mensch | Wissenschaft | Medizin,event,#B279A2,,2022,4
+event|6250,Mensch | Gesellschaft | Kultur | Geschichte | Psychologie,event,#B279A2,,2022,5
+event|6259,Digital | KI | Wirtschaft | Innovation | Technik,event,#B279A2,,2022,5
+event|6261,Digital | KI | Innovation | Technik,event,#B279A2,,2022,4
+event|6262,Wissenschaft | Mathematik,event,#B279A2,,2022,2
+event|6304,KI | Gesellschaft | Politik | Wirtschaft,event,#B279A2,,2025,4
+event|6316,Digital | KI | Mathematik,event,#B279A2,,2022,3
+event|6317,Psychologie | Wirtschaft | Mensch,event,#B279A2,,2022,3
+event|6318,Medizin | Mensch | Natur | Ethik,event,#B279A2,,2022,4
+event|6319,Kultur | Geschichte | Internationales,event,#B279A2,,2022,3
+event|6320,Natur | Umwelt | Recht | Nachhaltigkeit,event,#B279A2,,2022,4
+event|6321,Sprache | Vielfalt | Kultur | Politik | Gesellschaft,event,#B279A2,,2022,5
+event|6349,100 Jahre Studienstiftung,event,#B279A2,,2025,1
+event|8551,Gesellschaft | Engagement,event,#B279A2,,2026,2
+event|8552,Internationales | Sprache,event,#B279A2,,2020,2
+event|8553,Internationales | Sprache,event,#B279A2,,2020,2
+event|8554,Internationales | Sprache,event,#B279A2,,2020,2
+event|8555,Internationales | Sprache,event,#B279A2,,2025,2
+event|8557,Internationales | Sprache,event,#B279A2,,2026,2
+event|8558,Gesellschaft | Umwelt | Politik | Recht | Klima,event,#B279A2,,2026,5
+event|8559,Digital | KI | Innovation,event,#B279A2,,2026,3
+event|8560,Natur | Geschichte | Wissenschaft | Philosophie | Physik,event,#B279A2,,2026,5
+event|8561,Gesellschaft | Internationales | Innovation | Medizin | Gesundheit | Natur | Politik | Technik,event,#B279A2,,2026,8
+event|8562,Gesellschaft | Mensch | Medizin | Philosophie | Ethik | Psychologie | Recht,event,#B279A2,,2026,7
+event|8563,Gesellschaft | Kommunikation | Engagement | Nachhaltigkeit | Klima | Politik | Psychologie | Umwelt | Wirtschaft,event,#B279A2,,2026,9
+event|8564,Gesellschaft | Internationales | Geschichte | Europa | Kultur | Musik | Politik,event,#B279A2,,2026,7
+event|8565,Gesellschaft | Internationales | Politik | Mensch | Kultur | Technik,event,#B279A2,,2026,6
+event|8566,Digital | KI | Internationales | Innovation | Physik | Politik | Technik | Wissenschaft,event,#B279A2,,2026,8
+event|8568,Geschichte | Gesundheit | Medizin | Mensch,event,#B279A2,,2026,4
+event|8569,Geschichte | Gesellschaft | Kultur,event,#B279A2,,2026,3
+event|8570,Berufseinstieg | Kommunikation | Mensch | Softskills | Wirtschaft,event,#B279A2,,2026,5
+event|8571,Demokratie | Digital | KI | Medien | Politik | Soziales,event,#B279A2,,2026,6
+event|8572,Europa | Mensch | Migration | Soziales,event,#B279A2,,2026,4
+event|8573,KI | Kommunikation | Kultur | Kunst | Medien,event,#B279A2,,2026,5
+event|8575,Geschichte | Mensch | Philosophie | Psychologie | Soziales,event,#B279A2,,2026,5
+event|8576,Demokratie | Europa | Geschichte | Recht,event,#B279A2,,2026,4
+event|8577,Kultur | Kunst | Vielfalt,event,#B279A2,,2026,3
+event|8578,Gesundheit | Mensch | Psychologie,event,#B279A2,,2026,3
+event|8579,Europa | Internationales | Politik | Recht,event,#B279A2,,2026,4
+event|8580,Demokratie | Digital | Gesellschaft | Kunst,event,#B279A2,,2026,4
+event|8581,Demokratie | Gesundheit | Innovation | Internationales | Klima,event,#B279A2,,2026,5
+event|8582,Demokratie | Internationales | Politik | Wirtschaft,event,#B279A2,,2026,4
+event|8583,Wissenschaft,event,#B279A2,,2024,1
+event|8584,Natur | Umwelt | Wissenschaft,event,#B279A2,,2023,3
+event|8585,Gesundheit | Kultur | Musik | Psychologie | Softskills,event,#B279A2,,2026,5
+event|8586,Digital | KI | Innovation | Demokratie | Ethik | Recht,event,#B279A2,,2026,6
+event|8587,Architektur | Digital | Innovation | KI | Technik,event,#B279A2,,2026,5
+event|8588,Chancengerechtigkeit | Frauen | Gesellschaft | Migration | Recht,event,#B279A2,,2026,5
+event|8589,Demokratie | Digital | Innovation | KI | Kommunikation,event,#B279A2,,2026,5
+event|8590,Internationales | Sprache,event,#B279A2,,2020,2
+event|8591,Internationales | Sprache,event,#B279A2,,2026,2
+event|8592,Internationales | Sprache,event,#B279A2,,2020,2
+event|8593,Internationales | Sprache,event,#B279A2,,2020,2
+event|8594,Internationales | Sprache,event,#B279A2,,2020,2
+event|8595,Internationales | Sprache,event,#B279A2,,2026,2
+event|8596,Innovation | Technik,event,#B279A2,,2025,2
+event|8603,Internationales | Sprache,event,#B279A2,,2025,2
+event|8604,Internationales | Sprache,event,#B279A2,,2025,2
+event|8605,Internationales | Sprache,event,#B279A2,,2025,2
+event|8612,Philosophie | Physik,event,#B279A2,,2026,2
+event|8614,Europa | Kultur | Kunst,event,#B279A2,,2026,3
+event|8615,Europa | Gesellschaft | Klima,event,#B279A2,,2026,3
+event|8616,Demokratie | Europa | Recht,event,#B279A2,,2026,3
+event|8617,Gesellschaft | Innovation | KI,event,#B279A2,,2026,3
+event|8618,Demokratie | Europa,event,#B279A2,,2026,2
+event|8619,Sprache | Internationales,event,#B279A2,,2021,2
+event|8620,Innovation | Medizin | Mensch | Psychologie | Wissenschaft,event,#B279A2,,2026,5
+event|8621,Internationales | Sprache,event,#B279A2,,2026,2
+event|8622,Internationales | Sprache,event,#B279A2,,2020,2
+event|8623,Internationales | Sprache,event,#B279A2,,2026,2
+event|8624,Berufseinstieg | Europa | Physik | Technik,event,#B279A2,,2026,4
+event|8625,Digital | Internationales | Politik | Vernetzung,event,#B279A2,,2026,4
+event|8627,Bildung/Schule | Führung | Kommunikation | Mensch,event,#B279A2,,2026,4
+event|8628,Innovation | Wirtschaft,event,#B279A2,,2026,2
+event|8629,Bildung/Schule | Chancengerechtigkeit | Gesellschaft | Wirtschaft,event,#B279A2,,2026,4
+event|8630,Gesellschaft | Kommunikation | Wissenschaft,event,#B279A2,,2026,3
+event|8631,Gesellschaft | Innovation | KI | Technik,event,#B279A2,,2026,4
+event|8632,Gesellschaft | Religion | Wissenschaft,event,#B279A2,,2026,3
+event|8633,Internationales | Sprache,event,#B279A2,,2025,2
+event|8634,Internationales | Sprache,event,#B279A2,,2025,2
+event|8635,Kunst | Kultur,event,#B279A2,,2026,2
+event|8636,Berufseinstieg | Softskills | Wirtschaft,event,#B279A2,,2024,3
+event|8637,Frauen | Führung | Digital | Softskills,event,#B279A2,,2026,4
+event|8639,Mathematik,event,#B279A2,,2026,1
+event|8640,Natur | Physik | Wissenschaft,event,#B279A2,,2026,3
+event|8641,Digital | KI | Technik | Vernetzung,event,#B279A2,,2026,4
+event|8642,Digital | KI | Mobilität | Technik,event,#B279A2,,2026,4
+event|8646,Wirtschaft | Kommunikation | Führung,event,#B279A2,,2022,3
+event|8651,Wissenschaft | Innovation | Natur | Technik,event,#B279A2,,2024,4
+event|8653,Physik | Biologie | Chemie,event,#B279A2,,2026,3
+event|8654,Biologie,event,#B279A2,,2026,1
+event|8655,Internationales | Sprache,event,#B279A2,,2022,2
+event|8656,Geschichte | Gesellschaft | Politik | Recht,event,#B279A2,,2026,4
+event|8657,Internationales | Sprache,event,#B279A2,,2025,2
+event|8658,Europa | Innovation | KI | Kommunikation | Vernetzung,event,#B279A2,,2026,5
+event|8659,Digital | Internationales | Politik | Vernetzung,event,#B279A2,,2026,4
+event|8660,Geschichte | Gesellschaft | Kultur | Mensch | Psychologie,event,#B279A2,,2026,5
+event|8662,Kultur,event,#B279A2,,2026,1
+event|8663,Geschichte | Kultur | Literatur | Sprache | Religion,event,#B279A2,,2026,5
+event|8664,Vielfalt | Wissenschaft,event,#B279A2,,2026,2
+event|8665,Philosophie,event,#B279A2,,2026,1
+event|8666,Mathematik,event,#B279A2,,2026,1
+event|8667,Politik | Kommunikation,event,#B279A2,,2026,2
+event|8668,Natur | Wissenschaft | Mathematik | Physik | Chemie,event,#B279A2,,2026,5
+event|8669,Kunst | Literatur,event,#B279A2,,2026,2
+event|8670,Digital | Innovation | Natur | Wissenschaft | Technik,event,#B279A2,,2026,5
+event|8671,Digital | KI | Wissenschaft,event,#B279A2,,2026,3
+event|8672,Natur | Mensch | Nachhaltigkeit | Klima | Chemie,event,#B279A2,,2026,5
+event|8673,Demokratie | Gesellschaft | Internationales | Politik | Recht | Technik,event,#B279A2,,2026,6
+event|8674,Technik | Chemie,event,#B279A2,,2026,2
+event|8675,Gesellschaft | Kommunikation | Kultur | Kunst | Politik,event,#B279A2,,2026,5
+event|8676,Berufseinstieg | Digital | Physik,event,#B279A2,,2026,3
+event|8677,Wissenschaft,event,#B279A2,,2026,1
+event|8678,Internationales | Sprache,event,#B279A2,,2025,2
+event|8679,Gesellschaft | Kommunikation | Medien | Wissenschaft,event,#B279A2,,2026,4
+event|8680,Internationales | Vernetzung,event,#B279A2,,2026,2
+event|8681,Führung | Kommunikation | Vernetzung | Wirtschaft,event,#B279A2,,2026,4
+event|8683,Innovation | Politik | Wissenschaft,event,#B279A2,,2026,3
+event|8684,Berufseinstieg | Digital | Kommunikation | Medien,event,#B279A2,,2026,4
+event|8685,Berufseinstieg | Softskills | Wirtschaft,event,#B279A2,,2022,3
+event|8686,Innovation | Natur | Wissenschaft | Technik | Nachhaltigkeit,event,#B279A2,,2026,5
+event|8687,Berufseinstieg | Kommunikation | Softskills | Frauen,event,#B279A2,,2022,4
+event|8688,Kunst | Digital,event,#B279A2,,2026,2
+event|8689,Berufseinstieg | Digital | Recht | Technik,event,#B279A2,,2026,4
+event|8690,Internationales | Europa,event,#B279A2,,2020,2
+event|8691,Bildung/Schule | Berufseinstieg | Vernetzung,event,#B279A2,,2026,3
+event|8692,Berufseinstieg | Kultur | Literatur | Philosophie,event,#B279A2,,2026,4
+event|8693,Bildung/Schule | Chancengerechtigkeit | Gesellschaft | Innovation | Politik,event,#B279A2,,2026,5
+event|8695,Internationales | Vernetzung,event,#B279A2,,2026,2
+event|8696,Gesellschaft | Engagement | Demokratie | Chancengerechtigkeit | Vernetzung,event,#B279A2,,2026,5
+event|8697,Berufseinstieg | Kommunikation | Technik | Vernetzung | Wissenschaft,event,#B279A2,,2026,5
+event|8699,Berufseinstieg | Innovation | Natur | Technik,event,#B279A2,,2026,4
+event|8700,Gesellschaft | Soziales | Politik | Recht | Demokratie,event,#B279A2,,2026,5
+event|8701,Berufseinstieg | Wirtschaft | Gesellschaft,event,#B279A2,,2022,3
+event|8703,Softskills | Führung | Vielfalt | Wirtschaft,event,#B279A2,,2021,4
+event|8704,Europa | Gesundheit | Medizin | Mensch | Politik,event,#B279A2,,2027,5
+event|8705,Demokratie | Europa | Gesellschaft | KI | Vernetzung,event,#B279A2,,2027,5
+event|8706,Digital | KI,event,#B279A2,,2021,2
+event|8707,Digital | KI | Technik,event,#B279A2,,2021,3
+event|8709,Internationales | Wissenschaft | Politik,event,#B279A2,,2021,3
+event|8713,Europa | Politik | Demokratie | Klima | Kommunikation,event,#B279A2,,2023,5
+event|8714,Vielfalt,event,#B279A2,,2022,1
+event|8715,Internationales | Kultur | Geschichte | Gesellschaft | Politik,event,#B279A2,,2023,5
+event|8716,Wissenschaft,event,#B279A2,,2023,1
+event|8717,Wissenschaft | Kommunikation | Gesellschaft | Medizin,event,#B279A2,,2024,4
+event|8718,Gesellschaft | Internationales | Politik,event,#B279A2,,2025,3
+event|8719,Kunst | Geschichte | Internationales,event,#B279A2,,2025,3
+event|8721,100 Jahre Studienstiftung | Geschichte | Architektur,event,#B279A2,,2025,3
+event|8722,100 Jahre Studienstiftung,event,#B279A2,,2025,1
+event|8723,Demokratie | 100 Jahre Studienstiftung,event,#B279A2,,2025,2
+event|8727,Wissenschaft | Kommunikation | Philosophie | Gesellschaft,event,#B279A2,,2024,4
+event|8728,Internationales | Europa | Politik | Gesellschaft,event,#B279A2,,2021,4
+event|8729,Wissenschaft | Geschichte | Gesellschaft | Politik,event,#B279A2,,2024,4
+event|8730,Berufseinstieg | Vielfalt | Mensch | Soziales | Frauen,event,#B279A2,,2023,5
+event|8731,Wissenschaft | Kunst | Kommunikation | Mathematik | Kultur,event,#B279A2,,2024,5
+event|8732,Wissenschaft | Klima | Politik,event,#B279A2,,2024,3
+event|8733,Gesellschaft | Politik | Geschichte,event,#B279A2,,2025,3
+event|8734,Internationales | Politik | Demokratie,event,#B279A2,,2023,3
+event|8735,100 Jahre Studienstiftung,event,#B279A2,,2025,1
+event|8736,100 Jahre Studienstiftung,event,#B279A2,,2025,1
+event|8737,100 Jahre Studienstiftung | Musik,event,#B279A2,,2025,2
+event|8738,100 Jahre Studienstiftung | Kunst,event,#B279A2,,2025,2
+event|8739,100 Jahre Studienstiftung,event,#B279A2,,2025,1
+event|8740,Internationales | Politik | Kultur,event,#B279A2,,2025,3
+event|8741,Umwelt | Politik | Mensch | Recht,event,#B279A2,,2025,4
+event|8742,100 Jahre Studienstiftung | Kunst | Kultur,event,#B279A2,,2025,3
+event|8743,100 Jahre Studienstiftung | Philosophie | Psychologie | Gesundheit,event,#B279A2,,2025,4
+event|8744,100 Jahre Studienstiftung,event,#B279A2,,2025,1
+event|8745,100 Jahre Studienstiftung | Wissenschaft,event,#B279A2,,2025,2
+event|8746,100 Jahre Studienstiftung | Philosophie | Ethik,event,#B279A2,,2025,3
+event|8747,100 Jahre Studienstiftung,event,#B279A2,,2025,1
+event|8748,Politik | Kommunikation | Medien | Demokratie,event,#B279A2,,2023,4
+event|8749,Europa | Digital | Wirtschaft | Innovation | Mensch,event,#B279A2,,2023,5
+event|8750,Gesellschaft | Kultur | Geschichte | Internationales,event,#B279A2,,2023,4
+event|8751,Berufseinstieg | Frauen | Führung | Innovation | Wirtschaft,event,#B279A2,,2023,5
+event|8752,Engagement | Gesellschaft | Softskills | Soziales,event,#B279A2,,2023,4
+event|8753,Gesellschaft | Wissenschaft | Philosophie,event,#B279A2,,2024,3
+event|8754,Kultur | Kunst | Literatur,event,#B279A2,,2025,3
+event|8755,100 Jahre Studienstiftung,event,#B279A2,,2025,1
+event|8756,100 Jahre Studienstiftung,event,#B279A2,,2025,1
+event|8757,100 Jahre Studienstiftung | Kultur,event,#B279A2,,2025,2
+event|8758,100 Jahre Studienstiftung,event,#B279A2,,2025,1
+event|8759,100 Jahre Studienstiftung,event,#B279A2,,2025,1
+event|8760,100 Jahre Studienstiftung,event,#B279A2,,2025,1
+event|8761,Wirtschaft | Politik | Psychologie | Nachhaltigkeit | Klima,event,#B279A2,,2023,5
+event|8762,Natur | Umwelt | Politik | Nachhaltigkeit,event,#B279A2,,2023,4
+event|8763,Gesellschaft | Kultur | Politik | Soziales | Geschichte,event,#B279A2,,2023,5
+event|8764,Gesellschaft | Mensch | Musik | Soziales,event,#B279A2,,2026,4
+event|8772,Wissenschaft,event,#B279A2,,2024,1
+event|8773,KI | Kunst | Innovation | Mensch | Kultur,event,#B279A2,,2026,5
+event|8774,Internationales | Soziales | Mensch | Ethik,event,#B279A2,,2026,4
+event|8775,Digital | Soziales | Politik | Mathematik,event,#B279A2,,2026,4
+event|8776,Soziales | Mensch | Geschichte | Medizin,event,#B279A2,,2026,4
+event|8777,Soziales | Politik | Geschichte | Kultur,event,#B279A2,,2026,4
+event|8778,Internationales | Sprache,event,#B279A2,,2025,2
+event|8779,Internationales | Sprache,event,#B279A2,,2025,2
+event|8780,Europa | Geschichte | Gesellschaft | Internationales | Politik,event,#B279A2,,2026,5
+event|8782,Europa | Gesellschaft | Kommunikation | Psychologie | Wissenschaft,event,#B279A2,,2026,5
+event|8783,Architektur | Geschichte | Kultur | Kunst,event,#B279A2,,2026,4
+event|8784,Europa | Geschichte | Gesellschaft | Innovation | Kultur,event,#B279A2,,2026,5
+event|8785,Europa | Geschichte | Kultur | Migration | Sprache,event,#B279A2,,2026,5
+event|8786,Internationales | Kultur | Kunst | Literatur | Musik,event,#B279A2,,2026,5
+event|8787,Gesellschaft | KI | Mensch | Technik | Wissenschaft,event,#B279A2,,2026,5
+event|8788,Demokratie | Internationales | Klima | Politik | Umwelt,event,#B279A2,,2026,5
+event|8790,Mathematik | Musik | Physik,event,#B279A2,,2026,3
+event|8791,Mathematik | Physik,event,#B279A2,,2026,2
+event|8792,Europa | Gesellschaft | Internationales | Migration,event,#B279A2,,2026,4
+event|8793,Gesellschaft | Gesundheit | Medizin | Politik | Soziales | Wirtschaft,event,#B279A2,,2026,6
+event|8794,Philosophie | Wissenschaft,event,#B279A2,,2026,2
+event|8795,Internationales | Sprache,event,#B279A2,,2025,2
+event|8796,Internationales | Sprache,event,#B279A2,,2026,2
+event|8797,Sprache | Internationales,event,#B279A2,,2021,2
+event|8798,Internationales | Sprache,event,#B279A2,,2025,2
+event|8799,Internationales | Sprache,event,#B279A2,,2026,2
+event|8800,Innovation | Nachhaltigkeit | Politik | Soziales | Umwelt,event,#B279A2,,2026,5
+event|8809,Engagement | Gesundheit | Medizin | Vernetzung | Wissenschaft,event,#B279A2,,2026,5
+event|8810,Digital | KI | Mathematik | Technik | Wissenschaft,event,#B279A2,,2026,5
+event|8811,Digital | Innovation | KI | Physik | Wissenschaft,event,#B279A2,,2026,5
+event|8812,Demokratie | Digital | Gesellschaft | Medien | Recht,event,#B279A2,,2026,5
+event|8813,Kultur | Kunst | Literatur | Philosophie | Sprache,event,#B279A2,,2026,5
+event|8814,Demokratie | Geschichte | Internationales | Kultur | Wissenschaft,event,#B279A2,,2026,5
+event|8815,Europa,event,#B279A2,,2023,1
+event|8816,Gesellschaft | Internationales | Medizin | Politik,event,#B279A2,,2026,4
+event|8817,Internationales | Politik | Demokratie,event,#B279A2,,2025,3
+event|8818,Demokratie | Geschichte | Gesellschaft | Kultur,event,#B279A2,,2026,4
+event|8819,Demokratie | Kommunikation | Kultur | Medien,event,#B279A2,,2026,4
+event|8820,Musik | Kultur,event,#B279A2,,2021,2
+event|8821,Berufseinstieg | Führung | Physik | Technik,event,#B279A2,,2026,4
+event|8822,Internationales | Sprache,event,#B279A2,,2025,2
+event|8823,Gesellschaft | Internationales | Kultur | Politik | Vielfalt,event,#B279A2,,2026,5
+event|8825,Gesellschaft | Gesundheit | Klima | Mensch | Psychologie,event,#B279A2,,2026,5
+event|8826,Berufseinstieg | Digital | Gesellschaft | Kommunikation | Medien,event,#B279A2,,2026,5
+event|8827,Europa | Politik | Wirtschaft | Vernetzung | Wissenschaft,event,#B279A2,,2026,5
+event|8828,Bildung/Schule | Gesellschaft | Gesundheit | Mensch | Psychologie,event,#B279A2,,2026,5
+event|8829,Europa | Gesundheit | KI | Medizin | Politik,event,#B279A2,,2026,5
+event|8831,Bildung/Schule | Chancengerechtigkeit | Digital | Engagement,event,#B279A2,,2026,4
+event|8833,Digital | Internationales | Politik | Vernetzung,event,#B279A2,,2026,4
+event|8834,Gesundheit | Mensch | Psychologie,event,#B279A2,,2026,3
+event|8835,Engagement | Gesellschaft,event,#B279A2,,2026,2
+event|8836,Internationales | Softskills | Vernetzung,event,#B279A2,,2026,3
+event|8837,Gesellschaft | Soziales | Politik | Mensch | Recht,event,#B279A2,,2026,5
+event|8838,Internationales | Sprache | Wissenschaft | Mobilität,event,#B279A2,,2023,4
+event|8840,Engagement | Klima | Nachhaltigkeit | Umwelt | Wirtschaft,event,#B279A2,,2022,5
+event|8841,Gesellschaft | Politik | Wirtschaft,event,#B279A2,,2026,3
+event|8842,Berufseinstieg | Vernetzung,event,#B279A2,,2026,2
+event|8843,Berufseinstieg | Digital | Einsteigen | Europa,event,#B279A2,,2026,4
+event|8844,Gesundheit | Mensch | Psychologie,event,#B279A2,,2026,3
+event|8845,Wissenschaft | Engagement | Vernetzung,event,#B279A2,,2026,3
+event|8846,Gesellschaft | Psychologie | Geschichte,event,#B279A2,,2026,3
+event|8847,Digital,event,#B279A2,,2026,1
+event|8848,Digital | Internationales | Mensch | Soziales | Wissenschaft,event,#B279A2,,2026,5
+event|8849,Digital | Innovation | KI | Technik | Wirtschaft,event,#B279A2,,2026,5
+event|8850,Berufseinstieg | Führung | Physik | Technik | Vernetzung | Wissenschaft,event,#B279A2,,2026,6
+event|8851,Vielfalt | Einsteigen,event,#B279A2,,2026,2
+event|8852,Gesellschaft | Mensch | Natur | Umwelt | Wissenschaft,event,#B279A2,,2026,5
+event|8853,Digital | Europa | Innovation | Internationales | KI | Technik | Wirtschaft,event,#B279A2,,2026,7
+event|8854,Chancengerechtigkeit,event,#B279A2,,2024,1
+event|8855,Digital | Innovation | KI | Technik | Wirtschaft,event,#B279A2,,2026,5
+event|8856,Vielfalt | Einsteigen,event,#B279A2,,2026,2
+event|8857,Vielfalt | Einsteigen,event,#B279A2,,2026,2
+event|8858,Vielfalt | Einsteigen,event,#B279A2,,2026,2
+event|8859,Vielfalt | Einsteigen,event,#B279A2,,2026,2
+event|8860,Vielfalt | Einsteigen,event,#B279A2,,2026,2
+event|8861,Vielfalt | Einsteigen,event,#B279A2,,2026,2
+event|8862,Vielfalt | Einsteigen,event,#B279A2,,2026,2
+event|8863,Vielfalt | Einsteigen,event,#B279A2,,2026,2
+event|8864,Vielfalt | Einsteigen,event,#B279A2,,2026,2
+event|8865,Berufseinstieg | Softskills | Wirtschaft,event,#B279A2,,2022,3
+event|8866,Gesellschaft | Mensch | Migration | Soziales | Vielfalt,event,#B279A2,,2026,5
+event|8867,Berufseinstieg | Wirtschaft | Europa | Internationales,event,#B279A2,,2026,4
+event|8868,Gesellschaft | Internationales | Politik | Mensch | Medizin,event,#B279A2,,2026,5
+event|8869,Digital | Gesellschaft | Politik | Medien | Bildung/Schule,event,#B279A2,,2026,5
+event|8870,Gesundheit | Gesellschaft | Politik | Demokratie,event,#B279A2,,2026,4
+event|8871,Wirtschaft | Berufseinstieg | Softskills,event,#B279A2,,2021,3
+event|8872,Wissenschaft | Berufseinstieg,event,#B279A2,,2024,2
+event|8873,Berufseinstieg | Softskills | Wirtschaft,event,#B279A2,,2024,3
+event|8874,Berufseinstieg | Kommunikation | Digital | Softskills | Vernetzung,event,#B279A2,,2026,5
+event|8875,Kunst | Politik | Geschichte | Kultur | Philosophie,event,#B279A2,,2026,5
+event|8876,Internationales | Berufseinstieg,event,#B279A2,,2026,2
+event|8877,Umwelt | Politik | Technik | Europa | Nachhaltigkeit,event,#B279A2,,2026,5
+event|8878,Gesellschaft | Soziales | Politik | Mensch | Wissenschaft,event,#B279A2,,2026,5
+event|8880,Physik | Biologie | Chemie,event,#B279A2,,2026,3
+event|8881,Digital | Medizin,event,#B279A2,,2026,2
+event|8882,Gesellschaft | Migration | Politik | Recht,event,#B279A2,,2026,4
+event|8883,Internationales | Politik | Geschichte | Europa,event,#B279A2,,2026,4
+event|8884,Kunst | Kultur,event,#B279A2,,2026,2
+event|8886,Politik | Geschichte | Gesellschaft | Internationales | Kultur | Wirtschaft | KI | Innovation,event,#B279A2,,2025,8
+event|8887,Geschichte | Gesellschaft,event,#B279A2,,2025,2
+event|8888,Internationales | Wirtschaft | Politik,event,#B279A2,,2026,3
+event|8889,Medien | Wissenschaft,event,#B279A2,,2026,2
+event|8890,Internationales | Softskills,event,#B279A2,,2026,2
+event|8891,Berufseinstieg,event,#B279A2,,2024,1
+event|8892,Digital | KI | Psychologie | Ethik | Gesundheit,event,#B279A2,,2026,5
+event|8893,Berufseinstieg | Kommunikation | Wissenschaft,event,#B279A2,,2026,3
+event|8894,Internationales | Nachhaltigkeit | Gesundheit,event,#B279A2,,2026,3
+event|8895,Psychologie | Führung,event,#B279A2,,2026,2
+event|8896,Kommunikation | Klima,event,#B279A2,,2026,2
+event|8897,Berufseinstieg | Führung,event,#B279A2,,2026,2
+event|8898,Gesellschaft | Technik | Nachhaltigkeit,event,#B279A2,,2026,3
+event|8899,Wissenschaft,event,#B279A2,,2024,1
+event|8900,Berufseinstieg | Innovation | Medizin | Gesundheit,event,#B279A2,,2026,4
+event|8901,KI | Berufseinstieg | Technik | Recht,event,#B279A2,,2026,4
+event|8902,Berufseinstieg | Wirtschaft | Klima,event,#B279A2,,2026,3
+event|8903,Berufseinstieg,event,#B279A2,,2026,1
+event|8904,Berufseinstieg | Politik | Technik | Europa,event,#B279A2,,2026,4
+event|8905,Berufseinstieg | Kommunikation | Gesellschaft,event,#B279A2,,2024,3
+event|8906,Frauen | Geschichte | Internationales | Politik,event,#B279A2,,2026,4
+event|8907,Digital | Internationales | Politik,event,#B279A2,,2026,3
+event|8909,Digital | Gesellschaft | KI | Politik | Demokratie,event,#B279A2,,2026,5
+event|8910,Internationales | Politik,event,#B279A2,,2026,2
+event|8911,Digital | Politik | Technik | Europa,event,#B279A2,,2026,4
+event|8912,Gesellschaft | Psychologie | Philosophie | Chancengerechtigkeit,event,#B279A2,,2026,4
+event|8913,Gesellschaft | Natur | Umwelt | Nachhaltigkeit | Klima,event,#B279A2,,2026,5
+event|8914,Gesellschaft | Natur | Umwelt | Nachhaltigkeit | Klima,event,#B279A2,,2026,5
+event|8916,Digital | Gesellschaft | KI | Innovation | Wissenschaft,event,#B279A2,,2026,5
+event|8917,100 Jahre Studienstiftung,event,#B279A2,,2025,1
+event|8918,Innovation | Natur | Technik | Wirtschaft,event,#B279A2,,2025,4
+event|8919,Politik | Internationales | Kultur | Geschichte | Architektur,event,#B279A2,,2025,5
+event|8920,100 Jahre Studienstiftung | Internationales,event,#B279A2,,2025,2
+event|8921,Internationales | Politik | Gesellschaft,event,#B279A2,,2024,3
+event|8922,Internationales | Politik | Geschichte,event,#B279A2,,2025,3
+event|8923,Berufseinstieg | Gesellschaft | Internationales | Politik,event,#B279A2,,2025,4
+event|8924,100 Jahre Studienstiftung,event,#B279A2,,2025,1
+event|8925,Frauen | Führung | Berufseinstieg | Wirtschaft,event,#B279A2,,2025,4
+event|8926,Wissenschaft | Vernetzung,event,#B279A2,,2024,2
+event|8927,Gesellschaft | Geschichte | Medien | Wissenschaft | Sprache,event,#B279A2,,2025,5
+event|8928,100 Jahre Studienstiftung,event,#B279A2,,2025,1
+event|8929,100 Jahre Studienstiftung | Wissenschaft,event,#B279A2,,2025,2
+event|8930,Internationales | Politik | Geschichte | Kultur,event,#B279A2,,2025,4
+event|8931,100 Jahre Studienstiftung | Philosophie | Engagement | Musik | Literatur | Mathematik,event,#B279A2,,2025,6
+event|8932,100 Jahre Studienstiftung | Internationales | Vernetzung,event,#B279A2,,2025,3
+event|8933,Engagement | Kommunikation | Softskills,event,#B279A2,,2021,3
+event|8934,Vielfalt | Wirtschaft | Kommunikation | Wissenschaft,event,#B279A2,,2025,4
+event|8935,100 Jahre Studienstiftung | Internationales,event,#B279A2,,2025,2
+event|8936,100 Jahre Studienstiftung | Vernetzung,event,#B279A2,,2025,2
+event|8937,Berufseinstieg | Wissenschaft | Gesellschaft | Wirtschaft,event,#B279A2,,2024,4
+event|8938,100 Jahre Studienstiftung,event,#B279A2,,2025,1
+event|8939,100 Jahre Studienstiftung,event,#B279A2,,2025,1
+event|8940,Bildung/Schule,event,#B279A2,,2025,1
+event|8941,100 Jahre Studienstiftung,event,#B279A2,,2025,1
+event|8943,Gesundheit | Internationales | Wirtschaft | Wissenschaft,event,#B279A2,,2025,4
+event|8944,Migration | Europa | Recht | Politik | Gesellschaft,event,#B279A2,,2025,5
+event|8945,100 Jahre Studienstiftung | Wissenschaft,event,#B279A2,,2025,2
+event|8947,100 Jahre Studienstiftung,event,#B279A2,,2025,1
+event|8948,100 Jahre Studienstiftung | Physik,event,#B279A2,,2025,2
+event|8949,100 Jahre Studienstiftung,event,#B279A2,,2025,1
+event|8950,Medizin | Wissenschaft,event,#B279A2,,2025,2
+event|8951,Natur | Umwelt | Wissenschaft | Mensch | Innovation,event,#B279A2,,2025,5
+event|8952,Geschichte | Gesellschaft | Mensch | Religion,event,#B279A2,,2025,4
+event|8953,100 Jahre Studienstiftung,event,#B279A2,,2025,1
+event|8954,Sprache | Kultur,event,#B279A2,,2025,2
+event|8955,100 Jahre Studienstiftung | Gesellschaft,event,#B279A2,,2025,2
+event|8956,Wissenschaft | Klima | 100 Jahre Studienstiftung,event,#B279A2,,2025,3
+event|8958,Softskills | Kommunikation,event,#B279A2,,2023,2
+event|8959,100 Jahre Studienstiftung,event,#B279A2,,2025,1
+event|8960,Chancengerechtigkeit | Bildung/Schule | Vielfalt,event,#B279A2,,2023,3
+event|8961,Frauen | Führung,event,#B279A2,,2025,2
+event|8962,100 Jahre Studienstiftung,event,#B279A2,,2025,1
+event|8964,Geschichte | Gesellschaft | Politik | Soziales,event,#B279A2,,2025,4
+event|8965,Demokratie | Geschichte | Gesellschaft | Politik | 100 Jahre Studienstiftung,event,#B279A2,,2025,5
+event|8966,100 Jahre Studienstiftung,event,#B279A2,,2025,1
+event|8967,100 Jahre Studienstiftung,event,#B279A2,,2025,1
+event|8968,Europa | Internationales | Gesellschaft | Politik,event,#B279A2,,2025,4
+event|8969,Demokratie | Geschichte | Gesellschaft | Kultur | Politik,event,#B279A2,,2025,5
+event|8970,Internationales | Politik | Demokratie,event,#B279A2,,2023,3
+event|8971,100 Jahre Studienstiftung | Physik | Wissenschaft,event,#B279A2,,2025,3
+event|8972,100 Jahre Studienstiftung,event,#B279A2,,2025,1
+event|8973,Gesundheit | Technik | Gesellschaft,event,#B279A2,,2025,3
+event|8974,100 Jahre Studienstiftung | Bildung/Schule | Chancengerechtigkeit,event,#B279A2,,2025,3
+event|8975,Geschichte | Internationales | Gesellschaft | Politik | Wirtschaft | Kultur,event,#B279A2,,2025,6
+event|8976,Internationales | Gesellschaft | Politik | Wirtschaft | KI | Innovation | Technik,event,#B279A2,,2025,7
+event|8977,Technik | Nachhaltigkeit | Klima,event,#B279A2,,2025,3
+event|8978,Geschichte | Wissenschaft | Recht,event,#B279A2,,2025,3
+event|8979,Wissenschaft | Kultur,event,#B279A2,,2024,2
+event|8980,Wissenschaft | Natur,event,#B279A2,,2024,2
+event|8981,Mensch | Vielfalt | Gesellschaft | Geschichte | Soziales,event,#B279A2,,2025,5
+event|8982,Engagement | Gesellschaft | Klima | Nachhaltigkeit | Politik,event,#B279A2,,2025,5
+event|8983,Wissenschaft | Physik,event,#B279A2,,2025,2
+event|8984,Wissenschaft | Gesellschaft,event,#B279A2,,2024,2
+event|8985,Kunst | Kultur,event,#B279A2,,2022,2
+event|8986,Kunst | Literatur,event,#B279A2,,2025,2
+event|8987,Gesellschaft | Kunst | Geschichte,event,#B279A2,,2025,3
+event|8988,Kunst | Musik,event,#B279A2,,2025,2
+event|8989,Technik | Kultur | Musik,event,#B279A2,,2025,3
+event|8990,Kunst | Musik | Bewegung | Vernetzung,event,#B279A2,,2025,4
+event|8991,Berufseinstieg | Kommunikation | Sprache | Softskills,event,#B279A2,,2025,4
+event|8992,Wirtschaft | Softskills,event,#B279A2,,2025,2
+event|8993,Wirtschaft | Kultur | Literatur | Sprache,event,#B279A2,,2025,4
+event|8994,Wirtschaft | Politik,event,#B279A2,,2025,2
+event|8995,Internationales | Sprache,event,#B279A2,,2023,2
+event|8996,Gesellschaft | Psychologie | Mensch,event,#B279A2,,2025,3
+event|8997,KI | Technik | Recht,event,#B279A2,,2025,3
+event|8998,Musik | Kultur | Kunst,event,#B279A2,,2025,3
+event|8999,Internationales | Politik | Geschichte | Kultur,event,#B279A2,,2021,4
+event|9000,Gesellschaft | Kultur | Sprache,event,#B279A2,,2025,3
+event|9001,KI | Technik | Physik,event,#B279A2,,2025,3
+event|9002,Gesellschaft | Geschichte | Kultur | Europa,event,#B279A2,,2025,4
+event|9003,KI | Psychologie | Sprache,event,#B279A2,,2025,3
+event|9004,Gesellschaft | Kultur | Literatur | Europa,event,#B279A2,,2025,4
+event|9006,Politik | Geschichte | Demokratie,event,#B279A2,,2025,3
+event|9007,Nachhaltigkeit | Klima | Demokratie,event,#B279A2,,2025,3
+event|9008,Wirtschaft | Klima | Demokratie,event,#B279A2,,2025,3
+event|9010,Natur | Umwelt | Mensch,event,#B279A2,,2025,3
+event|9011,Gesellschaft | Vielfalt | Kommunikation | Demokratie,event,#B279A2,,2025,4
+event|9012,Gesellschaft | Vielfalt | Kommunikation | Demokratie,event,#B279A2,,2025,4
+event|9013,Gesellschaft | Vielfalt | Kommunikation | Demokratie,event,#B279A2,,2025,4
+event|9014,Gesellschaft | Vielfalt | Kommunikation | Demokratie,event,#B279A2,,2025,4
+event|9015,Gesellschaft | Vielfalt | Kommunikation | Demokratie,event,#B279A2,,2025,4
+event|9016,Gesellschaft | Vielfalt | Kommunikation | Demokratie,event,#B279A2,,2025,4
+event|9017,Gesellschaft | Vielfalt | Kommunikation | Demokratie,event,#B279A2,,2025,4
+event|9018,Gesellschaft | Vielfalt | Kommunikation | Demokratie,event,#B279A2,,2025,4
+event|9019,Gesellschaft | Vielfalt | Kommunikation | Demokratie,event,#B279A2,,2025,4
+event|9020,Politik | Kommunikation | Psychologie | Mensch,event,#B279A2,,2025,4
+event|9021,Psychologie | Technik | Mathematik,event,#B279A2,,2025,3
+event|9022,Umwelt | Geschichte | Nachhaltigkeit,event,#B279A2,,2025,3
+event|9024,KI | Recht | Gesundheit,event,#B279A2,,2025,3
+event|9025,Politik | Gesellschaft | Wirtschaft,event,#B279A2,,2025,3
+event|9026,Geschichte | Gesellschaft | Kultur | Kunst | Musik,event,#B279A2,,2025,5
+event|9027,Gesellschaft | Politik | Kultur | Sprache,event,#B279A2,,2025,4
+event|9028,Politik | Geschichte | Kultur,event,#B279A2,,2025,3
+event|9029,Mathematik | Physik,event,#B279A2,,2025,2
+event|9030,Geschichte | Gesellschaft | Politik | Demokratie,event,#B279A2,,2025,4
+event|9031,Internationales | Sprache,event,#B279A2,,2024,2
+event|9032,KI | Innovation | Technik,event,#B279A2,,2025,3
+event|9033,Kunst | 100 Jahre Studienstiftung,event,#B279A2,,2025,2
+event|9034,100 Jahre Studienstiftung | Musik,event,#B279A2,,2025,2
+event|9035,100 Jahre Studienstiftung | Musik,event,#B279A2,,2025,2
+event|9036,Europa,event,#B279A2,,2025,1
+event|9037,Europa | Demokratie | Politik,event,#B279A2,,2025,3
+event|9038,Technik | Nachhaltigkeit | Klima,event,#B279A2,,2025,3
+event|9039,Internationales | Politik | Recht,event,#B279A2,,2025,3
+event|9040,Gesellschaft | Kommunikation | Wissenschaft,event,#B279A2,,2025,3
+event|9041,Mensch | Medizin | Ethik,event,#B279A2,,2025,3
+event|9042,Gesellschaft | Politik | Mensch,event,#B279A2,,2025,3
+event|9043,Gesellschaft | Mensch | Medizin,event,#B279A2,,2025,3
+event|9045,Digital | Medizin | Technik,event,#B279A2,,2025,3
+event|9046,Technik | Klima | Physik,event,#B279A2,,2025,3
+event|9047,Gesellschaft | KI | Kunst | Literatur,event,#B279A2,,2025,4
+event|9048,100 Jahre Studienstiftung | Kunst | Kultur,event,#B279A2,,2025,3
+event|9049,100 Jahre Studienstiftung,event,#B279A2,,2025,1
+event|9050,Musik | Europa,event,#B279A2,,2025,2
+event|9051,100 Jahre Studienstiftung | Kunst,event,#B279A2,,2025,2
+event|9052,Engagement | Gesellschaft | Vielfalt,event,#B279A2,,2023,3
+event|9054,100 Jahre Studienstiftung | Musik,event,#B279A2,,2025,2
+event|9055,Wissenschaft | Kommunikation,event,#B279A2,,2025,2
+event|9056,100 Jahre Studienstiftung,event,#B279A2,,2025,1
+event|9057,Europa | Politik,event,#B279A2,,2025,2
+event|9058,Geschichte | Gesellschaft | 100 Jahre Studienstiftung,event,#B279A2,,2025,3
+event|9059,Gesellschaft | Politik | Demokratie | Europa,event,#B279A2,,2025,4
+event|9061,100 Jahre Studienstiftung,event,#B279A2,,2025,1
+event|9062,Klima | Wissenschaft | Umwelt | Natur | Politik,event,#B279A2,,2025,5
+event|9063,100 Jahre Studienstiftung | Psychologie,event,#B279A2,,2025,2
+event|9064,100 Jahre Studienstiftung | Kunst,event,#B279A2,,2025,2
+event|9065,100 Jahre Studienstiftung,event,#B279A2,,2025,1
+event|9067,100 Jahre Studienstiftung | Wissenschaft,event,#B279A2,,2025,2
+event|9068,100 Jahre Studienstiftung,event,#B279A2,,2025,1
+event|9069,100 Jahre Studienstiftung | Gesellschaft,event,#B279A2,,2025,2
+event|9070,100 Jahre Studienstiftung | Natur | Wissenschaft | KI | Gesellschaft | Medizin,event,#B279A2,,2025,6
+event|9071,100 Jahre Studienstiftung,event,#B279A2,,2025,1
+event|9072,100 Jahre Studienstiftung,event,#B279A2,,2025,1
+event|9073,100 Jahre Studienstiftung,event,#B279A2,,2025,1
+event|9074,100 Jahre Studienstiftung | Politik | Gesellschaft,event,#B279A2,,2025,3
+event|9077,100 Jahre Studienstiftung,event,#B279A2,,2025,1
+event|9078,Internationales | Politik | Vernetzung,event,#B279A2,,2024,3
+event|9079,100 Jahre Studienstiftung,event,#B279A2,,2025,1
+event|9080,100 Jahre Studienstiftung | Technik,event,#B279A2,,2025,2
+event|9081,100 Jahre Studienstiftung,event,#B279A2,,2025,1
+event|9082,100 Jahre Studienstiftung,event,#B279A2,,2025,1
+event|9083,100 Jahre Studienstiftung,event,#B279A2,,2025,1
+event|9084,100 Jahre Studienstiftung | Vernetzung | Vielfalt,event,#B279A2,,2025,3
+event|9085,Gesellschaft | Geschichte | Politik,event,#B279A2,,2025,3
+event|9086,100 Jahre Studienstiftung,event,#B279A2,,2025,1
+event|9087,100 Jahre Studienstiftung,event,#B279A2,,2025,1
+event|9088,100 Jahre Studienstiftung | Musik,event,#B279A2,,2025,2
+event|9089,Mensch | Psychologie | Soziales | Wissenschaft,event,#B279A2,,2025,4
+event|9090,Kultur | Kunst | Vielfalt | Medien | Gesellschaft,event,#B279A2,,2025,5
+event|9091,100 Jahre Studienstiftung,event,#B279A2,,2025,1
+event|9092,100 Jahre Studienstiftung,event,#B279A2,,2025,1
+event|9094,100 Jahre Studienstiftung,event,#B279A2,,2025,1
+event|9095,100 Jahre Studienstiftung,event,#B279A2,,2025,1
+event|9097,100 Jahre Studienstiftung,event,#B279A2,,2025,1
+event|9098,Wirtschaft | Gesellschaft | Nachhaltigkeit | Politik,event,#B279A2,,2025,4
+event|9099,100 Jahre Studienstiftung | KI | Innovation,event,#B279A2,,2025,3
+event|9100,100 Jahre Studienstiftung,event,#B279A2,,2025,1
+event|9101,100 Jahre Studienstiftung,event,#B279A2,,2025,1
+event|9102,100 Jahre Studienstiftung,event,#B279A2,,2025,1
+event|9103,100 Jahre Studienstiftung,event,#B279A2,,2025,1
+event|9104,100 Jahre Studienstiftung,event,#B279A2,,2025,1
+event|9105,100 Jahre Studienstiftung,event,#B279A2,,2025,1
+event|9106,100 Jahre Studienstiftung,event,#B279A2,,2025,1
+event|9107,100 Jahre Studienstiftung | Gesellschaft | Bildung/Schule | Demokratie | Engagement | Chancengerechtigkeit,event,#B279A2,,2025,6
+event|9108,Digital | Medizin | Natur | Technik | Wissenschaft,event,#B279A2,,2025,5
+event|9109,100 Jahre Studienstiftung,event,#B279A2,,2025,1
+event|9110,100 Jahre Studienstiftung | Gesellschaft | Engagement,event,#B279A2,,2025,3
+event|9111,100 Jahre Studienstiftung,event,#B279A2,,2025,1
+event|9112,100 Jahre Studienstiftung,event,#B279A2,,2025,1
+event|9113,100 Jahre Studienstiftung,event,#B279A2,,2025,1
+event|9114,100 Jahre Studienstiftung | Psychologie,event,#B279A2,,2025,2
+event|9115,Psychologie | Mensch | Politik | Wissenschaft | Internationales,event,#B279A2,,2025,5
+event|9116,100 Jahre Studienstiftung,event,#B279A2,,2025,1
+event|9117,100 Jahre Studienstiftung,event,#B279A2,,2025,1
+event|9118,100 Jahre Studienstiftung,event,#B279A2,,2025,1
+event|9119,100 Jahre Studienstiftung,event,#B279A2,,2025,1
+event|9120,Medizin | Natur | Umwelt | Mensch | Wissenschaft,event,#B279A2,,2025,5
+event|9121,100 Jahre Studienstiftung,event,#B279A2,,2025,1
+event|9122,100 Jahre Studienstiftung,event,#B279A2,,2025,1
+event|9123,100 Jahre Studienstiftung,event,#B279A2,,2025,1
+event|9124,100 Jahre Studienstiftung,event,#B279A2,,2025,1
+event|9125,100 Jahre Studienstiftung,event,#B279A2,,2025,1
+event|9127,Politik | Demokratie | Internationales | Geschichte | Gesellschaft,event,#B279A2,,2025,5
+event|9129,100 Jahre Studienstiftung,event,#B279A2,,2025,1
+event|9130,Ethik | Mensch | Medizin | Wissenschaft | Recht,event,#B279A2,,2025,5
+event|9131,100 Jahre Studienstiftung,event,#B279A2,,2025,1
+event|9132,Engagement | Gesellschaft,event,#B279A2,,2024,2
+event|9133,Demokratie | Internationales | Europa | Geschichte | Gesellschaft,event,#B279A2,,2025,5
+event|9134,Gesellschaft | Internationales,event,#B279A2,,2024,2
+event|9135,Internationales | Politik | Recht,event,#B279A2,,2025,3
+event|9136,Gesellschaft | Internationales | Kultur,event,#B279A2,,2025,3
+event|9137,Vielfalt | Internationales | Kultur | Gesellschaft | Politik,event,#B279A2,,2025,5
+event|9138,100 Jahre Studienstiftung | Musik,event,#B279A2,,2025,2
+event|9139,Berufseinstieg | Wirtschaft,event,#B279A2,,2022,2
+event|9141,Migration | Politik | Internationales | Gesellschaft,event,#B279A2,,2025,4
+event|9142,Chancengerechtigkeit | Vielfalt | Europa | Klima | Politik,event,#B279A2,,2025,5
+event|9143,Geschichte | Frauen | Wirtschaft,event,#B279A2,,2025,3
+event|9144,Wirtschaft | Innovation | Umwelt,event,#B279A2,,2025,3
+event|9145,Gesellschaft | Soziales | Medizin,event,#B279A2,,2025,3
+event|9146,Innovation | Mensch | Medizin,event,#B279A2,,2025,3
+event|9147,Digital | Technik,event,#B279A2,,2025,2
+event|9149,100 Jahre Studienstiftung,event,#B279A2,,2025,1
+event|9150,Politik | Recht,event,#B279A2,,2025,2
+event|9151,Politik | Demokratie | Europa,event,#B279A2,,2025,3
+event|9152,Gesellschaft | Medizin | Geschichte,event,#B279A2,,2025,3
+event|9153,Kunst | Vernetzung | 100 Jahre Studienstiftung,event,#B279A2,,2025,3
+event|9154,100 Jahre Studienstiftung,event,#B279A2,,2025,1
+event|9155,100 Jahre Studienstiftung,event,#B279A2,,2025,1
+event|9157,Umwelt | Klima | Nachhaltigkeit,event,#B279A2,,2025,3
+event|9158,Kultur | Politik | Geschichte | Internationales | Migration,event,#B279A2,,2024,5
+event|9160,Wissenschaft | Recht | Musik,event,#B279A2,,2025,3
+event|9161,Politik | Gesellschaft,event,#B279A2,,2025,2
+event|9162,Klima | Nachhaltigkeit | Umwelt,event,#B279A2,,2024,3
+event|9163,Nachhaltigkeit | Digital | Gesellschaft,event,#B279A2,,2024,3
+event|9164,Medizin | Wissenschaft | Natur | Mensch | Mathematik,event,#B279A2,,2024,5
+event|9165,Vernetzung | Gesellschaft,event,#B279A2,,2024,2
+event|9166,Wissenschaft | Vernetzung,event,#B279A2,,2024,2
+event|9167,KI | Digital | Wissenschaft,event,#B279A2,,2024,3
+event|9168,Europa | Politik | Geschichte | Internationales | Soziales,event,#B279A2,,2024,5
+event|9169,Demokratie | Politik | Gesellschaft | Kommunikation | Medien,event,#B279A2,,2024,5
+event|9170,Gesellschaft | Bildung/Schule,event,#B279A2,,2024,2
+event|9171,Wissenschaft | Vernetzung,event,#B279A2,,2024,2
+event|9172,Umwelt | Klima | Nachhaltigkeit,event,#B279A2,,2024,3
+event|9173,Bildung/Schule | Chancengerechtigkeit | Kommunikation | Engagement,event,#B279A2,,2022,4
+event|9174,Kommunikation | Politik | Vielfalt | Demokratie | Gesellschaft,event,#B279A2,,2024,5
+event|9175,Engagement | Vernetzung,event,#B279A2,,2024,2
+event|9176,Umwelt | Klima | Nachhaltigkeit,event,#B279A2,,2024,3
+event|9177,Demokratie | Politik | Gesellschaft | Internationales,event,#B279A2,,2024,4
+event|9178,Medizin | Wissenschaft,event,#B279A2,,2020,2
+event|9179,Wissenschaft | Wirtschaft | Kommunikation | Vielfalt,event,#B279A2,,2024,4
+event|9180,Innovation | Medizin | Mensch | Natur | Wissenschaft,event,#B279A2,,2024,5
+event|9181,Berufseinstieg | Innovation | Wirtschaft,event,#B279A2,,2024,3
+event|9182,Kommunikation | Medien | Wissenschaft | Natur,event,#B279A2,,2024,4
+event|9183,Gesellschaft | Internationales,event,#B279A2,,2024,2
+event|9184,Gesellschaft | Internationales,event,#B279A2,,2024,2
+event|9185,Gesellschaft | Internationales,event,#B279A2,,2024,2
+event|9186,Gesellschaft,event,#B279A2,,2024,1
+event|9187,Wissenschaft,event,#B279A2,,2022,1
+event|9188,Europa | Politik | Wissenschaft | Geschichte | Soziales,event,#B279A2,,2024,5
+event|9190,Mensch | Medizin | Wissenschaft | Philosophie,event,#B279A2,,2024,4
+event|9191,Wissenschaft | Technik | Physik,event,#B279A2,,2024,3
+event|9192,Wirtschaft | Politik | Wissenschaft,event,#B279A2,,2024,3
+event|9193,Natur | Umwelt | Wissenschaft,event,#B279A2,,2024,3
+event|9194,Umwelt | Wissenschaft | Literatur,event,#B279A2,,2024,3
+event|9195,Internationales | Politik | Gesellschaft | Migration,event,#B279A2,,2024,4
+event|9196,Internationales | Sprache,event,#B279A2,,2023,2
+event|9197,Kunst | Kultur | Gesellschaft | Geschichte | Internationales,event,#B279A2,,2024,5
+event|9198,Gesellschaft | Wirtschaft,event,#B279A2,,2024,2
+event|9199,Demokratie | Europa | Politik | Recht | Technik,event,#B279A2,,2024,5
+event|9201,Wissenschaft | Wirtschaft | Chancengerechtigkeit | Gesellschaft,event,#B279A2,,2024,4
+event|9202,Wissenschaft | Gesellschaft | Digital,event,#B279A2,,2024,3
+event|9203,Kunst | Vernetzung,event,#B279A2,,2024,2
+event|9204,Gesellschaft | Politik | Ethik | Mensch,event,#B279A2,,2024,4
+event|9205,Wissenschaft | Geschichte | Politik,event,#B279A2,,2024,3
+event|9206,Wissenschaft | Literatur | Gesellschaft | Mensch,event,#B279A2,,2024,4
+event|9207,Wissenschaft | Politik | Internationales | Gesellschaft,event,#B279A2,,2024,4
+event|9208,Wissenschaft | Medien | KI,event,#B279A2,,2024,3
+event|9209,Wissenschaft | Kunst | Literatur | Gesellschaft | Kultur,event,#B279A2,,2024,5
+event|9210,Gesellschaft | Soziales | Wissenschaft | Kultur,event,#B279A2,,2024,4
+event|9211,Kunst | Wissenschaft | Literatur | Kultur,event,#B279A2,,2024,4
+event|9213,Wissenschaft | Wirtschaft | Internationales,event,#B279A2,,2024,3
+event|9214,Wissenschaft | Umwelt | Natur | Mensch,event,#B279A2,,2024,4
+event|9215,Mathematik | Wissenschaft,event,#B279A2,,2024,2
+event|9216,Gesellschaft | Politik,event,#B279A2,,2024,2
+event|9217,Wissenschaft | Politik | Recht | Internationales,event,#B279A2,,2024,4
+event|9219,Wissenschaft | Politik | Literatur | Kunst,event,#B279A2,,2024,4
+event|9221,Digital | Technik | Innovation | Wirtschaft,event,#B279A2,,2023,4
+event|9222,Gesellschaft | Berufseinstieg | Wirtschaft | Politik,event,#B279A2,,2024,4
+event|9223,Wissenschaft | Klima | Umwelt | Technik,event,#B279A2,,2024,4
+event|9224,Wissenschaft | Innovation | Digital,event,#B279A2,,2024,3
+event|9225,Gesellschaft | Politik | Mensch | Medizin | Wissenschaft,event,#B279A2,,2024,5
+event|9228,Wissenschaft | Wirtschaft | Nachhaltigkeit,event,#B279A2,,2024,3
+event|9229,Wissenschaft | Politik | Internationales | Demokratie,event,#B279A2,,2024,4
+event|9230,Geschichte | Wissenschaft | Gesellschaft,event,#B279A2,,2024,3
+event|9231,Gesellschaft | Mensch | Medien | Kultur | Literatur,event,#B279A2,,2022,5
+event|9232,Wissenschaft | Musik | Mensch,event,#B279A2,,2024,3
+event|9233,Gesellschaft | Wissenschaft | Sprache,event,#B279A2,,2024,3
+event|9234,Wissenschaft | Gesellschaft | Philosophie,event,#B279A2,,2024,3
+event|9235,Internationales | Sprache,event,#B279A2,,2024,2
+event|9236,Wissenschaft,event,#B279A2,,2024,1
+event|9238,Wissenschaft | Geschichte | Gesellschaft | Sprache,event,#B279A2,,2024,4
+event|9239,Wissenschaft | Politik | Gesellschaft | Soziales,event,#B279A2,,2024,4
+event|9240,Wissenschaft | Klima | Politik,event,#B279A2,,2024,3
+event|9241,Wissenschaft | Politik,event,#B279A2,,2024,2
+event|9242,Mensch | Medizin | Wissenschaft,event,#B279A2,,2024,3
+event|9243,Wissenschaft | Klima | Technik,event,#B279A2,,2024,3
+event|9244,Wissenschaft | Kunst | Gesellschaft,event,#B279A2,,2024,3
+event|9245,Wissenschaft | Politik | Gesellschaft | Geschichte,event,#B279A2,,2024,4
+event|9246,Wissenschaft | Klima | Umwelt | Recht,event,#B279A2,,2024,4
+event|9247,Gesellschaft | Politik | Wissenschaft,event,#B279A2,,2024,3
+event|9248,Gesellschaft | Politik | Wissenschaft,event,#B279A2,,2024,3
+event|9249,Gesellschaft | Geschichte | Wissenschaft | Kultur,event,#B279A2,,2024,4
+event|9250,Wissenschaft,event,#B279A2,,2024,1
+event|9251,Musik,event,#B279A2,,2024,1
+event|9252,Umwelt | Klima | Nachhaltigkeit,event,#B279A2,,2024,3
+event|9253,Gesellschaft | Politik | Internationales,event,#B279A2,,2024,3
+event|9254,Umwelt | Klima | Nachhaltigkeit,event,#B279A2,,2024,3
+event|9255,Chancengerechtigkeit | Bildung/Schule | Vielfalt,event,#B279A2,,2023,3
+event|9256,Gesellschaft | Kommunikation | Mensch | Psychologie | Vielfalt,event,#B279A2,,2024,5
+event|9257,Gesellschaft | Wissenschaft | Kommunikation,event,#B279A2,,2024,3
+event|9258,Klima | Berufseinstieg | Nachhaltigkeit | Politik | Umwelt,event,#B279A2,,2024,5
+event|9259,Demokratie | Engagement | Gesellschaft,event,#B279A2,,2024,3
+event|9261,Gesellschaft | Philosophie | Wissenschaft,event,#B279A2,,2024,3
+event|9262,Gesellschaft | Kommunikation | Mensch | Medizin | Psychologie,event,#B279A2,,2024,5
+event|9263,Berufseinstieg | Wirtschaft,event,#B279A2,,2023,2
+event|9264,Wissenschaft | Kunst,event,#B279A2,,2024,2
+event|9265,Wissenschaft | Frauen,event,#B279A2,,2024,2
+event|9266,Chancengerechtigkeit | Bildung/Schule | Vielfalt,event,#B279A2,,2024,3
+event|9267,Natur | Wissenschaft | Vielfalt | Mensch | Medizin,event,#B279A2,,2024,5
+event|9268,Engagement | Demokratie | Politik | Gesellschaft | Kommunikation,event,#B279A2,,2024,5
+event|9269,Kultur | Kunst | Mobilität | Umwelt | Mensch,event,#B279A2,,2024,5
+event|9270,Berufseinstieg | Wissenschaft,event,#B279A2,,2021,2
+event|9271,Medizin | Mensch | Natur | Umwelt | Vielfalt,event,#B279A2,,2024,5
+event|9272,Natur | Wissenschaft | Internationales,event,#B279A2,,2024,3
+event|9273,Natur | Wissenschaft | Internationales | Politik | Demokratie,event,#B279A2,,2024,5
+event|9274,Gesellschaft | Medien | Demokratie | Politik | Vielfalt,event,#B279A2,,2024,5
+event|9275,Gesellschaft | Psychologie | Architektur,event,#B279A2,,2024,3
+event|9276,Wissenschaft | Vernetzung,event,#B279A2,,2024,2
+event|9279,Klima | Nachhaltigkeit | Politik | Demokratie | Gesellschaft,event,#B279A2,,2024,5
+event|9280,Chancengerechtigkeit | Bildung/Schule | Vielfalt,event,#B279A2,,2023,3
+event|9281,Berufseinstieg | Softskills,event,#B279A2,,2024,2
+event|9282,Gesellschaft | Innovation | Wirtschaft,event,#B279A2,,2024,3
+event|9283,Wissenschaft | Kultur | Kunst | Literatur,event,#B279A2,,2024,4
+event|9284,Wissenschaft | Kultur | Literatur | Geschichte,event,#B279A2,,2024,4
+event|9285,Wissenschaft | Kultur | Geschichte | Recht,event,#B279A2,,2024,4
+event|9286,Wissenschaft | Kultur | Geschichte,event,#B279A2,,2024,3
+event|9287,Wissenschaft | Natur | KI | Technik,event,#B279A2,,2024,4
+event|9288,Wissenschaft | Natur | Mathematik,event,#B279A2,,2024,3
+event|9289,Natur | Wissenschaft | Nachhaltigkeit | Klima,event,#B279A2,,2024,4
+event|9290,Natur | Wissenschaft | Mathematik,event,#B279A2,,2024,3
+event|9291,Wissenschaft | Natur,event,#B279A2,,2024,2
+event|9292,Gesellschaft | Wissenschaft | Kommunikation,event,#B279A2,,2024,3
+event|9293,Chancengerechtigkeit | Bildung/Schule | Gesellschaft | Vielfalt,event,#B279A2,,2024,4
+event|9294,Internationales | Politik | Geschichte,event,#B279A2,,2024,3
+event|9295,Geschichte | Politik | Gesellschaft,event,#B279A2,,2024,3
+event|9296,Gesellschaft | Mensch | Psychologie,event,#B279A2,,2024,3
+event|9297,Gesellschaft | Wirtschaft | Wissenschaft | Demokratie,event,#B279A2,,2024,4
+event|9298,Gesellschaft | Soziales | Politik | Geschichte | Demokratie,event,#B279A2,,2022,5
+event|9299,Wissenschaft | Gesellschaft | Kommunikation,event,#B279A2,,2024,3
+event|9300,Geschichte | Politik | Gesellschaft,event,#B279A2,,2024,3
+event|9301,Berufseinstieg | Mensch | Medizin | Gesellschaft | Soziales,event,#B279A2,,2024,5
+event|9302,Berufseinstieg | Gesellschaft | Innovation | Soziales,event,#B279A2,,2024,4
+event|9303,Gesellschaft | Politik | Kommunikation | Wissenschaft | Demokratie,event,#B279A2,,2024,5
+event|9304,Berufseinstieg | Frauen | Softskills,event,#B279A2,,2024,3
+event|9305,Wissenschaft | Berufseinstieg,event,#B279A2,,2024,2
+event|9306,Internationales | Sprache,event,#B279A2,,2023,2
+event|9307,Kunst | Kultur | Mathematik | Umwelt,event,#B279A2,,2022,4
+event|9308,Wissenschaft | Recht | Gesellschaft | Soziales,event,#B279A2,,2024,4
+event|9309,Europa | Nachhaltigkeit | Politik | Klima | Wirtschaft,event,#B279A2,,2024,5
+event|9310,Frauen | Führung | Psychologie | Wirtschaft,event,#B279A2,,2024,4
+event|9311,Kunst | Kultur,event,#B279A2,,2024,2
+event|9312,Politik | Kultur | Geschichte,event,#B279A2,,2024,3
+event|9313,Internationales | Politik | Geschichte | Gesellschaft,event,#B279A2,,2024,4
+event|9314,Kunst | Musik | Gesellschaft | Wissenschaft,event,#B279A2,,2024,4
+event|9315,Klima | Wissenschaft | Natur | Kommunikation,event,#B279A2,,2024,4
+event|9316,Internationales | Politik | Gesellschaft | Geschichte,event,#B279A2,,2024,4
+event|9317,Internationales | Politik | Gesellschaft | Nachhaltigkeit,event,#B279A2,,2024,4
+event|9318,Internationales | Europa | Geschichte | Politik | Gesellschaft,event,#B279A2,,2024,5
+event|9319,Politik | Recht | Internationales | Digital | Demokratie,event,#B279A2,,2023,5
+event|9320,Demokratie | Politik,event,#B279A2,,2023,2
+event|9321,Internationales | Politik | Demokratie | Gesellschaft,event,#B279A2,,2023,4
+event|9322,Demokratie | Politik,event,#B279A2,,2023,2
+event|9326,Europa | Kultur | Internationales | Vielfalt,event,#B279A2,,2023,4
+event|9327,Wissenschaft | Wirtschaft | Kommunikation | Vielfalt,event,#B279A2,,2023,4
+event|9328,Europa | Klima | Nachhaltigkeit,event,#B279A2,,2023,3
+event|9329,Wissenschaft | Medizin | Innovation,event,#B279A2,,2023,3
+event|9330,Klima | Politik | Europa | Nachhaltigkeit,event,#B279A2,,2023,4
+event|9331,Bildung/Schule | Kommunikation | Chancengerechtigkeit | Demokratie | Berufseinstieg,event,#B279A2,,2023,5
+event|9332,Bildung/Schule | Chancengerechtigkeit | Engagement,event,#B279A2,,2023,3
+event|9333,Berufseinstieg | Engagement | Ethik | Philosophie | Wirtschaft,event,#B279A2,,2022,5
+event|9334,Europa | Klima | Kommunikation | Nachhaltigkeit | Politik,event,#B279A2,,2023,5
+event|9335,Berufseinstieg | Wissenschaft | Gesellschaft | Wirtschaft,event,#B279A2,,2023,4
+event|9336,Ethik | KI | Medizin | Natur | Wissenschaft,event,#B279A2,,2023,5
+event|9337,Berufseinstieg | Frauen | Kommunikation | Softskills | Medien,event,#B279A2,,2023,5
+event|9338,Wissenschaft | Vielfalt | Natur | Gesellschaft,event,#B279A2,,2023,4
+event|9339,Berufseinstieg | Innovation | Softskills | Wirtschaft,event,#B279A2,,2023,4
+event|9340,Internationales | Kultur | Gesellschaft | Demokratie | Wirtschaft,event,#B279A2,,2023,5
+event|9341,Internationales | Digital | Wirtschaft,event,#B279A2,,2023,3
+event|9342,Internationales | Sprache | Politik | Wirtschaft,event,#B279A2,,2023,4
+event|9343,Demokratie | Politik | Europa | Migration,event,#B279A2,,2023,4
+event|9344,Medizin | Mensch | Philosophie | Technik | Wissenschaft,event,#B279A2,,2023,5
+event|9346,Frauen | Führung | Wirtschaft | Kommunikation | Mensch,event,#B279A2,,2023,5
+event|9347,Medizin | Ethik | Kunst | Kultur | Mensch,event,#B279A2,,2023,5
+event|9351,Kunst | Kultur,event,#B279A2,,2023,2
+event|9352,Kunst | Kultur | Internationales | Mobilität,event,#B279A2,,2023,4
+event|9354,Gesellschaft | Berufseinstieg | Wirtschaft,event,#B279A2,,2020,3
+event|9355,Digital | Technik | Internationales | Wirtschaft | Politik,event,#B279A2,,2023,5
+event|9356,Gesellschaft | Kunst | Medizin | Kultur | Literatur,event,#B279A2,,2023,5
+event|9357,Geschichte | Internationales | Politik | Europa | Medien,event,#B279A2,,2023,5
+event|9358,Kultur | Geschichte | Mensch | Internationales | Literatur,event,#B279A2,,2023,5
+event|9359,Migration | Politik | Internationales,event,#B279A2,,2023,3
+event|9360,Medizin | Umwelt | Mensch | Natur | Klima,event,#B279A2,,2023,5
+event|9361,Recht | Politik | Gesellschaft | Wirtschaft,event,#B279A2,,2023,4
+event|9362,Soziales | Kultur | Gesellschaft,event,#B279A2,,2023,3
+event|9363,Kultur | Kunst | Sprache | Wissenschaft,event,#B279A2,,2023,4
+event|9364,Technik | Kultur | Literatur | Sprache,event,#B279A2,,2023,4
+event|9365,Kunst | Musik | Philosophie,event,#B279A2,,2023,3
+event|9366,Gesellschaft | Kunst | Geschichte | Kultur,event,#B279A2,,2023,4
+event|9367,Kultur | Vielfalt | Kunst | Gesellschaft,event,#B279A2,,2023,4
+event|9368,Kultur | Technik | Kunst | Musik,event,#B279A2,,2023,4
+event|9369,Kultur | Musik | Kunst | Technik,event,#B279A2,,2023,4
+event|9370,Kultur | Bewegung | Kunst | Mensch,event,#B279A2,,2023,4
+event|9371,Kultur | Literatur | Kunst,event,#B279A2,,2023,3
+event|9372,Kultur | Technik | Kunst | KI,event,#B279A2,,2023,4
+event|9373,Natur | Umwelt | Technik | Nachhaltigkeit,event,#B279A2,,2023,4
+event|9374,Demokratie | Politik | Gesellschaft | Vielfalt,event,#B279A2,,2023,4
+event|9375,Wissenschaft | Kommunikation | Medien,event,#B279A2,,2022,3
+event|9376,Demokratie | Gesellschaft | Migration | Vielfalt | Soziales,event,#B279A2,,2023,5
+event|9377,KI | Digital | Technik | Mensch,event,#B279A2,,2023,4
+event|9378,Technik | Digital,event,#B279A2,,2023,2
+event|9379,Politik | Demokratie | Philosophie | Soziales | Gesellschaft,event,#B279A2,,2023,5
+event|9380,Recht | Digital,event,#B279A2,,2023,2
+event|9381,Geschichte | Technik | Vielfalt | Kunst,event,#B279A2,,2023,4
+event|9382,Gesellschaft | Politik | Mensch | Recht,event,#B279A2,,2023,4
+event|9383,Internationales | Politik | Geschichte | Kultur,event,#B279A2,,2023,4
+event|9384,Wissenschaft,event,#B279A2,,2023,1
+event|9385,Europa | Digital,event,#B279A2,,2023,2
+event|9386,Digital | KI | Politik | Europa | Demokratie,event,#B279A2,,2023,5
+event|9388,Gesellschaft | Geschichte | Europa,event,#B279A2,,2023,3
+event|9389,Geschichte | Europa | Politik | Gesellschaft,event,#B279A2,,2023,4
+event|9390,Technik | Digital | Natur,event,#B279A2,,2023,3
+event|9391,Internationales | Politik | Recht | Demokratie,event,#B279A2,,2023,4
+event|9392,Natur | Mensch | Ethik | Medizin,event,#B279A2,,2023,4
+event|9393,Kommunikation | Psychologie | Mensch | Softskills,event,#B279A2,,2023,4
+event|9394,Recht | Kommunikation | Wirtschaft | Digital,event,#B279A2,,2023,4
+event|9395,Internationales | Umwelt | Nachhaltigkeit | Mobilität,event,#B279A2,,2023,4
+event|9396,Literatur | Mensch | Medien | Philosophie | Ethik,event,#B279A2,,2023,5
+event|9397,Musik,event,#B279A2,,2023,1
+event|9398,Musik,event,#B279A2,,2023,1
+event|9399,Migration | Soziales | Gesellschaft | Politik,event,#B279A2,,2023,4
+event|9401,Gesellschaft | Kultur | Philosophie | Literatur | Mensch,event,#B279A2,,2023,5
+event|9402,Mensch | Umwelt | Gesellschaft | Kultur,event,#B279A2,,2023,4
+event|9403,Bildung/Schule | Vielfalt | Europa | Internationales | Wissenschaft,event,#B279A2,,2023,5
+event|9404,Vielfalt | Bildung/Schule | Chancengerechtigkeit,event,#B279A2,,2023,3
+event|9405,Frauen | Führung | Wirtschaft | Innovation | Berufseinstieg,event,#B279A2,,2023,5
+event|9406,Soziales | Kunst | Musik | Recht,event,#B279A2,,2021,4
+event|9407,Mathematik | Philosophie | Wissenschaft | Natur,event,#B279A2,,2023,4
+event|9409,Gesellschaft | Kultur | Vielfalt,event,#B279A2,,2023,3
+event|9410,Demokratie | Europa | Geschichte | Gesellschaft | Politik,event,#B279A2,,2023,5
+event|9411,Internationales | Softskills | Kommunikation | Kultur,event,#B279A2,,2023,4
+event|9412,Klima | Nachhaltigkeit | Natur | Umwelt | Wirtschaft,event,#B279A2,,2023,5
+event|9413,Vielfalt | Bildung/Schule | Chancengerechtigkeit,event,#B279A2,,2023,3
+event|9414,Berufseinstieg | Ethik | Medizin | Mensch | Softskills,event,#B279A2,,2023,5
+event|9415,Berufseinstieg | Softskills | Wirtschaft | Digital,event,#B279A2,,2023,4
+event|9416,Wissenschaft | Vielfalt | Natur | Kultur,event,#B279A2,,2023,4
+event|9417,Berufseinstieg | Softskills | Wirtschaft | Psychologie,event,#B279A2,,2023,4
+event|9418,Softskills | Internationales | Gesellschaft | Kultur | Europa,event,#B279A2,,2021,5
+event|9419,Wirtschaft | Innovation | Nachhaltigkeit | Politik,event,#B279A2,,2023,4
+event|9420,Wissenschaft | Sprache | Kommunikation,event,#B279A2,,2023,3
+event|9421,Ethik | KI | Medizin,event,#B279A2,,2023,3
+event|9422,Softskills | Internationales | Gesellschaft | Kultur,event,#B279A2,,2021,4
+event|9423,Technik | Nachhaltigkeit,event,#B279A2,,2023,2
+event|9424,Natur | Umwelt | Mensch | Technik | Nachhaltigkeit,event,#B279A2,,2023,5
+event|9425,Nachhaltigkeit | Digital | Medizin | Technik | Internationales,event,#B279A2,,2023,5
+event|9426,Gesellschaft | Wirtschaft | Innovation | Nachhaltigkeit | Philosophie,event,#B279A2,,2023,5
+event|9427,Psychologie | Mensch | Nachhaltigkeit | Softskills,event,#B279A2,,2023,4
+event|9428,Politik | Europa | Demokratie,event,#B279A2,,2023,3
+event|9429,Internationales | Sprache,event,#B279A2,,2023,2
+event|9431,Recht | Wirtschaft | Medizin,event,#B279A2,,2023,3
+event|9434,Internationales | Softskills | Kommunikation | Kultur,event,#B279A2,,2023,4
+event|9437,Berufseinstieg | Wirtschaft | Gesellschaft,event,#B279A2,,2023,3
+event|9438,Chancengerechtigkeit | Engagement | Bildung/Schule,event,#B279A2,,2023,3
+event|9439,Europa | Demokratie | Klima | Recht | Politik,event,#B279A2,,2023,5
+event|9440,Internationales | Politik | Gesellschaft,event,#B279A2,,2023,3
+event|9441,Engagement,event,#B279A2,,2023,1
+event|9442,Internationales | Wirtschaft | Politik,event,#B279A2,,2023,3
+event|9443,Klima | Nachhaltigkeit | Internationales | Soziales | Politik,event,#B279A2,,2023,5
+event|9444,Demokratie | Internationales | Politik | Gesellschaft,event,#B279A2,,2022,4
+event|9445,Engagement | Gesellschaft | Kommunikation | Softskills,event,#B279A2,,2022,4
+event|9446,Vielfalt | Berufseinstieg | Wissenschaft | Softskills,event,#B279A2,,2022,4
+event|9447,Demokratie | Internationales | Politik | Gesellschaft,event,#B279A2,,2022,4
+event|9448,Gesellschaft | Medizin | Psychologie | Recht | Soziales,event,#B279A2,,2022,5
+event|9449,Demokratie | Kommunikation | Medien | Politik,event,#B279A2,,2022,4
+event|9450,Berufseinstieg | Wissenschaft | Kommunikation | Softskills,event,#B279A2,,2020,4
+event|9451,Vielfalt | Kommunikation | Digital,event,#B279A2,,2022,3
+event|9452,Bildung/Schule | Berufseinstieg | Chancengerechtigkeit,event,#B279A2,,2022,3
+event|9453,Wissenschaft | Berufseinstieg | Philosophie | Kultur | Geschichte,event,#B279A2,,2022,5
+event|9454,Wissenschaft | Gesellschaft | Kultur | Natur | Kommunikation,event,#B279A2,,2022,5
+event|9455,Kommunikation | Digital | Engagement | Medien | Gesellschaft,event,#B279A2,,2022,5
+event|9456,Bildung/Schule | Vielfalt | Chancengerechtigkeit | Gesellschaft,event,#B279A2,,2022,4
+event|9457,Klima | Nachhaltigkeit | Technik | Natur | Wissenschaft,event,#B279A2,,2022,5
+event|9458,Berufseinstieg | Softskills | Wirtschaft,event,#B279A2,,2022,3
+event|9459,Demokratie | Politik | Technik,event,#B279A2,,2022,3
+event|9460,Internationales,event,#B279A2,,2022,1
+event|9461,Internationales | Politik | Gesellschaft,event,#B279A2,,2022,3
+event|9463,Internationales | Nachhaltigkeit | Umwelt | Politik | Natur,event,#B279A2,,2022,5
+event|9464,Internationales | Gesellschaft | Politik,event,#B279A2,,2021,3
+event|9465,Wissenschaft | Geschichte | Sprache | Literatur | Kultur,event,#B279A2,,2022,5
+event|9466,Kunst | Kultur | Internationales,event,#B279A2,,2022,3
+event|9467,Vielfalt | Sprache | Gesellschaft | Mensch | Politik,event,#B279A2,,2022,5
+event|9468,Demokratie | Geschichte | Gesellschaft | Philosophie | Politik,event,#B279A2,,2022,5
+event|9469,KI | Kunst | Musik | Digital,event,#B279A2,,2022,4
+event|9470,Mensch | Gesellschaft | Geschichte | Kultur | Vielfalt,event,#B279A2,,2022,5
+event|9471,Psychologie | Mensch | Medizin | Natur | Wissenschaft,event,#B279A2,,2022,5
+event|9472,Gesellschaft | Medien | Internationales | Kultur | Geschichte,event,#B279A2,,2022,5
+event|9473,Europa | Internationales | Gesellschaft | Politik | Kommunikation,event,#B279A2,,2022,5
+event|9475,Recht | Politik | Gesellschaft | Internationales | Nachhaltigkeit,event,#B279A2,,2022,5
+event|9476,Politik | Demokratie | Internationales | Innovation,event,#B279A2,,2022,4
+event|9477,Medizin | Internationales | Klima | Nachhaltigkeit,event,#B279A2,,2022,4
+event|9479,Recht | Internationales | Wirtschaft,event,#B279A2,,2022,3
+event|9480,Medizin | Ethik | Recht | Kunst | Mensch,event,#B279A2,,2022,5
+event|9481,Wissenschaft | Nachhaltigkeit | Wirtschaft | Klima | Umwelt,event,#B279A2,,2022,5
+event|9482,Berufseinstieg | Wirtschaft | Kommunikation | Führung,event,#B279A2,,2022,4
+event|9483,Wissenschaft | Literatur | Politik | Sprache | Internationales,event,#B279A2,,2022,5
+event|9484,Internationales | Sprache,event,#B279A2,,2022,2
+event|9485,Sprache | Internationales,event,#B279A2,,2021,2
+event|9486,Kommunikation | Medien | Politik | Recht,event,#B279A2,,2022,4
+event|9487,Wissenschaft | Kunst | Geschichte | Kultur | Gesellschaft,event,#B279A2,,2022,5
+event|9488,Kunst | Kultur | Medien | Musik,event,#B279A2,,2022,4
+event|9489,Kunst | Kultur | Internationales | Demokratie | Kommunikation,event,#B279A2,,2022,5
+event|9490,Kunst | Kultur | Medien,event,#B279A2,,2022,3
+event|9491,Kunst | Kultur | Digital,event,#B279A2,,2022,3
+event|9492,Kunst | Kultur | Digital,event,#B279A2,,2022,3
+event|9493,Kunst | Kultur | Literatur,event,#B279A2,,2022,3
+event|9494,Kunst | Kultur | Literatur,event,#B279A2,,2022,3
+event|9495,Kunst | Kultur | Musik,event,#B279A2,,2022,3
+event|9496,Gesellschaft | Kunst | Psychologie | Literatur | Mensch,event,#B279A2,,2022,5
+event|9497,Ethik | Gesellschaft | Kultur | Mensch | Vielfalt,event,#B279A2,,2022,5
+event|9498,Kultur | Kunst | Wissenschaft,event,#B279A2,,2022,3
+event|9499,Kunst | Kultur,event,#B279A2,,2022,2
+event|9501,Internationales | Sprache,event,#B279A2,,2022,2
+event|9502,Internationales | Sprache,event,#B279A2,,2022,2
+event|9504,Ethik | Gesellschaft | Klima | Nachhaltigkeit | Philosophie,event,#B279A2,,2022,5
+event|9505,Mathematik | Natur | Wissenschaft,event,#B279A2,,2022,3
+event|9506,Recht | Mensch | Politik | Geschichte | Philosophie,event,#B279A2,,2022,5
+event|9507,Gesellschaft | Wirtschaft | Politik | Geschichte | Kultur,event,#B279A2,,2022,5
+event|9508,Gesellschaft | Kunst | Kultur,event,#B279A2,,2022,3
+event|9509,Nachhaltigkeit | Technik | Wirtschaft | Natur,event,#B279A2,,2022,4
+event|9510,Internationales | Sprache,event,#B279A2,,2022,2
+event|9511,Klima | Nachhaltigkeit | Natur | Umwelt,event,#B279A2,,2022,4
+event|9512,Gesellschaft | Kommunikation | Mobilität | Vielfalt | Mensch,event,#B279A2,,2022,5
+event|9513,Digital | Kunst | Philosophie | Technik,event,#B279A2,,2022,4
+event|9514,Europa | Politik | Wirtschaft | Recht | Internationales,event,#B279A2,,2022,5
+event|9515,Philosophie | Sprache | Wissenschaft | Psychologie,event,#B279A2,,2022,4
+event|9516,Gesellschaft | Politik | Demokratie,event,#B279A2,,2022,3
+event|9518,Kultur | Medien | Literatur | Kunst | Mensch,event,#B279A2,,2022,5
+event|9519,Internationales | Sprache,event,#B279A2,,2022,2
+event|9521,Europa,event,#B279A2,,2022,1
+event|9522,Geschichte | Recht | Politik | Demokratie | Europa,event,#B279A2,,2022,5
+event|9523,KI | Digital | Internationales | Politik,event,#B279A2,,2022,4
+event|9525,Medizin | Mensch | Natur | Ethik,event,#B279A2,,2022,4
+event|9526,Sprache | Vielfalt | Kultur | Politik | Gesellschaft,event,#B279A2,,2022,5
+event|9527,Internationales | Sprache,event,#B279A2,,2022,2
+event|9528,Internationales | Sprache,event,#B279A2,,2020,2
+event|9529,Mensch | Medizin | Technik | Ethik,event,#B279A2,,2022,4
+event|9530,Digital | Wirtschaft | Psychologie | Recht,event,#B279A2,,2022,4
+event|9531,Natur | Mathematik | Philosophie,event,#B279A2,,2022,3
+event|9533,Wirtschaft | Innovation | Technik | Nachhaltigkeit,event,#B279A2,,2022,4
+event|9534,Kunst | Kultur,event,#B279A2,,2022,2
+event|9535,Gesellschaft | Vielfalt | Mensch | Soziales,event,#B279A2,,2022,4
+event|9536,Musik | Kultur,event,#B279A2,,2022,2
+event|9537,Kultur | Musik,event,#B279A2,,2022,2
+event|9538,Kultur | Musik,event,#B279A2,,2022,2
+event|9539,Digital | Technik | Demokratie,event,#B279A2,,2022,3
+event|9540,Internationales | Kunst | Wissenschaft | Kultur | Ethik,event,#B279A2,,2022,5
+event|9541,Europa | Gesellschaft | Politik | Mensch,event,#B279A2,,2022,4
+event|9542,Natur | Umwelt | Mobilität | Nachhaltigkeit | Gesellschaft,event,#B279A2,,2022,5
+event|9543,Innovation | Mobilität | Technik | Wirtschaft,event,#B279A2,,2022,4
+event|9544,Medizin | Berufseinstieg | Wissenschaft,event,#B279A2,,2022,3
+event|9545,Kultur | Literatur | Philosophie | Sprache | Kunst,event,#B279A2,,2022,5
+event|9546,Natur | Technik | Mensch | Umwelt | Nachhaltigkeit,event,#B279A2,,2022,5
+event|9547,Engagement | Klima | Nachhaltigkeit | Umwelt | Wirtschaft,event,#B279A2,,2022,5
+event|9548,Gesellschaft | Wirtschaft | Politik | Umwelt,event,#B279A2,,2022,4
+event|9549,Engagement | Digital | Kommunikation,event,#B279A2,,2022,3
+event|9550,Engagement | Gesellschaft | Klima | Nachhaltigkeit | Umwelt,event,#B279A2,,2022,5
+event|9551,Kunst | Musik | Medien | Philosophie,event,#B279A2,,2022,4
+event|9552,Gesellschaft | Kultur | Kunst | Literatur | Medien,event,#B279A2,,2022,5
+event|9553,Softskills,event,#B279A2,,2021,1
+event|9554,Frauen | Führung | Wirtschaft | Berufseinstieg,event,#B279A2,,2022,4
+event|9555,Kommunikation | Wissenschaft,event,#B279A2,,2021,2
+event|9556,Kommunikation | Gesellschaft | Mensch | Sprache | Vielfalt,event,#B279A2,,2022,5
+event|9557,Bildung/Schule | Chancengerechtigkeit | Kommunikation | Digital | Engagement,event,#B279A2,,2022,5
+event|9558,Gesellschaft | Kommunikation | Kultur | Sprache | Wissenschaft | Vielfalt,event,#B279A2,,2022,6
+event|9559,Ethik | Gesellschaft | Medizin | Mensch | Soziales,event,#B279A2,,2022,5
+event|9560,Nachhaltigkeit | Berufseinstieg,event,#B279A2,,2021,2
+event|9561,Klima | Natur | Umwelt | Nachhaltigkeit | Innovation,event,#B279A2,,2022,5
+event|9562,Bildung/Schule | Chancengerechtigkeit | Kommunikation | Engagement | Psychologie,event,#B279A2,,2022,5
+event|9563,Softskills | Internationales | Gesellschaft | Kultur,event,#B279A2,,2021,4
+event|9564,Medizin | Engagement | Kommunikation | Psychologie | Softskills,event,#B279A2,,2022,5
+event|9565,Engagement | Chancengerechtigkeit | Bildung/Schule,event,#B279A2,,2022,3
+event|9566,Internationales | Politik | Demokratie | Europa,event,#B279A2,,2022,4
+event|9567,Wissenschaft | Kommunikation | Medien | Softskills,event,#B279A2,,2022,4
+event|9568,Digital | Kommunikation | Medien | Engagement,event,#B279A2,,2022,4
+event|9569,Klima | Nachhaltigkeit | Wissenschaft | Natur,event,#B279A2,,2022,4
+event|9570,Softskills | Internationales | Gesellschaft | Kultur,event,#B279A2,,2021,4
+event|9571,KI | Innovation | Kunst | Literatur | Technik,event,#B279A2,,2022,5
+event|9572,Berufseinstieg | Internationales,event,#B279A2,,2022,2
+event|9573,Internationales | Führung | Vielfalt | Gesellschaft | Wirtschaft,event,#B279A2,,2022,5
+event|9574,Recht | Digital | Gesellschaft | Politik | Wirtschaft,event,#B279A2,,2022,5
+event|9575,Kommunikation | Politik | Demokratie | Gesellschaft,event,#B279A2,,2022,4
+event|9576,Geschichte | Gesellschaft | Politik | Recht,event,#B279A2,,2022,4
+event|9578,KI | Innovation | Natur | Technik,event,#B279A2,,2022,4
+event|9579,Natur | Mensch | Medizin | Wissenschaft,event,#B279A2,,2022,4
+event|9580,Internationales | Vielfalt | Gesellschaft | Geschichte | Literatur,event,#B279A2,,2022,5
+event|9581,Internationales | Wirtschaft,event,#B279A2,,2022,2
+event|9582,Frauen | Migration | Internationales | Politik | Kultur,event,#B279A2,,2022,5
+event|9583,Kunst | Kultur | Geschichte | Literatur | Wissenschaft,event,#B279A2,,2022,5
+event|9584,Geschichte | Wissenschaft | Kultur | Literatur | Philosophie,event,#B279A2,,2022,5
+event|9585,Wissenschaft | Mathematik | Natur | Technik,event,#B279A2,,2022,4
+event|9587,Internationales | Politik | Demokratie | Ethik,event,#B279A2,,2022,4
+event|9588,Softskills,event,#B279A2,,2021,1
+event|9589,Wissenschaft | Gesellschaft | Kultur,event,#B279A2,,2022,3
+event|9590,Internationales | Sprache,event,#B279A2,,2022,2
+event|9591,Gesellschaft | Internationales | Politik | Geschichte | Recht,event,#B279A2,,2022,5
+event|9592,Gesellschaft | Soziales | Wissenschaft | Europa | Demokratie,event,#B279A2,,2022,5
+event|9593,Gesellschaft | Wirtschaft | Innovation | Nachhaltigkeit | Klima,event,#B279A2,,2022,5
+event|9594,Frauen | Führung | Wirtschaft | Natur | Mathematik,event,#B279A2,,2022,5
+event|9595,Ethik | Europa | Internationales | Politik | Recht,event,#B279A2,,2022,5
+event|9596,Berufseinstieg | Wirtschaft | Innovation,event,#B279A2,,2022,3
+event|9597,Frauen | Führung | Wirtschaft | Psychologie | Bildung/Schule,event,#B279A2,,2022,5
+event|9598,Literatur | Geschichte | Gesellschaft | Vielfalt | Sprache,event,#B279A2,,2022,5
+event|9599,Frauen | Führung | Wirtschaft | Recht,event,#B279A2,,2022,4
+event|9600,Geschichte | Literatur | Kultur,event,#B279A2,,2021,3
+event|9601,Frauen | Führung | Vielfalt | Berufseinstieg | Wirtschaft,event,#B279A2,,2021,5
+event|9602,Berufseinstieg | Wirtschaft | Mensch,event,#B279A2,,2021,3
+event|9603,Chancengerechtigkeit | Gesellschaft | Soziales | Vielfalt | Wissenschaft,event,#B279A2,,2021,5
+event|9604,Vielfalt,event,#B279A2,,2021,1
+event|9606,Wissenschaft | Natur | Gesellschaft,event,#B279A2,,2021,3
+event|9607,Engagement | Recht | Gesellschaft | Digital | Kommunikation,event,#B279A2,,2021,5
+event|9608,Kultur | Kunst | Medien | Digital | Kommunikation,event,#B279A2,,2021,5
+event|9609,Digital | Innovation | Kommunikation | Technik | Wissenschaft,event,#B279A2,,2021,5
+event|9610,Softskills | Berufseinstieg,event,#B279A2,,2021,2
+event|9611,Internationales | Gesellschaft | Politik | Europa,event,#B279A2,,2021,4
+event|9612,Medien | Digital | Technik | Wissenschaft | Kultur,event,#B279A2,,2021,5
+event|9613,Gesellschaft | Migration | Politik | Vielfalt,event,#B279A2,,2021,4
+event|9614,Bildung/Schule | Berufseinstieg,event,#B279A2,,2021,2
+event|9615,Vielfalt | Kommunikation | Wissenschaft | Technik | Berufseinstieg,event,#B279A2,,2021,5
+event|9616,Bildung/Schule | Berufseinstieg,event,#B279A2,,2021,2
+event|9617,Medien | Gesellschaft | Kommunikation | Digital,event,#B279A2,,2021,4
+event|9618,Kunst | Kultur | Medien | Digital | Kommunikation,event,#B279A2,,2021,5
+event|9619,Chancengerechtigkeit | Bildung/Schule | Führung | Kommunikation,event,#B279A2,,2021,4
+event|9620,Digital | Innovation | Bildung/Schule | Softskills,event,#B279A2,,2021,4
+event|9621,Vielfalt | Berufseinstieg | Chancengerechtigkeit | Bildung/Schule,event,#B279A2,,2021,4
+event|9622,Mensch | Gesellschaft | Vielfalt,event,#B279A2,,2021,3
+event|9623,Internationales | Kultur | Gesellschaft | Politik | Literatur,event,#B279A2,,2021,5
+event|9624,Internationales | Wirtschaft | Gesellschaft | Politik,event,#B279A2,,2021,4
+event|9625,Internationales | Medizin | Gesellschaft | Politik | Soziales,event,#B279A2,,2021,5
+event|9626,Internationales | Umwelt | Klima | Natur | Politik,event,#B279A2,,2021,5
+event|9627,Vielfalt | Berufseinstieg | Kommunikation | Wissenschaft | Softskills,event,#B279A2,,2020,5
+event|9628,Engagement | Recht | Softskills,event,#B279A2,,2021,3
+event|9629,Kultur | Kunst | Digital | Musik | Wissenschaft,event,#B279A2,,2021,5
+event|9630,Literatur | Wirtschaft | Vielfalt | Geschichte | Gesellschaft,event,#B279A2,,2021,5
+event|9631,Mensch | Vielfalt | Gesellschaft | Ethik | Politik,event,#B279A2,,2021,5
+event|9632,Softskills | Berufseinstieg,event,#B279A2,,2021,2
+event|9633,Berufseinstieg | Politik | Recht,event,#B279A2,,2020,3
+event|9634,Klima | Umwelt | Nachhaltigkeit | Natur,event,#B279A2,,2021,4
+event|9638,Berufseinstieg | Mensch | Kommunikation | Medien,event,#B279A2,,2021,4
+event|9639,Medizin | Mensch | Psychologie | Wissenschaft,event,#B279A2,,2021,4
+event|9641,Psychologie | Mensch | Medizin,event,#B279A2,,2021,3
+event|9642,Berufseinstieg | Wirtschaft | Geschichte,event,#B279A2,,2021,3
+event|9643,Wirtschaft | Natur | Wissenschaft | Mathematik,event,#B279A2,,2021,4
+event|9644,Wissenschaft | Philosophie | Gesellschaft,event,#B279A2,,2021,3
+event|9645,Berufseinstieg | Digital | Führung | Gesellschaft,event,#B279A2,,2021,4
+event|9646,Führung | Gesellschaft | Innovation | Recht | Wirtschaft,event,#B279A2,,2021,5
+event|9648,Politik | Kommunikation | Medien | Softskills,event,#B279A2,,2021,4
+event|9649,Wirtschaft | Politik | Kommunikation | Medien,event,#B279A2,,2021,4
+event|9650,Digital | Gesellschaft | KI | Innovation,event,#B279A2,,2021,4
+event|9651,Digital | Wirtschaft | Recht,event,#B279A2,,2021,3
+event|9652,Europa | Nachhaltigkeit | Politik | Wirtschaft | Kultur,event,#B279A2,,2021,5
+event|9653,Europa | Internationales | Umwelt | Nachhaltigkeit | Natur,event,#B279A2,,2021,5
+event|9654,Europa | Internationales | Nachhaltigkeit | Wirtschaft | Innovation,event,#B279A2,,2021,5
+event|9655,Europa | Internationales | Nachhaltigkeit | Soziales | Gesellschaft,event,#B279A2,,2021,5
+event|9656,Europa | Internationales | Nachhaltigkeit | Kultur | Kunst,event,#B279A2,,2021,5
+event|9657,Medizin | Mensch | Umwelt | Wissenschaft,event,#B279A2,,2021,4
+event|9658,Internationales | Gesellschaft | Politik | Europa,event,#B279A2,,2021,4
+event|9659,Wissenschaft | Gesellschaft,event,#B279A2,,2021,2
+event|9660,Sprache | Kommunikation | Kultur | Medien | Psychologie,event,#B279A2,,2021,5
+event|9661,Mobilität | Innovation | Nachhaltigkeit | Technik,event,#B279A2,,2021,4
+event|9662,Politik | Demokratie | Gesellschaft | Kommunikation | Vielfalt,event,#B279A2,,2021,5
+event|9663,Philosophie | Politik | Demokratie | Gesellschaft,event,#B279A2,,2021,4
+event|9664,Natur | Medizin | Mensch | Geschichte,event,#B279A2,,2021,4
+event|9665,Wissenschaft | Ethik | Innovation | Recht,event,#B279A2,,2021,4
+event|9666,Politik | Gesellschaft | Wissenschaft,event,#B279A2,,2021,3
+event|9667,Digital | Innovation | Medizin | Mensch | Wissenschaft,event,#B279A2,,2021,5
+event|9668,Digital | Kommunikation | Medien | Wissenschaft,event,#B279A2,,2021,4
+event|9669,Medizin | Digital | KI | Technik | Mensch,event,#B279A2,,2021,5
+event|9670,Internationales | Sprache,event,#B279A2,,2021,2
+event|9671,Natur | Psychologie | Medizin,event,#B279A2,,2021,3
+event|9672,Mensch | Medizin | Philosophie | Mathematik,event,#B279A2,,2021,4
+event|9673,Gesellschaft | Soziales | Umwelt | Mensch | Nachhaltigkeit,event,#B279A2,,2021,5
+event|9674,Digital | Gesellschaft | Medien | Technik | Kultur,event,#B279A2,,2021,5
+event|9675,Natur | Mensch | Medizin,event,#B279A2,,2021,3
+event|9676,Natur | Umwelt | Medizin,event,#B279A2,,2021,3
+event|9677,Digital | KI | Technik,event,#B279A2,,2021,3
+event|9678,Gesellschaft | Soziales | Psychologie | Mensch,event,#B279A2,,2021,4
+event|9679,Literatur | Geschichte | Politik | Kultur | Technik,event,#B279A2,,2021,5
+event|9680,Gesellschaft | Kultur | Politik | Vielfalt,event,#B279A2,,2021,4
+event|9681,Technik | Natur | Klima | Umwelt,event,#B279A2,,2021,4
+event|9682,Natur | Mobilität,event,#B279A2,,2021,2
+event|9683,Gesellschaft | Recht | Ethik,event,#B279A2,,2021,3
+event|9684,Psychologie | Ethik,event,#B279A2,,2021,2
+event|9685,Literatur | Philosophie | Sprache,event,#B279A2,,2021,3
+event|9687,Natur | Technik | Mathematik,event,#B279A2,,2021,3
+event|9688,Gesellschaft | Umwelt | Nachhaltigkeit | Klima,event,#B279A2,,2021,4
+event|9689,Kunst | Politik | Geschichte,event,#B279A2,,2021,3
+event|9690,Umwelt | Mensch | Medizin | Kultur,event,#B279A2,,2021,4
+event|9691,Gesellschaft | Wirtschaft | Medizin | Mathematik,event,#B279A2,,2021,4
+event|9692,Digital | KI | Natur | Mathematik,event,#B279A2,,2021,4
+event|9693,Gesellschaft | Politik | Recht,event,#B279A2,,2021,3
+event|9694,Gesellschaft | Soziales | Engagement,event,#B279A2,,2021,3
+event|9695,Bildung/Schule | Psychologie,event,#B279A2,,2021,2
+event|9696,Kommunikation | Wissenschaft | Medien | Softskills,event,#B279A2,,2021,4
+event|9697,Mathematik | Natur | Digital,event,#B279A2,,2021,3
+event|9698,KI | Digital | Mathematik,event,#B279A2,,2021,3
+event|9699,Demokratie | Internationales | Politik,event,#B279A2,,2021,3
+event|9700,Literatur | Philosophie | Kunst | Mensch,event,#B279A2,,2021,4
+event|9701,Mathematik,event,#B279A2,,2021,1
+event|9702,Nachhaltigkeit | Umwelt | Wirtschaft,event,#B279A2,,2021,3
+event|9703,Kommunikation | Psychologie | Philosophie | Sprache,event,#B279A2,,2021,4
+event|9705,Kommunikation | Medien | Wissenschaft,event,#B279A2,,2021,3
+event|9706,Gesellschaft | Wirtschaft | Kultur | Politik | Europa,event,#B279A2,,2021,5
+event|9707,Engagement | Softskills | Soziales | Kommunikation | Medien,event,#B279A2,,2021,5
+event|9708,Berufseinstieg | Medizin,event,#B279A2,,2021,2
+event|9709,Engagement | Softskills | Soziales | Kommunikation | Medien,event,#B279A2,,2021,5
+event|9710,Berufseinstieg | Wirtschaft | Vielfalt | Führung,event,#B279A2,,2021,4
+event|9711,Engagement | Soziales | Innovation | Mensch,event,#B279A2,,2021,4
+event|9712,Kommunikation | Wissenschaft | Medien | Softskills,event,#B279A2,,2021,4
+event|9713,Gesellschaft | Ethik | Medizin | Wirtschaft | Wissenschaft,event,#B279A2,,2021,5
+event|9714,Mensch | Kultur | Philosophie | Gesellschaft | Psychologie,event,#B279A2,,2021,5
+event|9715,Führung | Vielfalt | Berufseinstieg | Wirtschaft,event,#B279A2,,2021,4
+event|9716,Medizin | Mensch | Wissenschaft | Natur,event,#B279A2,,2021,4
+event|9717,Mensch | Medizin | Psychologie | Literatur | Kunst,event,#B279A2,,2021,5
+event|9718,Politik | Gesellschaft | Demokratie | Medien | Geschichte,event,#B279A2,,2021,5
+event|9719,Vielfalt | Gesellschaft,event,#B279A2,,2021,2
+event|9720,Berufseinstieg | Engagement | Gesellschaft | Soziales,event,#B279A2,,2021,4
+event|9721,Geschichte | Medien | Kommunikation | Politik | Kultur,event,#B279A2,,2021,5
+event|9722,Berufseinstieg | Wirtschaft | Wissenschaft | Politik | Gesellschaft,event,#B279A2,,2021,5
+event|9723,Bildung/Schule | Chancengerechtigkeit | Wissenschaft,event,#B279A2,,2021,3
+event|9724,Bildung/Schule | Chancengerechtigkeit | Wissenschaft,event,#B279A2,,2021,3
+event|9725,Vielfalt | Wirtschaft | Führung | Gesellschaft | Mensch,event,#B279A2,,2021,5
+event|9726,Bildung/Schule | Engagement | Chancengerechtigkeit,event,#B279A2,,2021,3
+event|9727,Bildung/Schule | Chancengerechtigkeit | Wissenschaft,event,#B279A2,,2021,3
+event|9728,Digital | Innovation | Medizin | Technik,event,#B279A2,,2021,4
+event|9729,Vielfalt | Führung | Wissenschaft | Chancengerechtigkeit,event,#B279A2,,2021,4
+event|9730,Softskills | Berufseinstieg,event,#B279A2,,2021,2
+event|9731,Demokratie | Digital | Gesellschaft | Kommunikation | KI,event,#B279A2,,2021,5
+event|9732,Vielfalt,event,#B279A2,,2021,1
+event|9733,Nachhaltigkeit | Klima | Innovation | Wissenschaft,event,#B279A2,,2021,4
+event|9734,Vielfalt,event,#B279A2,,2021,1
+event|9735,Vielfalt,event,#B279A2,,2021,1
+event|9736,Vielfalt,event,#B279A2,,2021,1
+event|9737,Engagement | Recht,event,#B279A2,,2021,2
+event|9738,Gesellschaft | Soziales | Wissenschaft,event,#B279A2,,2021,3
+event|9739,Kunst | Kultur | Digital,event,#B279A2,,2021,3
+event|9740,Vielfalt,event,#B279A2,,2021,1
+event|9741,Nachhaltigkeit | Wirtschaft,event,#B279A2,,2021,2
+event|9742,Berufseinstieg | Wirtschaft | Innovation,event,#B279A2,,2021,3
+event|9743,Digital | Innovation | Europa | Politik | Technik,event,#B279A2,,2021,5
+event|9744,Sprache | Internationales | Europa,event,#B279A2,,2021,3
+event|9745,Internationales | Sprache,event,#B279A2,,2020,2
+event|9746,Literatur | Sprache | Migration,event,#B279A2,,2021,3
+event|9747,Digital | Geschichte | Wissenschaft | Kultur,event,#B279A2,,2020,4
+event|9748,Kultur | Literatur | Philosophie,event,#B279A2,,2020,3
+event|9749,Kunst | Mensch | Kultur | Literatur,event,#B279A2,,2020,4
+event|9750,Kultur | Philosophie | Demokratie,event,#B279A2,,2020,3
+event|9751,Umwelt | Natur | Mensch,event,#B279A2,,2021,3
+event|9752,Mathematik | Natur,event,#B279A2,,2020,2
+event|9753,Natur,event,#B279A2,,2020,1
+event|9754,Natur | Digital | Mathematik,event,#B279A2,,2020,3
+event|9755,Natur | Digital | Technik,event,#B279A2,,2020,3
+event|9756,Natur | Technik,event,#B279A2,,2020,2
+event|9757,Mensch | Geschichte | Natur,event,#B279A2,,2020,3
+event|9758,Natur | Psychologie | Mensch,event,#B279A2,,2020,3
+event|9759,Natur | Mensch,event,#B279A2,,2020,2
+event|9760,Natur | Medizin,event,#B279A2,,2020,2
+event|9762,Gesellschaft | Internationales | Politik,event,#B279A2,,2021,3
+event|9763,Internationales | Digital | Politik | Technik,event,#B279A2,,2021,4
+event|9764,Digital | KI | Technik | Mathematik,event,#B279A2,,2021,4
+event|9765,Klima | Natur | Nachhaltigkeit | Umwelt,event,#B279A2,,2021,4
+event|9766,Gesellschaft | Internationales | Soziales | Politik | Geschichte,event,#B279A2,,2021,5
+event|9767,Medien | Migration | Europa | Politik | Gesellschaft,event,#B279A2,,2021,5
+event|9768,Sprache | Technik | Digital | Mensch,event,#B279A2,,2021,4
+event|9770,Gesellschaft | Kunst | Mensch,event,#B279A2,,2021,3
+event|9771,Medizin | Mensch | Wissenschaft,event,#B279A2,,2021,3
+event|9772,Digital | Kunst | Natur | Musik | Mathematik,event,#B279A2,,2021,5
+event|9773,Philosophie | Kultur | Geschichte | Ethik,event,#B279A2,,2021,4
+event|9775,Internationales | Politik | Berufseinstieg | Kommunikation,event,#B279A2,,2021,4
+event|9776,Wirtschaft | Innovation | Kommunikation,event,#B279A2,,2021,3
+event|9777,Internationales | Politik | Kommunikation,event,#B279A2,,2021,3
+event|9778,Wissenschaft | Gesellschaft | Kultur,event,#B279A2,,2020,3
+event|9779,Technik | Soziales | Ethik | Medizin,event,#B279A2,,2021,4
+event|9780,Digital | Technik | Wirtschaft,event,#B279A2,,2021,3
+event|9781,Digital | Mathematik | Natur | Technik,event,#B279A2,,2021,4
+event|9782,Gesellschaft | Soziales | Politik | Recht,event,#B279A2,,2021,4
+event|9783,Digital | Wirtschaft | Innovation | Technik,event,#B279A2,,2021,4
+event|9784,Digital | KI,event,#B279A2,,2021,2
+event|9785,Politik | Digital | Demokratie | Europa,event,#B279A2,,2021,4
+event|9786,Digital | KI | Mensch | Philosophie | Ethik,event,#B279A2,,2021,5
+event|9787,Demokratie | Politik | Europa,event,#B279A2,,2020,3
+event|9788,Umwelt | Soziales | Politik,event,#B279A2,,2020,3
+event|9789,Recht | Politik | Gesellschaft,event,#B279A2,,2020,3
+event|9790,Soziales | Migration | Gesellschaft,event,#B279A2,,2020,3
+event|9791,Wirtschaft | Innovation | Umwelt | Nachhaltigkeit,event,#B279A2,,2021,4
+event|9792,Internationales | Sprache,event,#B279A2,,2020,2
+event|9793,Natur | Umwelt | Politik | Technik | Nachhaltigkeit,event,#B279A2,,2021,5
+event|9794,Geschichte | Politik | Gesellschaft | Philosophie,event,#B279A2,,2021,4
+event|9795,Politik | Internationales | Demokratie | Innovation,event,#B279A2,,2021,4
+event|9796,Wissenschaft | Kultur | Soziales,event,#B279A2,,2021,3
+event|9797,Digital | Europa | Innovation | Wirtschaft,event,#B279A2,,2021,4
+event|9798,Digital | Nachhaltigkeit | Innovation | Technik | Umwelt,event,#B279A2,,2021,5
+event|9799,Digital | Technik,event,#B279A2,,2021,2
+event|9800,Digital | Wirtschaft | Gesellschaft | Politik,event,#B279A2,,2020,4
+event|9801,Wirtschaft | Berufseinstieg | Softskills,event,#B279A2,,2020,3
+event|9802,Bildung/Schule | Chancengerechtigkeit | Digital,event,#B279A2,,2020,3
+event|9803,Berufseinstieg | Vielfalt | Wissenschaft,event,#B279A2,,2020,3
+event|9804,KI | Digital | Mensch | Ethik | Innovation,event,#B279A2,,2020,5
+event|9805,Engagement | Soziales,event,#B279A2,,2020,2
+event|9806,Internationales | Softskills | Kultur | Europa,event,#B279A2,,2020,4
+event|9807,Internationales | Softskills | Kultur | Europa,event,#B279A2,,2020,4
+event|9808,Internationales | Softskills | Kultur | Europa,event,#B279A2,,2020,4
+event|9809,Politik | Soziales | Kultur | Mensch | Vielfalt,event,#B279A2,,2020,5
+event|9810,Internationales | Kultur | Europa,event,#B279A2,,2020,3
+event|9811,Bildung/Schule | Berufseinstieg | Kommunikation | Politik,event,#B279A2,,2020,4
+event|9812,Berufseinstieg | Softskills | Kommunikation,event,#B279A2,,2020,3
+event|9813,Engagement | Wirtschaft | Soziales,event,#B279A2,,2020,3
+event|9814,Digital | Europa | Innovation | Wirtschaft,event,#B279A2,,2020,4
+event|9815,Digital | Europa | Innovation | Recht,event,#B279A2,,2020,4
+event|9816,Demokratie | Nachhaltigkeit | Literatur | Kunst,event,#B279A2,,2020,4
+event|9817,Recht | Internationales | Wirtschaft,event,#B279A2,,2020,3
+event|9818,Wissenschaft | Ethik | Medien | Gesellschaft,event,#B279A2,,2020,4
+event|9819,Mathematik,event,#B279A2,,2020,1
+event|9820,Chancengerechtigkeit | Bildung/Schule | Soziales | Engagement,event,#B279A2,,2020,4
+event|9821,Chancengerechtigkeit | Softskills | Kommunikation,event,#B279A2,,2020,3
+event|9822,Berufseinstieg | Softskills | Vielfalt | Wirtschaft,event,#B279A2,,2020,4
+event|9823,Medizin | Mensch | Natur,event,#B279A2,,2020,3
+event|9824,Wissenschaft | Bildung/Schule | Mensch | Psychologie,event,#B279A2,,2020,4
+event|9825,Gesellschaft | Kunst | Geschichte | Literatur,event,#B279A2,,2020,4
+event|9826,Recht | Politik | Gesellschaft | Ethik,event,#B279A2,,2020,4
+event|9827,Natur | Nachhaltigkeit | Mobilität,event,#B279A2,,2020,3
+event|9828,Mobilität | Politik | Nachhaltigkeit,event,#B279A2,,2020,3
+event|9829,Soziales | Engagement | Bildung/Schule | Chancengerechtigkeit,event,#B279A2,,2020,4
+event|9830,Gesellschaft | Soziales | Engagement | Bildung/Schule | Chancengerechtigkeit,event,#B279A2,,2020,5
+event|9831,Klima | Politik | Wirtschaft,event,#B279A2,,2020,3
+event|9832,Internationales | Sprache,event,#B279A2,,2020,2
+event|9833,Recht | Internationales | Politik,event,#B279A2,,2020,3
+event|9834,Internationales | Sprache,event,#B279A2,,2020,2
+event|9835,Internationales | Sprache,event,#B279A2,,2020,2
+event|9836,Internationales | Sprache,event,#B279A2,,2020,2
+event|9837,Internationales | Sprache,event,#B279A2,,2020,2
+event|9838,Gesellschaft | Politik | Wissenschaft | Klima,event,#B279A2,,2024,4
